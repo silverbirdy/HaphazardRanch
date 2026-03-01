@@ -1,0 +1,4040 @@
+[
+    {
+        "parentAId": "B01",
+        "parentBId": "B01",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B01",
+                "probability": 0.47,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B01",
+                "probability": 0.53,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B01",
+        "parentBId": "B02",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B01",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B02",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B03",
+                "probability": 0.12,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B03",
+        "parentBId": "B02",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B03",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B02",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B04",
+                "probability": 0.1,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B01",
+        "parentBId": "B04",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B01",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B04",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B05",
+                "probability": 0.1,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B01",
+        "parentBId": "B04",
+        "itemId": "FC01",
+        "outcomes": [
+            {
+                "speciesId": "B01",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B04",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B01",
+                "probability": 0.27,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B02",
+        "parentBId": "B02",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B02",
+                "probability": 0.54,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B02",
+                "probability": 0.22,
+                "grade": "uncommon",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B02",
+                "probability": 0.24,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B02",
+        "parentBId": "B05",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B02",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B05",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B07",
+                "probability": 0.08,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B03",
+        "parentBId": "B03",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B03",
+                "probability": 0.56,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B03",
+                "probability": 0.22,
+                "grade": "uncommon",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B03",
+                "probability": 0.22,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B03",
+        "parentBId": "B08",
+        "itemId": "ES05",
+        "outcomes": [
+            {
+                "speciesId": "B03",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B08",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B08",
+                "probability": 0.15,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B04",
+        "parentBId": "B08",
+        "itemId": "ES03",
+        "outcomes": [
+            {
+                "speciesId": "B04",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B08",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B04",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B04",
+        "parentBId": "B07",
+        "itemId": "ES01",
+        "outcomes": [
+            {
+                "speciesId": "B04",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B07",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B04",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B06",
+        "parentBId": "B08",
+        "itemId": "ES02",
+        "outcomes": [
+            {
+                "speciesId": "B06",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B08",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B06",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B04",
+        "parentBId": "B06",
+        "itemId": "ES02",
+        "outcomes": [
+            {
+                "speciesId": "B04",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B06",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B04",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B09",
+        "parentBId": "B01",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B09",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B01",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B10",
+                "probability": 0.1,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B11",
+                "probability": 0.1,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B09",
+        "parentBId": "B10",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B09",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B10",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B13",
+                "probability": 0.1,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B10",
+        "parentBId": "B10",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B10",
+                "probability": 0.54,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B10",
+                "probability": 0.22,
+                "grade": "uncommon",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B10",
+                "probability": 0.24,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B10",
+        "parentBId": "B13",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B10",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B13",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B16",
+                "probability": 0.1,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B11",
+        "parentBId": "B12",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B11",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B12",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B14",
+                "probability": 0.08,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B10",
+        "parentBId": "B12",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B10",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B12",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B15",
+                "probability": 0.08,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B11",
+        "parentBId": "B11",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B11",
+                "probability": 0.54,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B11",
+                "probability": 0.22,
+                "grade": "uncommon",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B11",
+                "probability": 0.24,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B01",
+        "parentBId": "B10",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B01",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B10",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B18",
+                "probability": 0.05,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B19",
+        "parentBId": "B11",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B19",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B11",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B20",
+                "probability": 0.1,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B19",
+        "parentBId": "B09",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B19",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B09",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B21",
+                "probability": 0.1,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B19",
+        "parentBId": "B05",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B19",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B05",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B22",
+                "probability": 0.08,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B19",
+        "parentBId": "B19",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B19",
+                "probability": 0.56,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B19",
+                "probability": 0.22,
+                "grade": "uncommon",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B19",
+                "probability": 0.22,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B20",
+        "parentBId": "B21",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B20",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B21",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B24",
+                "probability": 0.08,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B20",
+                "probability": 0.22,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B25",
+        "parentBId": "B19",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B25",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B19",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B26",
+                "probability": 0.1,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B46",
+                "probability": 0.08,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B25",
+        "parentBId": "B25",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B25",
+                "probability": 0.54,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B25",
+                "probability": 0.22,
+                "grade": "uncommon",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B25",
+                "probability": 0.24,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B25",
+        "parentBId": "B10",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B25",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B10",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B28",
+                "probability": 0.08,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B28",
+        "parentBId": "B06",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B28",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B06",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B29",
+                "probability": 0.08,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B25",
+        "parentBId": "B27",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B25",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B27",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B30",
+                "probability": 0.1,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B01",
+        "parentBId": "B11",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B01",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B11",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B31",
+                "probability": 0.03,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B31",
+        "parentBId": "B05",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B31",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B05",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B32",
+                "probability": 0.1,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B31",
+        "parentBId": "B03",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B31",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B03",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B33",
+                "probability": 0.1,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B31",
+        "parentBId": "B20",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B31",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B20",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B34",
+                "probability": 0.1,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B31",
+        "parentBId": "B04",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B31",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B04",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B35",
+                "probability": 0.08,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B19",
+        "parentBId": "B04",
+        "itemId": "FC01",
+        "outcomes": [
+            {
+                "speciesId": "B19",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B04",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B04",
+                "probability": 0.02,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B07",
+        "parentBId": "B33",
+        "itemId": "FC02",
+        "outcomes": [
+            {
+                "speciesId": "B07",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B33",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B07",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B12",
+        "parentBId": "B17",
+        "itemId": "FC03",
+        "outcomes": [
+            {
+                "speciesId": "B12",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B17",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B12",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B04",
+        "parentBId": "B15",
+        "itemId": "FC04",
+        "outcomes": [
+            {
+                "speciesId": "B04",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B15",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B04",
+                "probability": 0.17,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B12",
+        "parentBId": "B04",
+        "itemId": "FC05",
+        "outcomes": [
+            {
+                "speciesId": "B12",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B04",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B12",
+                "probability": 0.17,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B13",
+        "parentBId": "B09",
+        "itemId": "FC06",
+        "outcomes": [
+            {
+                "speciesId": "B13",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B09",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B13",
+                "probability": 0.17,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B27",
+        "parentBId": "B29",
+        "itemId": "FC07",
+        "outcomes": [
+            {
+                "speciesId": "B27",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B29",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B27",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B31",
+        "parentBId": "B25",
+        "itemId": "FC08",
+        "outcomes": [
+            {
+                "speciesId": "B31",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B25",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B31",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B20",
+        "parentBId": "B15",
+        "itemId": "FC09",
+        "outcomes": [
+            {
+                "speciesId": "B20",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B15",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B20",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B16",
+        "parentBId": "B21",
+        "itemId": "FC10",
+        "outcomes": [
+            {
+                "speciesId": "B16",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B21",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B16",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B04",
+        "parentBId": "B12",
+        "itemId": "ES08",
+        "outcomes": [
+            {
+                "speciesId": "B04",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B12",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B04",
+                "probability": 0.17,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B03",
+        "parentBId": "B09",
+        "itemId": "ES05",
+        "outcomes": [
+            {
+                "speciesId": "B03",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B09",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B03",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B04",
+        "parentBId": "B16",
+        "itemId": "ES03",
+        "outcomes": [
+            {
+                "speciesId": "B04",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B16",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B04",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B08",
+        "parentBId": "B16",
+        "itemId": "ES05",
+        "outcomes": [
+            {
+                "speciesId": "B08",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B16",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B08",
+                "probability": 0.22,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B07",
+        "parentBId": "B13",
+        "itemId": "ES01",
+        "outcomes": [
+            {
+                "speciesId": "B07",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B13",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B07",
+                "probability": 0.22,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B06",
+        "parentBId": "B15",
+        "itemId": "ES02",
+        "outcomes": [
+            {
+                "speciesId": "B06",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B15",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B06",
+                "probability": 0.22,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B04",
+        "parentBId": "B19",
+        "itemId": "FC01",
+        "outcomes": [
+            {
+                "speciesId": "B04",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B19",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B04",
+                "probability": 0.27,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B04",
+        "parentBId": "B21",
+        "itemId": "ES08",
+        "outcomes": [
+            {
+                "speciesId": "B04",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B21",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B61",
+                "probability": 0.05,
+                "grade": "epic",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B04",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B07",
+        "parentBId": "B19",
+        "itemId": "ES01",
+        "outcomes": [
+            {
+                "speciesId": "B07",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B19",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B07",
+                "probability": 0.17,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B08",
+        "parentBId": "B21",
+        "itemId": "ES05",
+        "outcomes": [
+            {
+                "speciesId": "B08",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B21",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B08",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B01",
+        "parentBId": "B09",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B01",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B09",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B11",
+                "probability": 0.1,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B01",
+        "parentBId": "B19",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B01",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B19",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B01",
+                "probability": 0.15,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B09",
+        "parentBId": "B09",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B09",
+                "probability": 0.5,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B09",
+                "probability": 0.2,
+                "grade": "uncommon",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B09",
+                "probability": 0.3,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B04",
+        "parentBId": "B28",
+        "itemId": "ES08",
+        "outcomes": [
+            {
+                "speciesId": "B04",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B28",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B04",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B06",
+        "parentBId": "B29",
+        "itemId": "ES02",
+        "outcomes": [
+            {
+                "speciesId": "B06",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B29",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B06",
+                "probability": 0.22,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B08",
+        "parentBId": "B27",
+        "itemId": "FC07",
+        "outcomes": [
+            {
+                "speciesId": "B08",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B27",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B08",
+                "probability": 0.32,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B46",
+        "parentBId": "B20",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B46",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B20",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B47",
+                "probability": 0.1,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B46",
+                "probability": 0.2,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B46",
+        "parentBId": "B19",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B46",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B19",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B48",
+                "probability": 0.08,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B46",
+                "probability": 0.22,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B02",
+        "parentBId": "B12",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B02",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B12",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B55",
+                "probability": 0.05,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B02",
+                "probability": 0.25,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B02",
+        "parentBId": "B29",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B02",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B29",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B56",
+                "probability": 0.05,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B02",
+                "probability": 0.25,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B05",
+        "parentBId": "B25",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B05",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B25",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B57",
+                "probability": 0.05,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B05",
+                "probability": 0.25,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B09",
+        "parentBId": "B14",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B09",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B14",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B66",
+                "probability": 0.03,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B09",
+                "probability": 0.27,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B13",
+        "parentBId": "B11",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B13",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B11",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B74",
+                "probability": 0.05,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B13",
+                "probability": 0.25,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B13",
+        "parentBId": "B08",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B13",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B08",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B75",
+                "probability": 0.05,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B13",
+                "probability": 0.25,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B13",
+        "parentBId": "B06",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B13",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B06",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B76",
+                "probability": 0.05,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B13",
+                "probability": 0.25,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B15",
+        "parentBId": "B12",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B15",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B12",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B82",
+                "probability": 0.03,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B15",
+                "probability": 0.27,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B14",
+        "parentBId": "B04",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B14",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B04",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B83",
+                "probability": 0.03,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B14",
+                "probability": 0.27,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B15",
+        "parentBId": "B20",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B15",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B20",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B84",
+                "probability": 0.03,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B15",
+                "probability": 0.27,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B11",
+        "parentBId": "B14",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B11",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B14",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B85",
+                "probability": 0.03,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B11",
+                "probability": 0.27,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B15",
+        "parentBId": "B17",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B15",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B17",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B86",
+                "probability": 0.03,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B15",
+                "probability": 0.27,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B33",
+        "parentBId": "B19",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B33",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B19",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B33",
+                "probability": 0.25,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B30",
+        "parentBId": "B06",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B30",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B06",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B30",
+                "probability": 0.25,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B25",
+        "parentBId": "B05",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B25",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B05",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B98",
+                "probability": 0.08,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B25",
+                "probability": 0.22,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B25",
+        "parentBId": "B20",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B25",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B20",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B99",
+                "probability": 0.06,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B25",
+                "probability": 0.24,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B26",
+        "parentBId": "B21",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B26",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B21",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B100",
+                "probability": 0.08,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B26",
+                "probability": 0.22,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B26",
+        "parentBId": "B34",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B26",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B34",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B102",
+                "probability": 0.08,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B26",
+                "probability": 0.22,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B31",
+        "parentBId": "B09",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B31",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B09",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B110",
+                "probability": 0.05,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B31",
+                "probability": 0.25,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B34",
+        "parentBId": "B10",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B34",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B10",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B111",
+                "probability": 0.05,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B34",
+                "probability": 0.25,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B34",
+        "parentBId": "B21",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B34",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B21",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B112",
+                "probability": 0.05,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B34",
+                "probability": 0.25,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B31",
+        "parentBId": "B46",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B31",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B46",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B113",
+                "probability": 0.08,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B31",
+                "probability": 0.22,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B48",
+        "parentBId": "B46",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B48",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B46",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B49",
+                "probability": 0.1,
+                "grade": "uncommon",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B48",
+                "probability": 0.2,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B05",
+        "parentBId": "B07",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B05",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B07",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B54",
+                "probability": 0.05,
+                "grade": "uncommon",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B05",
+                "probability": 0.25,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B09",
+        "parentBId": "B12",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B09",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B12",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B64",
+                "probability": 0.03,
+                "grade": "uncommon",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B09",
+                "probability": 0.27,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B09",
+        "parentBId": "B15",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B09",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B15",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B65",
+                "probability": 0.03,
+                "grade": "uncommon",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B09",
+                "probability": 0.27,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B20",
+        "parentBId": "B28",
+        "itemId": null,
+        "outcomes": [
+            {
+                "speciesId": "B20",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B28",
+                "probability": 0.35,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B101",
+                "probability": 0.06,
+                "grade": "uncommon",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B20",
+                "probability": 0.24,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B46",
+        "parentBId": "B25",
+        "itemId": "ES04",
+        "outcomes": [
+            {
+                "speciesId": "B46",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B25",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B50",
+                "probability": 0.12,
+                "grade": "uncommon",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B46",
+                "probability": 0.38,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B46",
+        "parentBId": "B22",
+        "itemId": "ES04",
+        "outcomes": [
+            {
+                "speciesId": "B46",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B22",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B51",
+                "probability": 0.12,
+                "grade": "uncommon",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B46",
+                "probability": 0.38,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B07",
+        "parentBId": "B14",
+        "itemId": "ES06",
+        "outcomes": [
+            {
+                "speciesId": "B07",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B14",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B58",
+                "probability": 0.12,
+                "grade": "uncommon",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B07",
+                "probability": 0.38,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B05",
+        "parentBId": "B31",
+        "itemId": "ES04",
+        "outcomes": [
+            {
+                "speciesId": "B05",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B31",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B59",
+                "probability": 0.12,
+                "grade": "uncommon",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B05",
+                "probability": 0.38,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B09",
+        "parentBId": "B12",
+        "itemId": "ES08",
+        "outcomes": [
+            {
+                "speciesId": "B09",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B12",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B67",
+                "probability": 0.12,
+                "grade": "uncommon",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B09",
+                "probability": 0.38,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B09",
+        "parentBId": "B16",
+        "itemId": "ES04",
+        "outcomes": [
+            {
+                "speciesId": "B09",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B16",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B68",
+                "probability": 0.12,
+                "grade": "uncommon",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B09",
+                "probability": 0.38,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B13",
+        "parentBId": "B14",
+        "itemId": "ES04",
+        "outcomes": [
+            {
+                "speciesId": "B13",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B14",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B77",
+                "probability": 0.12,
+                "grade": "uncommon",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B13",
+                "probability": 0.38,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B16",
+        "parentBId": "B13",
+        "itemId": "ES01",
+        "outcomes": [
+            {
+                "speciesId": "B16",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B13",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B78",
+                "probability": 0.12,
+                "grade": "uncommon",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B16",
+                "probability": 0.38,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B86",
+        "parentBId": "B13",
+        "itemId": "ES04",
+        "outcomes": [
+            {
+                "speciesId": "B86",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B13",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B87",
+                "probability": 0.12,
+                "grade": "uncommon",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B86",
+                "probability": 0.38,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B15",
+        "parentBId": "B03",
+        "itemId": "ES04",
+        "outcomes": [
+            {
+                "speciesId": "B15",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B03",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B88",
+                "probability": 0.12,
+                "grade": "uncommon",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B15",
+                "probability": 0.38,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B88",
+        "parentBId": "B20",
+        "itemId": "ES07",
+        "outcomes": [
+            {
+                "speciesId": "B88",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B20",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B89",
+                "probability": 0.1,
+                "grade": "uncommon",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B88",
+                "probability": 0.4,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B105",
+        "parentBId": "B04",
+        "itemId": "ES03",
+        "outcomes": [
+            {
+                "speciesId": "B105",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B04",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B105",
+                "probability": 0.4,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B25",
+        "parentBId": "B03",
+        "itemId": "ES05",
+        "outcomes": [
+            {
+                "speciesId": "B25",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B03",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B103",
+                "probability": 0.12,
+                "grade": "uncommon",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B25",
+                "probability": 0.38,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B34",
+        "parentBId": "B14",
+        "itemId": "ES07",
+        "outcomes": [
+            {
+                "speciesId": "B34",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B14",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B114",
+                "probability": 0.12,
+                "grade": "uncommon",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B34",
+                "probability": 0.38,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B31",
+        "parentBId": "B08",
+        "itemId": "ES05",
+        "outcomes": [
+            {
+                "speciesId": "B31",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B08",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B115",
+                "probability": 0.12,
+                "grade": "uncommon",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B31",
+                "probability": 0.38,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B19",
+        "parentBId": "B04",
+        "itemId": "PC02",
+        "outcomes": [
+            {
+                "speciesId": "B19",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B04",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B19",
+                "probability": 0.35,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B04",
+        "parentBId": "B35",
+        "itemId": "PC02",
+        "outcomes": [
+            {
+                "speciesId": "B04",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B35",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B04",
+                "probability": 0.38,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B01",
+        "parentBId": "B20",
+        "itemId": "PC02",
+        "outcomes": [
+            {
+                "speciesId": "B01",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B20",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B01",
+                "probability": 0.35,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B16",
+        "parentBId": "B10",
+        "itemId": "FC06",
+        "outcomes": [
+            {
+                "speciesId": "B16",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B10",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B16",
+                "probability": 0.35,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B21",
+        "parentBId": "B26",
+        "itemId": "FC16",
+        "outcomes": [
+            {
+                "speciesId": "B21",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B26",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B21",
+                "probability": 0.38,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B51",
+        "parentBId": "B21",
+        "itemId": "ES05",
+        "outcomes": [
+            {
+                "speciesId": "B51",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B21",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B52",
+                "probability": 0.1,
+                "grade": "rare",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B51",
+                "probability": 0.4,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B48",
+        "parentBId": "B24",
+        "itemId": "ES07",
+        "outcomes": [
+            {
+                "speciesId": "B48",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B24",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B53",
+                "probability": 0.05,
+                "grade": "rare",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B48",
+                "probability": 0.45,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B04",
+        "parentBId": "B29",
+        "itemId": "ES08",
+        "outcomes": [
+            {
+                "speciesId": "B04",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B29",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B60",
+                "probability": 0.1,
+                "grade": "rare",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B04",
+                "probability": 0.4,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B58",
+        "parentBId": "B25",
+        "itemId": "ES02",
+        "outcomes": [
+            {
+                "speciesId": "B58",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B25",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B62",
+                "probability": 0.05,
+                "grade": "rare",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B58",
+                "probability": 0.45,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B66",
+        "parentBId": "B24",
+        "itemId": "ES04",
+        "outcomes": [
+            {
+                "speciesId": "B66",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B24",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B69",
+                "probability": 0.1,
+                "grade": "rare",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B66",
+                "probability": 0.4,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B16",
+        "parentBId": "B15",
+        "itemId": "ES07",
+        "outcomes": [
+            {
+                "speciesId": "B16",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B15",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B16",
+                "probability": 0.4,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B76",
+        "parentBId": "B16",
+        "itemId": "ES02",
+        "outcomes": [
+            {
+                "speciesId": "B76",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B16",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B76",
+                "probability": 0.46,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B82",
+        "parentBId": "B20",
+        "itemId": "ES07",
+        "outcomes": [
+            {
+                "speciesId": "B82",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B20",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B90",
+                "probability": 0.05,
+                "grade": "rare",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B82",
+                "probability": 0.45,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B02",
+        "parentBId": "B50",
+        "itemId": "ES09",
+        "outcomes": [
+            {
+                "speciesId": "B02",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B50",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B91",
+                "probability": 0.03,
+                "grade": "rare",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B02",
+                "probability": 0.47,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B51",
+        "parentBId": "B31",
+        "itemId": "ES04",
+        "outcomes": [
+            {
+                "speciesId": "B51",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B31",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B51",
+                "probability": 0.4,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B28",
+        "parentBId": "B24",
+        "itemId": "ES02",
+        "outcomes": [
+            {
+                "speciesId": "B28",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B24",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B104",
+                "probability": 0.1,
+                "grade": "rare",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B28",
+                "probability": 0.4,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B21",
+        "parentBId": "B25",
+        "itemId": "ES03",
+        "outcomes": [
+            {
+                "speciesId": "B21",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B25",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B105",
+                "probability": 0.12,
+                "grade": "rare",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B21",
+                "probability": 0.38,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B100",
+        "parentBId": "B04",
+        "itemId": "ES08",
+        "outcomes": [
+            {
+                "speciesId": "B100",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B04",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B107",
+                "probability": 0.05,
+                "grade": "rare",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B100",
+                "probability": 0.45,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B104",
+        "parentBId": "B04",
+        "itemId": "ES08",
+        "outcomes": [
+            {
+                "speciesId": "B104",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B04",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B108",
+                "probability": 0.04,
+                "grade": "rare",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B104",
+                "probability": 0.46,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B112",
+        "parentBId": "B21",
+        "itemId": "ES05",
+        "outcomes": [
+            {
+                "speciesId": "B112",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B21",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B116",
+                "probability": 0.1,
+                "grade": "rare",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B112",
+                "probability": 0.4,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B115",
+        "parentBId": "B04",
+        "itemId": "ES08",
+        "outcomes": [
+            {
+                "speciesId": "B115",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B04",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B117",
+                "probability": 0.04,
+                "grade": "rare",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B115",
+                "probability": 0.46,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B114",
+        "parentBId": "B32",
+        "itemId": "ES01",
+        "outcomes": [
+            {
+                "speciesId": "B114",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B32",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B118",
+                "probability": 0.05,
+                "grade": "rare",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B114",
+                "probability": 0.45,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B08",
+        "parentBId": "B19",
+        "itemId": "PC02",
+        "outcomes": [
+            {
+                "speciesId": "B08",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B19",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B08",
+                "probability": 0.38,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B20",
+        "parentBId": "B15",
+        "itemId": "PC01",
+        "outcomes": [
+            {
+                "speciesId": "B20",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B15",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B20",
+                "probability": 0.46,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B83",
+        "parentBId": "B20",
+        "itemId": "PC01",
+        "outcomes": [
+            {
+                "speciesId": "B83",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B20",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B83",
+                "probability": 0.47,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B31",
+        "parentBId": "B04",
+        "itemId": "ES09",
+        "outcomes": [
+            {
+                "speciesId": "B31",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B04",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B31",
+                "probability": 0.4,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B21",
+        "parentBId": "B24",
+        "itemId": "FC08",
+        "outcomes": [
+            {
+                "speciesId": "B21",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B24",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B21",
+                "probability": 0.45,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B64",
+        "parentBId": "B04",
+        "itemId": "FC13",
+        "outcomes": [
+            {
+                "speciesId": "B64",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B04",
+                "probability": 0.25,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B64",
+                "probability": 0.46,
+                "grade": "uncommon",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B61",
+        "parentBId": "B15",
+        "itemId": "ES07",
+        "outcomes": [
+            {
+                "speciesId": "B61",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B15",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B61",
+                "probability": 0.15,
+                "grade": "uncommon",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B63",
+                "probability": 0.02,
+                "grade": "epic",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B15",
+                "probability": 0.43,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B66",
+        "parentBId": "B06",
+        "itemId": "ES02",
+        "outcomes": [
+            {
+                "speciesId": "B66",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B06",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B66",
+                "probability": 0.15,
+                "grade": "uncommon",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B70",
+                "probability": 0.04,
+                "grade": "epic",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B06",
+                "probability": 0.41,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B69",
+        "parentBId": "B08",
+        "itemId": "ES05",
+        "outcomes": [
+            {
+                "speciesId": "B69",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B08",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B69",
+                "probability": 0.15,
+                "grade": "uncommon",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B71",
+                "probability": 0.03,
+                "grade": "epic",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B08",
+                "probability": 0.42,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B65",
+        "parentBId": "B15",
+        "itemId": "PC02",
+        "outcomes": [
+            {
+                "speciesId": "B65",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B15",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B65",
+                "probability": 0.15,
+                "grade": "uncommon",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B15",
+                "probability": 0.41,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B29",
+        "parentBId": "B12",
+        "itemId": "ES02",
+        "outcomes": [
+            {
+                "speciesId": "B29",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B12",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B29",
+                "probability": 0.15,
+                "grade": "uncommon",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B106",
+                "probability": 0.05,
+                "grade": "epic",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B12",
+                "probability": 0.4,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B104",
+        "parentBId": "B29",
+        "itemId": "PC01",
+        "outcomes": [
+            {
+                "speciesId": "B104",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B29",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B104",
+                "probability": 0.15,
+                "grade": "uncommon",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B29",
+                "probability": 0.43,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B116",
+        "parentBId": "B15",
+        "itemId": "ES07",
+        "outcomes": [
+            {
+                "speciesId": "B116",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B15",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B116",
+                "probability": 0.15,
+                "grade": "uncommon",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B119",
+                "probability": 0.02,
+                "grade": "epic",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B15",
+                "probability": 0.43,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B24",
+        "parentBId": "B04",
+        "itemId": "PC01",
+        "outcomes": [
+            {
+                "speciesId": "B24",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B04",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B24",
+                "probability": 0.15,
+                "grade": "uncommon",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B04",
+                "probability": 0.42,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B82",
+        "parentBId": "B15",
+        "itemId": "PC01",
+        "outcomes": [
+            {
+                "speciesId": "B82",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B15",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B82",
+                "probability": 0.15,
+                "grade": "uncommon",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B15",
+                "probability": 0.42,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    },
+    {
+        "parentAId": "B64",
+        "parentBId": "B116",
+        "itemId": "FC20",
+        "outcomes": [
+            {
+                "speciesId": "B64",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B116",
+                "probability": 0.2,
+                "grade": "common",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B64",
+                "probability": 0.15,
+                "grade": "uncommon",
+                "isLocked": false
+            },
+            {
+                "speciesId": "B116",
+                "probability": 0.42,
+                "grade": "common",
+                "isLocked": false
+            }
+        ]
+    }
+]

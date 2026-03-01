@@ -1,0 +1,393 @@
+/* App Identity */
+"app_tagline" = "Breed. Discover. Collect them all.";
+"app_subtitle" = "Pixel Pet Breeding & Collection";
+
+/* Main Farm Screen */
+"farm_gold" = "%dG";
+"farm_gem" = "%d";
+"farm_empty" = "Your farm is quiet... Breed some animals to liven things up!";
+"farm_slot_empty" = "Empty Slot";
+"farm_slot_expand" = "+ Expand";
+"farm_expand_title" = "Expand Farm";
+"farm_expand_body" = "Add a new animal slot for %dG?";
+"farm_breeding_banner" = "Breeding in progress... %@ left";
+"farm_hatching_banner" = "Egg hatching... %@ left";
+
+/* Animal Detail & Interaction */
+"action_detail" = "Details";
+
+"stat_level" = "Lv.%d";
+
+"stage_egg" = "Egg";
+"stage_baby" = "Baby";
+"stage_young" = "Young";
+"stage_adult" = "Adult";
+
+"detail_title" = "Animal Details";
+"detail_species" = "Species";
+"detail_grade" = "Grade";
+"detail_obtained" = "Obtained";
+"detail_parents" = "Parents";
+"detail_parents_val" = "%@ x %@";
+"detail_btn_breed" = "Breed";
+"detail_btn_auction" = "List at Auction";
+"detail_btn_sell" = "Quick Sell";
+"detail_immature" = "Must be Adult to use this action.";
+"detail_cooldown" = "Breeding cooldown: %@ left";
+"detail_in_auction" = "Currently listed at Auction";
+
+"levelup" = "Level Up! Lv.%d";
+
+/* Animal Grades & Color Variants */
+"grade_common" = "Common";
+"grade_uncommon" = "Uncommon";
+"grade_rare" = "Rare";
+"grade_epic" = "Epic";
+"grade_legendary" = "Legendary";
+
+"result_common" = "Common";
+"result_uncommon" = "Uncommon!";
+"result_rare" = "Rare!";
+"result_epic" = "Epic!!";
+"result_legendary" = "LEGENDARY!!!";
+"result_new_animal" = "You've discovered: %@!";
+"result_bestiary_add" = "Added to Bestiary!";
+"result_duplicate" = "%@ — you already know this one!";
+"result_confirm" = "OK";
+"result_view_bestiary" = "View Bestiary";
+
+"variant_normal" = "Normal";
+"variant_spotted" = "Spotted";
+"variant_melanistic" = "Melanistic";
+"variant_albino" = "Albino";
+"variant_golden" = "Golden";
+"variant_shiny" = "Shiny";
+"variant_discovered" = "%@ %@ discovered! A rare color variant!";
+
+/* Error & Empty States */
+"err_no_gold" = "Not enough Gold.";
+"err_no_gems" = "Not enough Gems.";
+"err_go_shop" = "Go to Shop";
+"err_breed_in_progress" = "A breeding is already in progress. Wait for it to finish!";
+"err_breed_cooldown" = "%@ is still resting from the last breed. Ready in %@.";
+"err_breed_same" = "You can't breed the same animal with itself!";
+"err_farm_full" = "Your farm is full! Sell or auction an animal, or expand your farm.";
+"err_no_animals" = "You don't have any animals to select.";
+"err_no_adults" = "No adult animals available for breeding.";
+"err_network" = "Connection lost. Please check your network.";
+"err_retry" = "Retry";
+"err_generic" = "Something went wrong. Please try again.";
+"err_close" = "Close";
+
+/* Tab Bar & Navigation */
+"tab_farm" = "Farm";
+"tab_breed" = "Breed";
+"tab_bestiary" = "Bestiary";
+"tab_auction" = "Auction";
+"tab_shop" = "Shop";
+
+/* General Buttons */
+"btn_ok" = "OK";
+"btn_cancel" = "Cancel";
+"btn_confirm" = "Confirm";
+"btn_close" = "Close";
+"btn_back" = "Back";
+"btn_yes" = "Yes";
+"btn_no" = "No";
+
+/* Terminology */
+"term_gold" = "Gold (G)";
+"term_gem" = "Gem";
+"term_breeding" = "Breeding";
+"term_hatching" = "Hatching";
+"term_bestiary" = "Bestiary";
+"term_auction" = "Auction";
+"term_farm" = "Farm";
+
+/* Breeding Lab (M3) */
+"breed_title" = "Breeding Lab";
+"breed_select" = "Select";
+"breed_select_parent" = "Select Parent";
+"breed_select_item" = "No Item";
+"breed_fee" = "Breed Fee: %dG";
+"breed_btn" = "Start Breeding";
+"breed_in_progress" = "Breeding... %@ left";
+"breed_hatching" = "Hatching... %@ left";
+"breed_result_title" = "Hatch Result!";
+"breed_new_discovery" = "NEW DISCOVERY!";
+"breed_probability" = "Outcome Probabilities";
+"breed_adult_only" = "Adult animals only";
+"breed_on_cooldown" = "Cooldown: %@";
+
+/* Bestiary (M4) */
+"bestiary_title" = "Bestiary";
+"bestiary_discovered" = "%d / %d Discovered";
+"bestiary_filter_all" = "All";
+"bestiary_locked" = "???";
+"bestiary_first_discovered" = "First Discovered";
+"bestiary_recipes" = "Breeding Hints";
+"bestiary_variants" = "Color Variants";
+"bestiary_no_results" = "No species found";
+"bestiary_progress_title" = "Collection Progress";
+"bestiary_milestone_25" = "25% Explorer";
+"bestiary_milestone_50" = "50% Collector";
+"bestiary_milestone_75" = "75% Researcher";
+"bestiary_milestone_100" = "Master Breeder";
+
+/* Genetic Profile (M4) */
+"genetic_profile" = "Genetic Profile";
+"genetic_purity" = "Purity Score";
+"genetic_value" = "Genetic Value";
+"genetic_tree" = "Family Tree";
+"genetic_inheritance" = "Color Inheritance";
+"genetic_traits" = "Genetic Traits";
+"genetic_trait_none" = "No notable inherited traits yet.";
+"genetic_trait_color" = "Color Variant";
+"genetic_trait_inherited_a" = "Parent A Inheritance";
+"genetic_trait_inherited_a_desc" = "Color variant inherited from Parent A.";
+"genetic_trait_inherited_b" = "Parent B Inheritance";
+"genetic_trait_inherited_b_desc" = "Color variant inherited from Parent B.";
+"genetic_trait_generation" = "Generation Trait";
+"genetic_trait_generation_value" = "Generation %d lineage";
+"genetic_trait_generation_value_tagged" = "Generation %d lineage (%@)";
+"genetic_trait_purebred" = "Purebred Lineage";
+"genetic_trait_purebred_desc" = "Highly stable bloodline and genetic consistency.";
+"genetic_trait_deep_hybrid" = "Deep Hybrid Genes";
+"genetic_trait_deep_hybrid_desc" = "Complex hybrid lineage with strong mutation potential.";
+
+/* Auction House (M5) */
+"auction_title" = "Auction House";
+"auction_my_listings" = "My Listings";
+"auction_list_btn" = "List My Animal";
+"auction_list_title" = "List at Auction";
+"auction_select_animal" = "Select animal to sell:";
+"auction_starting_price" = "Starting Price";
+"auction_recommended" = "Recommended: {price}G";
+"auction_duration" = "Auction Duration";
+"auction_unavailable_warning" = "This animal will be unavailable during the auction.";
+"auction_current_price" = "Current: {price}G";
+"auction_detail_title" = "Auction Details";
+"auction_start_btn" = "Start Auction";
+"auction_collect" = "Collect";
+"auction_live" = "Live Auction";
+"auction_seconds_left" = "seconds left";
+"auction_commission" = "Commission";
+"auction_start_failed_title" = "Unable to Start Auction";
+"auction_start_failed_no_bids" = "No bids were placed at this starting price. Try lowering the starting bid and try again.";
+"auction_start_failed_generic" = "Failed to start the auction. Please try again.";
+
+/* Shop (M5) */
+"shop_title" = "Shop";
+"shop_tab_items" = "Items";
+"shop_tab_animals" = "Animals";
+"shop_buy" = "Buy";
+"shop_empty" = "Nothing here yet. Check back soon!";
+"purchase_success" = "Purchased!";
+"shop_watch_ad" = "Watch Ad for Free Item";
+"shop_watch_ad_desc" = "Get a random item for free!";
+"shop_watch_btn" = "Watch";
+"shop_ad_reward_result" = "You got %@ for free!";
+
+/* Breeding Ad Boost (M6) */
+"breed_ad_boost" = "Rare Boost";
+"breed_ad_boost_desc" = "+5% rare chance for this breed";
+"breed_watch_ad" = "Watch Ad";
+
+/* Settings (M6) */
+"settings_title" = "Settings";
+"settings_language" = "Language";
+"settings_sound" = "Sound Effects";
+"settings_notifications" = "Notifications";
+"settings_game" = "Game";
+"settings_info" = "Info";
+"settings_version" = "Version";
+"settings_credits" = "Credits";
+"settings_credits_text" = "Haphazard Ranch\nDeveloped with love for pixel pet fans.";
+
+/* Notifications (M6) */
+"notif_breeding_title" = "Breeding Complete!";
+"notif_breeding_body" = "%@ is ready to hatch!";
+"notif_auction_title" = "Auction Finished!";
+"notif_auction_body" = "Your auction has ended. Check the results!";
+"notif_daily_title" = "Daily Reward Awaits!";
+"notif_daily_body" = "Come collect your daily reward at the farm!";
+
+/* Tutorial / Onboarding (M7) */
+"tutorial_welcome_title" = "Welcome to Haphazard Ranch!";
+"tutorial_welcome_body" = "Your pixel farm adventure begins now. Meet your first Chicken!";
+"tutorial_farm_title" = "Your Farm";
+"tutorial_farm_body" = "Feed your animals and watch them grow. Happy animals grow faster!";
+"tutorial_breed_title" = "Breeding Lab";
+"tutorial_breed_body" = "Combine two animals to discover entirely new species!";
+"tutorial_hatch_title" = "Egg Hatching";
+"tutorial_hatch_body" = "A new creature is born! Rare and Legendary grades await the lucky...";
+"tutorial_bestiary_title" = "Bestiary";
+"tutorial_bestiary_body" = "Fill your collection book and complete the ranch!";
+"tutorial_auction_title" = "Auction House";
+"tutorial_auction_body" = "Sell animals to NPC bidders and earn Gold!";
+"tutorial_items_title" = "Items & Shop";
+"tutorial_items_body" = "Use items to boost breeding and discover special animals!";
+"tutorial_next" = "Next";
+"tutorial_start" = "Start!";
+"tutorial_skip" = "Skip";
+
+/* M-02: Missing Hardcoded String Keys */
+"farm_get_chicken" = "Get a Chicken!";
+"detail_stats" = "Stats";
+"detail_level" = "Level";
+"detail_genetic_info" = "Genetic Info";
+"detail_rarity_score" = "Rarity Score";
+"detail_view_genetic_profile" = "View Genetic Profile";
+"bestiary_milestones" = "Milestones";
+"bestiary_by_family" = "By Family";
+"lineage_title" = "Lineage";
+"lineage_empty" = "No lineage yet";
+"auction_browse" = "Browse";
+"auction_no_listings" = "No animals up for auction yet.\nBe the first to list yours!";
+"shop_animals_tab" = "Animals";
+"shop_no_animals" = "No animals in stock right now.\nCheck back soon!";
+"list_no_adults" = "No adult animals ready to auction yet.\nKeep raising your animals!";
+
+/* M-04: Disabled Button State Messages */
+
+/* M-05: Empty State Messages */
+"auction_empty_state" = "The auction house is quiet...\nList your first animal to get the bidding started!";
+"shop_empty_state" = "The shelves are bare!\nNew stock arrives soon.";
+"picker_no_adults" = "None of your animals are ready yet.\nKeep them fed and happy!";
+
+/* m-15: Tutorial Skip Confirmation */
+"tut_skip_confirm" = "Skip the tutorial? You can't replay it later.";
+
+/* Genetic Profile - Extended */
+"genetic_points" = "Genetic Points";
+"genetic_g1_note" = "No parent data — G1 starter animal. Variants depend on chosen breeding partners.";
+"genetic_value_desc" = "Higher genetic value indicates stronger breeding potential and collectible worth.";
+"formula_grade" = "Grade";
+"formula_purity" = "Purity";
+"formula_generation" = "Generation";
+"formula_total" = "Total";
+"formula_total_pts" = "%d pts";
+
+/* Nickname */
+"detail_nickname_edit" = "Set Nickname";
+"detail_nickname_edit_title" = "Edit Nickname";
+"detail_nickname_placeholder" = "Enter nickname";
+"detail_nickname_help" = "This applies only to this individual.";
+"detail_nickname_save" = "Save";
+"detail_nickname_clear" = "Clear Nickname";
+
+/* Purity Tiers */
+"purity_deep_hybrid" = "Deep Hybrid";
+"purity_hybrid" = "Hybrid";
+"purity_standard" = "Standard";
+"purity_purebred" = "Purebred";
+"purity_range_deep_hybrid" = "< 30%";
+"purity_range_hybrid" = "30–49%";
+"purity_range_standard" = "50–79%";
+"purity_range_purebred" = "≥ 80%";
+"purity_desc_purebred" = "Elite bloodline. Bonus breed chance +10%.";
+"purity_desc_standard" = "Healthy mixed genes. Balanced traits.";
+"purity_desc_hybrid" = "Diverse ancestry. +5% market bonus.";
+"purity_desc_deep_hybrid" = "Complex gene pool. +10% market bonus.";
+
+/* Lineage Tree */
+"lineage_g1" = "No lineage data (G1 animal)";
+"lineage_parent_a" = "Parent A";
+"lineage_parent_b" = "Parent B";
+"lineage_gpa" = "GPA";
+"lineage_gma" = "GMA";
+"lineage_gpb" = "GPB";
+"lineage_gmb" = "GMB";
+"lineage_unknown" = "Unknown";
+
+/* Shop - Extended */
+"shop_section_mystery_boxes" = "Mystery Boxes";
+"shop_section_todays_animals" = "Today's Animals";
+"shop_refresh_countdown" = "Refreshes in %@";
+"shop_slots_count" = "%d slots";
+"shop_sold" = "Sold";
+"shop_animal_joined" = "%@ has joined your farm!";
+"item_type_element_stone" = "Element Stones";
+"item_type_fantasy_catalyst" = "Fantasy Catalysts";
+"item_type_prehistoric_catalyst" = "Prehistoric Catalysts";
+"item_type_color_variant" = "Color Variant Items";
+"item_type_size" = "Size Items";
+"item_type_utility" = "Utility Items";
+"item_type_premium" = "Premium Items";
+
+/* Auction - Extended */
+"auction_bid_history" = "Bid History";
+"auction_waiting_bids" = "Waiting for bids...";
+"auction_starting_bid" = "Starting: %dG";
+"auction_winner_announced" = "wins the auction!";
+"auction_collect_gold" = "Collect Gold (+%dG)";
+"auction_fee_label" = "Fee: %dG";
+"auction_collected" = "Collected!";
+"auction_instant_sell_title" = "Instant Sell";
+"auction_sell_for_price" = "Sell for %dG";
+"auction_sell_confirm_msg" = "Sell %@ instantly for %dG?";
+"auction_collect_btn" = "Collect";
+"auction_simulate_btn" = "Simulate";
+"auction_instant_sell_label" = "Instant Sell: %dG";
+"auction_sell_btn" = "Sell";
+"auction_status_active" = "Active";
+"auction_status_sold" = "Sold";
+"auction_status_cancelled" = "Cancelled";
+"auction_status_expired" = "Expired";
+"auction_no_animals" = "No animals available to sell yet.\nRaise your animals to adult stage first!";
+
+/* Bestiary Detail - Extended */
+"bestiary_starter" = "This is a starter species.";
+"bestiary_no_recipe" = "No specific recipe found — may result from various combinations.";
+"bestiary_required_parents" = "Required: %@ × %@";
+"bestiary_item_required" = "Item required: %@";
+
+/* Sell Confirmation */
+"sell_confirm_title" = "Quick Sell";
+"sell_confirm_body" = "Sell this animal for its market price? This cannot be undone.";
+"sell_confirm_keep" = "Keep";
+
+/* Farm - Extended */
+"farm_my_ranch" = "My Ranch";
+"farm_reward_received" = "received!";
+
+/* Auction - VIP */
+"auction_vip_rate" = "VIP Rate: %d%%";
+
+/* Mystery Box Results */
+"shop_box_opened" = "Box opened!";
+"shop_box_got_animal_common" = "🎉 Got %@! (Common)";
+"shop_box_got_animal_grade" = "🎉 Got %@! (%@)";
+"shop_box_got_item_sparkle" = "✨ Got %@!";
+"shop_box_got_rare_animal" = "🌟 RARE! Got %@!";
+"shop_box_got_item_type" = "✨ Got %@! (%@)";
+"shop_box_got_multiple_items" = "Got %@!";
+
+/* Item Picker */
+"item_picker_title" = "Select Item";
+"item_picker_empty_title" = "No items in your bag";
+"item_picker_empty_body" = "Buy items from the Shop to use them here.";
+
+/* Farm - Ad Reward Banner */
+"farm_ad_loading" = "Loading ad…";
+"farm_watch_ad_reward" = "Watch Ad for 1,000G";
+"farm_ad_reward_amount" = "+1,000G";
+
+/* Auction - Sort */
+"auction_sort_newest" = "Latest";
+"auction_sort_highest" = "Highest Price";
+
+/* Settings - Reset */
+"settings_reset_section" = "Reset";
+"settings_reset" = "Reset All Data";
+"settings_reset_footer" = "Deletes all animals, items, gold, and auction history.";
+"settings_reset_confirm_title" = "Reset Game?";
+"settings_reset_confirm_message" = "All animals, items, gold, and auction history will be permanently deleted. This cannot be undone.";
+"settings_reset_confirm_btn" = "Reset";
+
+/* Auction - History */
+"auction_history" = "History";
+"auction_history_empty" = "No sales history yet.\nSell your first animal at auction!";
+"auction_history_winner" = "Won by: %@";
+"breed_ad_finish_now" = "Watch Ad to Finish Now";
+"breed_ad_finish_desc" = "Watch an ad to instantly complete breeding and hatching.";

@@ -1,0 +1,393 @@
+/* App Identity */
+"app_tagline" = "교배하고. 발견하고. 모두 모아보세요.";
+"app_subtitle" = "픽셀 동물 교배 & 수집";
+
+/* Main Farm Screen */
+"farm_gold" = "%dG";
+"farm_gem" = "%d";
+"farm_empty" = "농장이 조용하네요... 동물을 교배해서 활기를 불어넣어 봐요!";
+"farm_slot_empty" = "빈 칸";
+"farm_slot_expand" = "+ 확장";
+"farm_expand_title" = "농장 확장";
+"farm_expand_body" = "%dG로 동물 칸을 하나 추가할까요?";
+"farm_breeding_banner" = "교배 진행 중... %@ 남음";
+"farm_hatching_banner" = "알 부화 중... %@ 남음";
+
+/* Animal Detail & Interaction */
+"action_detail" = "프로필 보기";
+
+"stat_level" = "Lv.%d";
+
+"stage_egg" = "알";
+"stage_baby" = "아기";
+"stage_young" = "청소년";
+"stage_adult" = "성체";
+
+"detail_title" = "동물 상세";
+"detail_species" = "종류";
+"detail_grade" = "등급";
+"detail_obtained" = "획득일";
+"detail_parents" = "부모";
+"detail_parents_val" = "%@ x %@";
+"detail_btn_breed" = "교배 시작";
+"detail_btn_auction" = "경매에 올리기";
+"detail_btn_sell" = "즉시 판매";
+"detail_immature" = "성체가 되어야 사용할 수 있어요.";
+"detail_cooldown" = "교배 쿨다운: %@ 남음";
+"detail_in_auction" = "경매 진행 중";
+
+"levelup" = "레벨 업! Lv.%d";
+
+/* Animal Grades & Color Variants */
+"grade_common" = "Common";
+"grade_uncommon" = "Uncommon";
+"grade_rare" = "Rare";
+"grade_epic" = "Epic";
+"grade_legendary" = "Legendary";
+
+"result_common" = "Common";
+"result_uncommon" = "Uncommon!";
+"result_rare" = "Rare!";
+"result_epic" = "Epic!!";
+"result_legendary" = "LEGENDARY!!!";
+"result_new_animal" = "%@을(를) 발견했어요!";
+"result_bestiary_add" = "도감에 등록되었습니다!";
+"result_duplicate" = "%@ — 이미 발견한 동물이에요!";
+"result_confirm" = "목장으로 데려가기";
+"result_view_bestiary" = "도감에서 보기";
+
+"variant_normal" = "Normal";
+"variant_spotted" = "Spotted";
+"variant_melanistic" = "Melanistic";
+"variant_albino" = "Albino";
+"variant_golden" = "Golden";
+"variant_shiny" = "Shiny";
+"variant_discovered" = "%@ %@ 발견! 희귀한 색상 변이!";
+
+/* Error & Empty States */
+"err_no_gold" = "골드가 부족해요.";
+"err_no_gems" = "보석이 부족해요.";
+"err_go_shop" = "상점으로 이동";
+"err_breed_in_progress" = "이미 교배가 진행 중이에요. 완료될 때까지 기다려 주세요!";
+"err_breed_cooldown" = "%@이(가) 아직 쉬고 있어요. %@ 후에 다시 가능해요.";
+"err_breed_same" = "같은 동물끼리는 교배할 수 없어요!";
+"err_farm_full" = "농장이 가득 찼어요! 동물을 판매하거나 농장을 확장해 보세요.";
+"err_no_animals" = "선택할 수 있는 동물이 없어요.";
+"err_no_adults" = "교배 가능한 성체 동물이 없어요.";
+"err_network" = "연결이 끊겼어요. 네트워크를 확인해 주세요.";
+"err_retry" = "다시 시도";
+"err_generic" = "오류가 발생했어요. 다시 시도해 주세요.";
+"err_close" = "닫기";
+
+/* Tab Bar & Navigation */
+"tab_farm" = "농장";
+"tab_breed" = "교배";
+"tab_bestiary" = "도감";
+"tab_auction" = "경매";
+"tab_shop" = "상점";
+
+/* General Buttons */
+"btn_ok" = "확인";
+"btn_cancel" = "취소";
+"btn_confirm" = "확인";
+"btn_close" = "닫기";
+"btn_back" = "뒤로";
+"btn_yes" = "네";
+"btn_no" = "아니요";
+
+/* Terminology */
+"term_gold" = "골드 (G)";
+"term_gem" = "보석";
+"term_breeding" = "교배";
+"term_hatching" = "부화";
+"term_bestiary" = "도감";
+"term_auction" = "경매";
+"term_farm" = "농장";
+
+/* Breeding Lab (M3) */
+"breed_title" = "브리딩 랩";
+"breed_select" = "선택";
+"breed_select_parent" = "동물 선택";
+"breed_select_item" = "아이템 없음";
+"breed_fee" = "브리딩 비용: %dG";
+"breed_btn" = "교배 시작하기";
+"breed_in_progress" = "브리딩 중... %@ 남음";
+"breed_hatching" = "부화 중... %@ 남음";
+"breed_result_title" = "부화 결과!";
+"breed_new_discovery" = "새로운 발견!";
+"breed_probability" = "결과 확률";
+"breed_adult_only" = "성체 동물만 선택 가능";
+"breed_on_cooldown" = "쿨다운: %@";
+
+/* Bestiary (M4) */
+"bestiary_title" = "도감";
+"bestiary_discovered" = "%d / %d 발견";
+"bestiary_filter_all" = "전체";
+"bestiary_locked" = "???";
+"bestiary_first_discovered" = "최초 발견";
+"bestiary_recipes" = "교배 힌트";
+"bestiary_variants" = "색상 변이";
+"bestiary_no_results" = "종을 찾을 수 없습니다";
+"bestiary_progress_title" = "수집 진행도";
+"bestiary_milestone_25" = "탐험가 25%";
+"bestiary_milestone_50" = "수집가 50%";
+"bestiary_milestone_75" = "연구자 75%";
+"bestiary_milestone_100" = "마스터 브리더";
+
+/* Genetic Profile (M4) */
+"genetic_profile" = "유전 프로필";
+"genetic_purity" = "순수도";
+"genetic_value" = "유전 가치";
+"genetic_tree" = "가계도";
+"genetic_inheritance" = "색상 유전";
+"genetic_traits" = "유전 특성";
+"genetic_trait_none" = "아직 표시할 유전 특성이 없어요.";
+"genetic_trait_color" = "색상 변이";
+"genetic_trait_inherited_a" = "부모 A 유전";
+"genetic_trait_inherited_a_desc" = "부모 A에게서 색상 변이를 물려받았어요.";
+"genetic_trait_inherited_b" = "부모 B 유전";
+"genetic_trait_inherited_b_desc" = "부모 B에게서 색상 변이를 물려받았어요.";
+"genetic_trait_generation" = "세대 특성";
+"genetic_trait_generation_value" = "%d세대 혈통";
+"genetic_trait_generation_value_tagged" = "%d세대 혈통 (%@)";
+"genetic_trait_purebred" = "순혈 혈통";
+"genetic_trait_purebred_desc" = "유전 안정성이 높은 고순도 혈통입니다.";
+"genetic_trait_deep_hybrid" = "심화 하이브리드 유전자";
+"genetic_trait_deep_hybrid_desc" = "복합 교배가 누적된 변이 잠재력이 높은 혈통입니다.";
+
+/* Auction House (M5) */
+"auction_title" = "경매장";
+"auction_my_listings" = "내 경매";
+"auction_list_btn" = "동물 등록하기";
+"auction_list_title" = "경매 등록";
+"auction_select_animal" = "판매할 동물 선택:";
+"auction_starting_price" = "시작가";
+"auction_recommended" = "권장: {price}G";
+"auction_duration" = "경매 기간";
+"auction_unavailable_warning" = "등록 중에는 이 동물을 이용할 수 없어요.";
+"auction_current_price" = "현재가: {price}G";
+"auction_detail_title" = "경매 상세";
+"auction_start_btn" = "경매 시작하기";
+"auction_collect" = "받기";
+"auction_live" = "실시간 경매";
+"auction_seconds_left" = "초 남음";
+"auction_commission" = "수수료";
+"auction_start_failed_title" = "경매를 시작할 수 없어요";
+"auction_start_failed_no_bids" = "현재 시작가에서는 입찰이 발생하지 않았어요. 시작가를 조금 낮춰 다시 시도해 주세요.";
+"auction_start_failed_generic" = "경매를 시작하지 못했습니다. 잠시 후 다시 시도해 주세요.";
+
+/* Shop (M5) */
+"shop_title" = "상점";
+"shop_tab_items" = "아이템";
+"shop_tab_animals" = "동물";
+"shop_buy" = "구매";
+"shop_empty" = "아직 아무것도 없어요. 곧 다시 확인해 주세요!";
+"purchase_success" = "구매 완료!";
+"shop_watch_ad" = "광고 보고 무료 아이템 받기";
+"shop_watch_ad_desc" = "랜덤 아이템을 무료로 받아보세요!";
+"shop_watch_btn" = "광고 보기";
+"shop_ad_reward_result" = "%@을(를) 무료로 받았어요!";
+
+/* Breeding Ad Boost (M6) */
+"breed_ad_boost" = "레어 부스트";
+"breed_ad_boost_desc" = "이번 교배 레어 확률 +5%";
+"breed_watch_ad" = "광고 보고 부스트 받기";
+
+/* Settings (M6) */
+"settings_title" = "설정";
+"settings_language" = "언어";
+"settings_sound" = "효과음";
+"settings_notifications" = "알림";
+"settings_game" = "게임";
+"settings_info" = "정보";
+"settings_version" = "버전";
+"settings_credits" = "크레딧";
+"settings_credits_text" = "얼렁뚱땅 목장\n픽셀 동물 팬을 위해 정성껏 만들었습니다.";
+
+/* Notifications (M6) */
+"notif_breeding_title" = "교배 완료!";
+"notif_breeding_body" = "%@의 부화 준비가 끝났어요!";
+"notif_auction_title" = "경매 종료!";
+"notif_auction_body" = "경매가 끝났습니다. 결과를 확인해 보세요!";
+"notif_daily_title" = "일일 보상이 기다려요!";
+"notif_daily_body" = "농장에서 일일 보상을 수령하세요!";
+
+/* Tutorial / Onboarding (M7) */
+"tutorial_welcome_title" = "얼렁뚱땅 목장에 오신 걸 환영해요!";
+"tutorial_welcome_body" = "나만의 픽셀 농장 모험이 시작됩니다. 첫 번째 닭을 만나보세요!";
+"tutorial_farm_title" = "나의 농장";
+"tutorial_farm_body" = "먹이를 주고 성장시켜요. 행복한 동물이 더 빨리 자라요!";
+"tutorial_breed_title" = "교배소";
+"tutorial_breed_body" = "두 동물을 합쳐 새로운 종을 발견해 보세요!";
+"tutorial_hatch_title" = "알 부화";
+"tutorial_hatch_body" = "새로운 생명이 탄생해요! 운이 좋으면 희귀한 등급이 나올지도...";
+"tutorial_bestiary_title" = "도감";
+"tutorial_bestiary_body" = "도감을 채워 목장을 완성해 보세요!";
+"tutorial_auction_title" = "경매장";
+"tutorial_auction_body" = "동물을 NPC에게 팔아 골드를 모아요!";
+"tutorial_items_title" = "아이템 & 상점";
+"tutorial_items_body" = "아이템으로 교배를 부스트하고 특별한 동물을 만들어요!";
+"tutorial_next" = "다음";
+"tutorial_start" = "시작하기!";
+"tutorial_skip" = "건너뛰기";
+
+/* M-02: 누락된 하드코딩 문자열 키 */
+"farm_get_chicken" = "치킨을 데려오세요!";
+"detail_stats" = "능력치";
+"detail_level" = "레벨";
+"detail_genetic_info" = "유전 정보";
+"detail_rarity_score" = "희귀도 점수";
+"detail_view_genetic_profile" = "유전 프로필 보기";
+"bestiary_milestones" = "마일스톤";
+"bestiary_by_family" = "계열별";
+"lineage_title" = "혈통";
+"lineage_empty" = "아직 혈통 정보가 없어요";
+"auction_browse" = "둘러보기";
+"auction_no_listings" = "아직 경매에 등록된 동물이 없어요.\n첫 번째로 등록해 보세요!";
+"shop_animals_tab" = "동물";
+"shop_no_animals" = "지금은 동물이 없어요.\n곧 다시 확인해 주세요!";
+"list_no_adults" = "아직 경매할 수 있는 성체가 없어요.\n동물을 계속 키워 보세요!";
+
+/* M-04: 비활성 버튼 상태 메시지 */
+
+/* M-05: 빈 상태 메시지 */
+"auction_empty_state" = "경매장이 조용하네요...\n첫 동물을 등록해서 입찰을 시작해 봐요!";
+"shop_empty_state" = "진열대가 텅 비었어요!\n곧 새 상품이 들어올 거예요.";
+"picker_no_adults" = "아직 준비된 동물이 없어요.\n먹이를 주고 행복하게 키워 주세요!";
+
+/* m-15: 튜토리얼 건너뛰기 확인 */
+"tut_skip_confirm" = "튜토리얼을 건너뛸까요? 나중에 다시 볼 수 없어요.";
+
+/* Genetic Profile - Extended */
+"genetic_points" = "유전 포인트";
+"genetic_g1_note" = "부모 데이터 없음 — G1 스타터 동물. 변이는 선택한 교배 파트너에 따라 달라집니다.";
+"genetic_value_desc" = "높은 유전 가치는 더 강한 교배 잠재력과 수집 가치를 나타냅니다.";
+"formula_grade" = "등급";
+"formula_purity" = "순도";
+"formula_generation" = "세대";
+"formula_total" = "합계";
+"formula_total_pts" = "%d pts";
+
+/* Nickname */
+"detail_nickname_edit" = "별명 설정";
+"detail_nickname_edit_title" = "별명 변경";
+"detail_nickname_placeholder" = "별명을 입력하세요";
+"detail_nickname_help" = "해당 개체에만 적용됩니다.";
+"detail_nickname_save" = "저장";
+"detail_nickname_clear" = "별명 지우기";
+
+/* Purity Tiers */
+"purity_deep_hybrid" = "심층 혼혈";
+"purity_hybrid" = "혼혈";
+"purity_standard" = "스탠다드";
+"purity_purebred" = "순혈";
+"purity_range_deep_hybrid" = "< 30%";
+"purity_range_hybrid" = "30–49%";
+"purity_range_standard" = "50–79%";
+"purity_range_purebred" = "≥ 80%";
+"purity_desc_purebred" = "엘리트 혈통. 교배 확률 +10%.";
+"purity_desc_standard" = "건강한 혼합 유전자. 균형 잡힌 특성.";
+"purity_desc_hybrid" = "다양한 혈통. +5% 시장 보너스.";
+"purity_desc_deep_hybrid" = "복잡한 유전자 풀. +10% 시장 보너스.";
+
+/* Lineage Tree */
+"lineage_g1" = "혈통 데이터 없음 (G1 동물)";
+"lineage_parent_a" = "부모 A";
+"lineage_parent_b" = "부모 B";
+"lineage_gpa" = "GPA";
+"lineage_gma" = "GMA";
+"lineage_gpb" = "GPB";
+"lineage_gmb" = "GMB";
+"lineage_unknown" = "알 수 없음";
+
+/* Shop - Extended */
+"shop_section_mystery_boxes" = "미스터리 박스";
+"shop_section_todays_animals" = "오늘의 동물";
+"shop_refresh_countdown" = "%@ 후 새로고침";
+"shop_slots_count" = "%d 슬롯";
+"shop_sold" = "판매됨";
+"shop_animal_joined" = "%@이(가) 농장에 합류했습니다!";
+"item_type_element_stone" = "원소 스톤";
+"item_type_fantasy_catalyst" = "판타지 촉매";
+"item_type_prehistoric_catalyst" = "선사 촉매";
+"item_type_color_variant" = "색상 변형 아이템";
+"item_type_size" = "크기 아이템";
+"item_type_utility" = "유틸리티 아이템";
+"item_type_premium" = "프리미엄 아이템";
+
+/* Auction - Extended */
+"auction_bid_history" = "입찰 기록";
+"auction_waiting_bids" = "입찰 대기 중...";
+"auction_starting_bid" = "시작가: %dG";
+"auction_winner_announced" = "이(가) 낙찰되었습니다!";
+"auction_collect_gold" = "골드 수령 (+%dG)";
+"auction_fee_label" = "수수료: %dG";
+"auction_collected" = "수령 완료!";
+"auction_instant_sell_title" = "즉시 판매";
+"auction_sell_for_price" = "%dG에 판매";
+"auction_sell_confirm_msg" = "%@을(를) %dG에 즉시 판매할까요?";
+"auction_collect_btn" = "보상 받기";
+"auction_simulate_btn" = "시뮬레이트";
+"auction_instant_sell_label" = "즉시 판매: %dG";
+"auction_sell_btn" = "즉시 판매";
+"auction_status_active" = "진행 중";
+"auction_status_sold" = "낙찰";
+"auction_status_cancelled" = "취소됨";
+"auction_status_expired" = "만료됨";
+"auction_no_animals" = "판매 가능한 동물이 없습니다.\n동물을 성체로 성장시켜보세요!";
+
+/* Bestiary Detail - Extended */
+"bestiary_starter" = "이 종은 스타터 종입니다.";
+"bestiary_no_recipe" = "특정 레시피를 찾을 수 없습니다 — 다양한 조합에서 나타날 수 있습니다.";
+"bestiary_required_parents" = "필수: %@ × %@";
+"bestiary_item_required" = "필요 아이템: %@";
+
+/* Sell Confirmation */
+"sell_confirm_title" = "즉시판매";
+"sell_confirm_body" = "이 동물을 시장 가격에 판매할까요? 되돌릴 수 없어요.";
+"sell_confirm_keep" = "계속 키우기";
+
+/* Farm - Extended */
+"farm_my_ranch" = "나의 농장";
+"farm_reward_received" = "수령!";
+
+/* Auction - VIP */
+"auction_vip_rate" = "VIP 요율: %d%%";
+
+/* Mystery Box Results */
+"shop_box_opened" = "박스 개봉!";
+"shop_box_got_animal_common" = "🎉 %@ 획득! (Common)";
+"shop_box_got_animal_grade" = "🎉 %@ 획득! (%@)";
+"shop_box_got_item_sparkle" = "✨ %@ 획득!";
+"shop_box_got_rare_animal" = "🌟 RARE! %@ 획득!";
+"shop_box_got_item_type" = "✨ %@ 획득! (%@)";
+"shop_box_got_multiple_items" = "%@ 획득!";
+
+/* Item Picker */
+"item_picker_title" = "아이템 선택";
+"item_picker_empty_title" = "보유한 아이템이 없어요";
+"item_picker_empty_body" = "상점에서 아이템을 구매해 보세요";
+
+/* Farm - Ad Reward Banner */
+"farm_ad_loading" = "광고 불러오는 중…";
+"farm_watch_ad_reward" = "광고 보고 1,000G 받기";
+"farm_ad_reward_amount" = "+1,000G";
+
+/* Auction - Sort */
+"auction_sort_newest" = "최신순";
+"auction_sort_highest" = "최고가순";
+
+/* Settings - Reset */
+"settings_reset_section" = "초기화";
+"settings_reset" = "데이터 초기화";
+"settings_reset_footer" = "모든 동물, 아이템, 골드, 경매 기록이 삭제됩니다.";
+"settings_reset_confirm_title" = "게임을 초기화할까요?";
+"settings_reset_confirm_message" = "모든 동물, 아이템, 골드, 경매 기록이 영구적으로 삭제됩니다. 이 작업은 되돌릴 수 없습니다.";
+"settings_reset_confirm_btn" = "초기화 실행";
+
+/* Auction - History */
+"auction_history" = "기록";
+"auction_history_empty" = "아직 거래 기록이 없어요.\n첫 번째 경매를 진행해 보세요!";
+"auction_history_winner" = "낙찰자: %@";
+"breed_ad_finish_now" = "광고 보고 즉시 완료";
+"breed_ad_finish_desc" = "광고를 보면 브리딩과 부화를 즉시 완료해요.";

@@ -1,0 +1,1090 @@
+[
+    {
+        "id": "B36",
+        "name": "Dragon Whelp",
+        "family": "legendary",
+        "typeTags": [
+            "Mythical",
+            "Fire"
+        ],
+        "grade": "uncommon",
+        "basePrice": 500,
+        "unlockMethod": "Lizard × Eagle + Dragon Scale",
+        "requiredParentAId": "B19",
+        "requiredParentBId": "B04",
+        "requiredItemId": "FC01",
+        "mutationProbability": null
+    },
+    {
+        "id": "B37",
+        "name": "Phoenix Chick",
+        "family": "legendary",
+        "typeTags": [
+            "Mythical",
+            "Fire"
+        ],
+        "grade": "uncommon",
+        "basePrice": 500,
+        "unlockMethod": "Flamingo × Crow + Phoenix Feather",
+        "requiredParentAId": "B07",
+        "requiredParentBId": "B08",
+        "requiredItemId": "FC02",
+        "mutationProbability": null
+    },
+    {
+        "id": "B38",
+        "name": "Unicorn Foal",
+        "family": "legendary",
+        "typeTags": [
+            "Mythical",
+            "Light"
+        ],
+        "grade": "uncommon",
+        "basePrice": 500,
+        "unlockMethod": "Horse × Sheep + Unicorn Horn",
+        "requiredParentAId": "B12",
+        "requiredParentBId": "B17",
+        "requiredItemId": "FC03",
+        "mutationProbability": null
+    },
+    {
+        "id": "B39",
+        "name": "Griffin Cub",
+        "family": "legendary",
+        "typeTags": [
+            "Mythical",
+            "Sky"
+        ],
+        "grade": "uncommon",
+        "basePrice": 500,
+        "unlockMethod": "Eagle × Bear + Griffin Talon",
+        "requiredParentAId": "B04",
+        "requiredParentBId": "B15",
+        "requiredItemId": "FC04",
+        "mutationProbability": null
+    },
+    {
+        "id": "B40",
+        "name": "Pegasus Foal",
+        "family": "legendary",
+        "typeTags": [
+            "Mythical",
+            "Sky"
+        ],
+        "grade": "uncommon",
+        "basePrice": 500,
+        "unlockMethod": "Horse × Eagle + Pegasus Plume",
+        "requiredParentAId": "B12",
+        "requiredParentBId": "B04",
+        "requiredItemId": "FC05",
+        "mutationProbability": null
+    },
+    {
+        "id": "B41",
+        "name": "Kitsune Kit",
+        "family": "legendary",
+        "typeTags": [
+            "Mythical",
+            "Shadow"
+        ],
+        "grade": "uncommon",
+        "basePrice": 500,
+        "unlockMethod": "Fox × Cat + Kitsune Bead",
+        "requiredParentAId": "B13",
+        "requiredParentBId": "B09",
+        "requiredItemId": "FC06",
+        "mutationProbability": null
+    },
+    {
+        "id": "B44",
+        "name": "Golem Core",
+        "family": "legendary",
+        "typeTags": [
+            "Mythical",
+            "Earth"
+        ],
+        "grade": "uncommon",
+        "basePrice": 500,
+        "unlockMethod": "Turtle × Bear + Golem Heart",
+        "requiredParentAId": "B20",
+        "requiredParentBId": "B15",
+        "requiredItemId": "FC09",
+        "mutationProbability": null
+    },
+    {
+        "id": "B45",
+        "name": "Chimera Pup",
+        "family": "legendary",
+        "typeTags": [
+            "Mythical",
+            "Shadow"
+        ],
+        "grade": "uncommon",
+        "basePrice": 500,
+        "unlockMethod": "Wolf × Snake + Chimera Blood",
+        "requiredParentAId": "B16",
+        "requiredParentBId": "B21",
+        "requiredItemId": "FC10",
+        "mutationProbability": null
+    },
+    {
+        "id": "B72",
+        "name": "Saber-tooth Cub",
+        "family": "legendary",
+        "typeTags": [
+            "Feline",
+            "Earth"
+        ],
+        "grade": "epic",
+        "basePrice": 18000,
+        "unlockMethod": "Tiger Cub × Bear + Ancient Amber",
+        "requiredParentAId": "B65",
+        "requiredParentBId": "B15",
+        "requiredItemId": "PC02",
+        "mutationProbability": null
+    },
+    {
+        "id": "B79",
+        "name": "Dire Wolf",
+        "family": "legendary",
+        "typeTags": [
+            "Canine",
+            "Earth"
+        ],
+        "grade": "rare",
+        "basePrice": 4000,
+        "unlockMethod": "Wolf × Bear + Earth Core",
+        "requiredParentAId": "B16",
+        "requiredParentBId": "B15",
+        "requiredItemId": "ES07",
+        "mutationProbability": null
+    },
+    {
+        "id": "B80",
+        "name": "Hellhound Pup",
+        "family": "legendary",
+        "typeTags": [
+            "Canine",
+            "Fire"
+        ],
+        "grade": "epic",
+        "basePrice": 15000,
+        "unlockMethod": "Dire Wolf × Dragon Whelp + Flame Stone",
+        "requiredParentAId": "B79",
+        "requiredParentBId": "B36",
+        "requiredItemId": "ES01",
+        "mutationProbability": null
+    },
+    {
+        "id": "B81",
+        "name": "Winter Wolf",
+        "family": "legendary",
+        "typeTags": [
+            "Canine",
+            "Ice"
+        ],
+        "grade": "rare",
+        "basePrice": 5000,
+        "unlockMethod": "Arctic Fox × Wolf + Frost Crystal",
+        "requiredParentAId": "B76",
+        "requiredParentBId": "B16",
+        "requiredItemId": "ES02",
+        "mutationProbability": null
+    },
+    {
+        "id": "B92",
+        "name": "Ember Sprite",
+        "family": "legendary",
+        "typeTags": [
+            "Spirit",
+            "Fire"
+        ],
+        "grade": "common",
+        "basePrice": 100,
+        "unlockMethod": "Firefly × Lizard (5% mutation)",
+        "requiredParentAId": "B33",
+        "requiredParentBId": "B19",
+        "requiredItemId": null,
+        "mutationProbability": 0.05
+    },
+    {
+        "id": "B93",
+        "name": "Frost Sprite",
+        "family": "legendary",
+        "typeTags": [
+            "Spirit",
+            "Ice"
+        ],
+        "grade": "common",
+        "basePrice": 100,
+        "unlockMethod": "Jellyfish × Penguin (5% mutation)",
+        "requiredParentAId": "B30",
+        "requiredParentBId": "B06",
+        "requiredItemId": null,
+        "mutationProbability": 0.05
+    },
+    {
+        "id": "B94",
+        "name": "Storm Wisp",
+        "family": "legendary",
+        "typeTags": [
+            "Spirit",
+            "Electric"
+        ],
+        "grade": "uncommon",
+        "basePrice": 1000,
+        "unlockMethod": "Electric Eel × Eagle + Thunder Orb",
+        "requiredParentAId": "B105",
+        "requiredParentBId": "B04",
+        "requiredItemId": "ES03",
+        "mutationProbability": null
+    },
+    {
+        "id": "B95",
+        "name": "Nature Spirit",
+        "family": "legendary",
+        "typeTags": [
+            "Spirit",
+            "Nature"
+        ],
+        "grade": "rare",
+        "basePrice": 3000,
+        "unlockMethod": "Tree Frog × Butterfly + Nature Seed",
+        "requiredParentAId": "B51",
+        "requiredParentBId": "B31",
+        "requiredItemId": "ES04",
+        "mutationProbability": null
+    },
+    {
+        "id": "B96",
+        "name": "Shadow Wraith",
+        "family": "legendary",
+        "typeTags": [
+            "Spirit",
+            "Shadow"
+        ],
+        "grade": "rare",
+        "basePrice": 5500,
+        "unlockMethod": "Moth × Kitsune Kit + Shadow Gem",
+        "requiredParentAId": "B115",
+        "requiredParentBId": "B41",
+        "requiredItemId": "ES05",
+        "mutationProbability": null
+    },
+    {
+        "id": "B97",
+        "name": "Light Guardian",
+        "family": "legendary",
+        "typeTags": [
+            "Spirit",
+            "Light"
+        ],
+        "grade": "rare",
+        "basePrice": 6500,
+        "unlockMethod": "Peacock × Unicorn Foal + Light Prism",
+        "requiredParentAId": "B54",
+        "requiredParentBId": "B38",
+        "requiredItemId": "ES06",
+        "mutationProbability": null
+    },
+    {
+        "id": "B109",
+        "name": "Megalodon Pup",
+        "family": "legendary",
+        "typeTags": [
+            "Aquatic",
+            "Shadow"
+        ],
+        "grade": "epic",
+        "basePrice": 22000,
+        "unlockMethod": "Shark × Whale + Fossil Shard",
+        "requiredParentAId": "B104",
+        "requiredParentBId": "B29",
+        "requiredItemId": "PC01",
+        "mutationProbability": null
+    },
+    {
+        "id": "B120",
+        "name": "Velociraptor Kit",
+        "family": "legendary",
+        "typeTags": [
+            "Prehistoric",
+            "Sky"
+        ],
+        "grade": "uncommon",
+        "basePrice": 1800,
+        "unlockMethod": "Lizard × Eagle + Ancient Amber",
+        "requiredParentAId": "B19",
+        "requiredParentBId": "B04",
+        "requiredItemId": "PC02",
+        "mutationProbability": null
+    },
+    {
+        "id": "B121",
+        "name": "Pterodactyl Chick",
+        "family": "legendary",
+        "typeTags": [
+            "Prehistoric",
+            "Sky"
+        ],
+        "grade": "uncommon",
+        "basePrice": 1800,
+        "unlockMethod": "Eagle × Dragonfly + Ancient Amber",
+        "requiredParentAId": "B04",
+        "requiredParentBId": "B35",
+        "requiredItemId": "PC02",
+        "mutationProbability": null
+    },
+    {
+        "id": "B122",
+        "name": "Dodo",
+        "family": "legendary",
+        "typeTags": [
+            "Prehistoric",
+            "Earth"
+        ],
+        "grade": "uncommon",
+        "basePrice": 1500,
+        "unlockMethod": "Chicken × Turtle + Ancient Amber",
+        "requiredParentAId": "B01",
+        "requiredParentBId": "B20",
+        "requiredItemId": "PC02",
+        "mutationProbability": null
+    },
+    {
+        "id": "B123",
+        "name": "Archaeopteryx",
+        "family": "legendary",
+        "typeTags": [
+            "Prehistoric",
+            "Sky"
+        ],
+        "grade": "rare",
+        "basePrice": 4000,
+        "unlockMethod": "Crow × Lizard + Ancient Amber",
+        "requiredParentAId": "B08",
+        "requiredParentBId": "B19",
+        "requiredItemId": "PC02",
+        "mutationProbability": null
+    },
+    {
+        "id": "B124",
+        "name": "T-Rex Hatchling",
+        "family": "legendary",
+        "typeTags": [
+            "Prehistoric",
+            "Fire"
+        ],
+        "grade": "epic",
+        "basePrice": 20000,
+        "unlockMethod": "Crocodile × Eagle + Fossil Shard",
+        "requiredParentAId": "B24",
+        "requiredParentBId": "B04",
+        "requiredItemId": "PC01",
+        "mutationProbability": null
+    },
+    {
+        "id": "B125",
+        "name": "Triceratops Calf",
+        "family": "legendary",
+        "typeTags": [
+            "Prehistoric",
+            "Earth"
+        ],
+        "grade": "rare",
+        "basePrice": 5000,
+        "unlockMethod": "Turtle × Bear + Fossil Shard",
+        "requiredParentAId": "B20",
+        "requiredParentBId": "B15",
+        "requiredItemId": "PC01",
+        "mutationProbability": null
+    },
+    {
+        "id": "B126",
+        "name": "Mammoth Calf",
+        "family": "legendary",
+        "typeTags": [
+            "Prehistoric",
+            "Ice"
+        ],
+        "grade": "epic",
+        "basePrice": 18000,
+        "unlockMethod": "Elephant Calf × Bear + Fossil Shard",
+        "requiredParentAId": "B82",
+        "requiredParentBId": "B15",
+        "requiredItemId": "PC01",
+        "mutationProbability": null
+    },
+    {
+        "id": "B127",
+        "name": "Brachiosaurus Baby",
+        "family": "legendary",
+        "typeTags": [
+            "Prehistoric",
+            "Nature"
+        ],
+        "grade": "rare",
+        "basePrice": 4500,
+        "unlockMethod": "Giraffe Calf × Turtle + Fossil Shard",
+        "requiredParentAId": "B83",
+        "requiredParentBId": "B20",
+        "requiredItemId": "PC01",
+        "mutationProbability": null
+    },
+    {
+        "id": "B128",
+        "name": "Cerberus Pup",
+        "family": "legendary",
+        "typeTags": [
+            "Mythical",
+            "Fire"
+        ],
+        "grade": "uncommon",
+        "basePrice": 2000,
+        "unlockMethod": "Wolf × Dog + Kitsune Bead",
+        "requiredParentAId": "B16",
+        "requiredParentBId": "B10",
+        "requiredItemId": "FC06",
+        "mutationProbability": null
+    },
+    {
+        "id": "B129",
+        "name": "Naga Hatchling",
+        "family": "legendary",
+        "typeTags": [
+            "Mythical",
+            "Water"
+        ],
+        "grade": "uncommon",
+        "basePrice": 1500,
+        "unlockMethod": "Snake × Seahorse + Naga Fang",
+        "requiredParentAId": "B21",
+        "requiredParentBId": "B26",
+        "requiredItemId": "FC16",
+        "mutationProbability": null
+    },
+    {
+        "id": "B130",
+        "name": "Sylph Wisp",
+        "family": "legendary",
+        "typeTags": [
+            "Mythical",
+            "Sky"
+        ],
+        "grade": "rare",
+        "basePrice": 2500,
+        "unlockMethod": "Butterfly × Eagle + Spirit Essence",
+        "requiredParentAId": "B31",
+        "requiredParentBId": "B04",
+        "requiredItemId": "ES09",
+        "mutationProbability": null
+    },
+    {
+        "id": "B131",
+        "name": "Hydra Spawn",
+        "family": "legendary",
+        "typeTags": [
+            "Mythical",
+            "Shadow"
+        ],
+        "grade": "rare",
+        "basePrice": 6000,
+        "unlockMethod": "Snake × Crocodile + Fairy Dust",
+        "requiredParentAId": "B21",
+        "requiredParentBId": "B24",
+        "requiredItemId": "FC08",
+        "mutationProbability": null
+    },
+    {
+        "id": "B132",
+        "name": "Sphinx Cub",
+        "family": "legendary",
+        "typeTags": [
+            "Mythical",
+            "Light"
+        ],
+        "grade": "rare",
+        "basePrice": 6000,
+        "unlockMethod": "Lion Cub × Eagle + Sphinx Riddle",
+        "requiredParentAId": "B64",
+        "requiredParentBId": "B04",
+        "requiredItemId": "FC13",
+        "mutationProbability": null
+    },
+    {
+        "id": "B133",
+        "name": "Manticore Cub",
+        "family": "legendary",
+        "typeTags": [
+            "Mythical",
+            "Fire"
+        ],
+        "grade": "epic",
+        "basePrice": 20000,
+        "unlockMethod": "Lion Cub × Scorpion + Manticore Spine",
+        "requiredParentAId": "B64",
+        "requiredParentBId": "B116",
+        "requiredItemId": "FC20",
+        "mutationProbability": null
+    },
+    {
+        "id": "B134",
+        "name": "Thunderbird Chick",
+        "family": "legendary",
+        "typeTags": [
+            "Mythical",
+            "Electric"
+        ],
+        "grade": "epic",
+        "basePrice": 15000,
+        "unlockMethod": "Eagle × Dragon Whelp + Thunderbird Feather",
+        "requiredParentAId": "B04",
+        "requiredParentBId": "B36",
+        "requiredItemId": "FC15",
+        "mutationProbability": null
+    },
+    {
+        "id": "B135",
+        "name": "Qilin",
+        "family": "legendary",
+        "typeTags": [
+            "Mythical",
+            "Spirit"
+        ],
+        "grade": "legendary",
+        "basePrice": 30000,
+        "unlockMethod": "Unicorn Foal × Deer + Qilin Scale",
+        "requiredParentAId": "B38",
+        "requiredParentBId": "B14",
+        "requiredItemId": "FC14",
+        "mutationProbability": null
+    },
+    {
+        "id": "B136",
+        "name": "Fenrir",
+        "family": "legendary",
+        "typeTags": [
+            "Mythical",
+            "Shadow"
+        ],
+        "grade": "legendary",
+        "basePrice": 35000,
+        "unlockMethod": "Dire Wolf × Chimera Pup + Kitsune Bead",
+        "requiredParentAId": "B79",
+        "requiredParentBId": "B45",
+        "requiredItemId": "FC06",
+        "mutationProbability": null
+    },
+    {
+        "id": "B137",
+        "name": "Behemoth",
+        "family": "legendary",
+        "typeTags": [
+            "Mythical",
+            "Earth"
+        ],
+        "grade": "legendary",
+        "basePrice": 40000,
+        "unlockMethod": "Elephant Calf × Golem Core + Behemoth Horn",
+        "requiredParentAId": "B82",
+        "requiredParentBId": "B44",
+        "requiredItemId": "FC18",
+        "mutationProbability": null
+    },
+    {
+        "id": "B138",
+        "name": "Leviathan",
+        "family": "legendary",
+        "typeTags": [
+            "Mythical",
+            "Water"
+        ],
+        "grade": "legendary",
+        "basePrice": 40000,
+        "unlockMethod": "Whale × Kraken Spawn + Leviathan Scale",
+        "requiredParentAId": "B29",
+        "requiredParentBId": "B42",
+        "requiredItemId": "FC19",
+        "mutationProbability": null
+    },
+    {
+        "id": "B139",
+        "name": "Banshee",
+        "family": "legendary",
+        "typeTags": [
+            "Mythical",
+            "Spirit"
+        ],
+        "grade": "epic",
+        "basePrice": 22000,
+        "unlockMethod": "Fairy Wisp × Kitsune Kit + Banshee Wail",
+        "requiredParentAId": "B43",
+        "requiredParentBId": "B41",
+        "requiredItemId": "FC17",
+        "mutationProbability": null
+    },
+    {
+        "id": "B140",
+        "name": "Elder Hydra",
+        "family": "legendary",
+        "typeTags": [
+            "Mythical",
+            "Shadow"
+        ],
+        "grade": "legendary",
+        "basePrice": 45000,
+        "unlockMethod": "Hydra Spawn × Dragon Whelp + Fairy Dust",
+        "requiredParentAId": "B131",
+        "requiredParentBId": "B36",
+        "requiredItemId": "FC08",
+        "mutationProbability": null
+    },
+    {
+        "id": "B141",
+        "name": "World Serpent",
+        "family": "legendary",
+        "typeTags": [
+            "Mythical",
+            "Water"
+        ],
+        "grade": "legendary",
+        "basePrice": 60000,
+        "unlockMethod": "Leviathan × Elder Hydra + Primordial Egg",
+        "requiredParentAId": "B138",
+        "requiredParentBId": "B140",
+        "requiredItemId": "PC03",
+        "mutationProbability": null
+    },
+    {
+        "id": "B142",
+        "name": "Celestial Dragon",
+        "family": "legendary",
+        "typeTags": [
+            "Mythical",
+            "Fire"
+        ],
+        "grade": "legendary",
+        "basePrice": 80000,
+        "unlockMethod": "Dragon Whelp × Qilin + Dragon Scale",
+        "requiredParentAId": "B36",
+        "requiredParentBId": "B135",
+        "requiredItemId": "FC01",
+        "mutationProbability": null
+    },
+    {
+        "id": "B143",
+        "name": "Eternal Phoenix",
+        "family": "legendary",
+        "typeTags": [
+            "Mythical",
+            "Fire"
+        ],
+        "grade": "legendary",
+        "basePrice": 70000,
+        "unlockMethod": "Phoenix Chick × Thunderbird Chick + Phoenix Feather",
+        "requiredParentAId": "B37",
+        "requiredParentBId": "B134",
+        "requiredItemId": "FC02",
+        "mutationProbability": null
+    },
+    {
+        "id": "B144",
+        "name": "Shadow Monarch",
+        "family": "legendary",
+        "typeTags": [
+            "Mythical",
+            "Shadow"
+        ],
+        "grade": "legendary",
+        "basePrice": 100000,
+        "unlockMethod": "Fenrir × Banshee + Chimera Blood",
+        "requiredParentAId": "B136",
+        "requiredParentBId": "B139",
+        "requiredItemId": "FC10",
+        "mutationProbability": null
+    },
+    {
+        "id": "B145",
+        "name": "Gaia Titan",
+        "family": "legendary",
+        "typeTags": [
+            "Mythical",
+            "Earth"
+        ],
+        "grade": "legendary",
+        "basePrice": 90000,
+        "unlockMethod": "Behemoth × Golem Core + Primordial Egg",
+        "requiredParentAId": "B137",
+        "requiredParentBId": "B44",
+        "requiredItemId": "PC03",
+        "mutationProbability": null
+    },
+    {
+        "id": "B42",
+        "name": "Kraken Spawn",
+        "family": "legendary",
+        "typeTags": [
+            "Mythical",
+            "Water"
+        ],
+        "grade": "uncommon",
+        "basePrice": 500,
+        "unlockMethod": "Octopus × Whale + Kraken Ink",
+        "requiredParentAId": "B27",
+        "requiredParentBId": "B29",
+        "requiredItemId": null,
+        "mutationProbability": null
+    },
+    {
+        "id": "B43",
+        "name": "Fairy Wisp",
+        "family": "legendary",
+        "typeTags": [
+            "Mythical",
+            "Light"
+        ],
+        "grade": "uncommon",
+        "basePrice": 500,
+        "unlockMethod": "Butterfly × Goldfish + Fairy Dust",
+        "requiredParentAId": "B31",
+        "requiredParentBId": "B25",
+        "requiredItemId": null,
+        "mutationProbability": null
+    },
+    {
+        "id": "B98",
+        "name": "Clownfish",
+        "family": "aquatic",
+        "typeTags": [
+            "Aquatic",
+            "Fire"
+        ],
+        "grade": "common",
+        "basePrice": 100,
+        "unlockMethod": "Goldfish × Parrot (8% mutation)",
+        "requiredParentAId": "B25",
+        "requiredParentBId": "B05",
+        "requiredItemId": null,
+        "mutationProbability": 0.08
+    },
+    {
+        "id": "B99",
+        "name": "Pufferfish",
+        "family": "aquatic",
+        "typeTags": [
+            "Aquatic",
+            "Earth"
+        ],
+        "grade": "common",
+        "basePrice": 150,
+        "unlockMethod": "Goldfish × Turtle (6% mutation)",
+        "requiredParentAId": "B25",
+        "requiredParentBId": "B20",
+        "requiredItemId": null,
+        "mutationProbability": 0.06
+    },
+    {
+        "id": "B100",
+        "name": "Stingray",
+        "family": "aquatic",
+        "typeTags": [
+            "Aquatic",
+            "Shadow"
+        ],
+        "grade": "common",
+        "basePrice": 150,
+        "unlockMethod": "Seahorse × Snake (8% mutation)",
+        "requiredParentAId": "B26",
+        "requiredParentBId": "B21",
+        "requiredItemId": null,
+        "mutationProbability": 0.08
+    },
+    {
+        "id": "B101",
+        "name": "Sea Turtle",
+        "family": "aquatic",
+        "typeTags": [
+            "Aquatic",
+            "Earth"
+        ],
+        "grade": "uncommon",
+        "basePrice": 600,
+        "unlockMethod": "Turtle × Dolphin (6% mutation)",
+        "requiredParentAId": "B20",
+        "requiredParentBId": "B28",
+        "requiredItemId": null,
+        "mutationProbability": 0.06
+    },
+    {
+        "id": "B102",
+        "name": "Lobster",
+        "family": "aquatic",
+        "typeTags": [
+            "Aquatic",
+            "Fire"
+        ],
+        "grade": "common",
+        "basePrice": 150,
+        "unlockMethod": "Seahorse × Beetle (8% mutation)",
+        "requiredParentAId": "B26",
+        "requiredParentBId": "B34",
+        "requiredItemId": null,
+        "mutationProbability": 0.08
+    },
+    {
+        "id": "B103",
+        "name": "Anglerfish",
+        "family": "aquatic",
+        "typeTags": [
+            "Aquatic",
+            "Shadow"
+        ],
+        "grade": "uncommon",
+        "basePrice": 700,
+        "unlockMethod": "Goldfish × Owl + Shadow Gem",
+        "requiredParentAId": "B25",
+        "requiredParentBId": "B03",
+        "requiredItemId": "ES05",
+        "mutationProbability": null
+    },
+    {
+        "id": "B104",
+        "name": "Shark",
+        "family": "aquatic",
+        "typeTags": [
+            "Aquatic",
+            "Shadow"
+        ],
+        "grade": "rare",
+        "basePrice": 3000,
+        "unlockMethod": "Dolphin × Crocodile + Frost Crystal",
+        "requiredParentAId": "B28",
+        "requiredParentBId": "B24",
+        "requiredItemId": "ES02",
+        "mutationProbability": null
+    },
+    {
+        "id": "B105",
+        "name": "Electric Eel",
+        "family": "aquatic",
+        "typeTags": [
+            "Aquatic",
+            "Electric"
+        ],
+        "grade": "rare",
+        "basePrice": 2500,
+        "unlockMethod": "Snake × Goldfish + Thunder Orb",
+        "requiredParentAId": "B21",
+        "requiredParentBId": "B25",
+        "requiredItemId": "ES03",
+        "mutationProbability": null
+    },
+    {
+        "id": "B106",
+        "name": "Narwhal",
+        "family": "aquatic",
+        "typeTags": [
+            "Aquatic",
+            "Ice"
+        ],
+        "grade": "epic",
+        "basePrice": 10000,
+        "unlockMethod": "Whale × Horse + Frost Crystal",
+        "requiredParentAId": "B29",
+        "requiredParentBId": "B12",
+        "requiredItemId": "ES02",
+        "mutationProbability": null
+    },
+    {
+        "id": "B107",
+        "name": "Manta Ray",
+        "family": "aquatic",
+        "typeTags": [
+            "Aquatic",
+            "Sky"
+        ],
+        "grade": "rare",
+        "basePrice": 4000,
+        "unlockMethod": "Stingray × Eagle + Sky Feather",
+        "requiredParentAId": "B100",
+        "requiredParentBId": "B04",
+        "requiredItemId": "ES08",
+        "mutationProbability": null
+    },
+    {
+        "id": "B108",
+        "name": "Swordfish",
+        "family": "aquatic",
+        "typeTags": [
+            "Aquatic",
+            "Sky"
+        ],
+        "grade": "rare",
+        "basePrice": 3500,
+        "unlockMethod": "Shark × Eagle + Sky Feather",
+        "requiredParentAId": "B104",
+        "requiredParentBId": "B04",
+        "requiredItemId": "ES08",
+        "mutationProbability": null
+    },
+    {
+        "id": "B110",
+        "name": "Mantis",
+        "family": "insect",
+        "typeTags": [
+            "Insect",
+            "Nature"
+        ],
+        "grade": "common",
+        "basePrice": 150,
+        "unlockMethod": "Butterfly × Cat (5% mutation)",
+        "requiredParentAId": "B31",
+        "requiredParentBId": "B09",
+        "requiredItemId": null,
+        "mutationProbability": 0.05
+    },
+    {
+        "id": "B111",
+        "name": "Ant",
+        "family": "insect",
+        "typeTags": [
+            "Insect",
+            "Earth"
+        ],
+        "grade": "common",
+        "basePrice": 100,
+        "unlockMethod": "Beetle × Dog (5% mutation)",
+        "requiredParentAId": "B34",
+        "requiredParentBId": "B10",
+        "requiredItemId": null,
+        "mutationProbability": 0.05
+    },
+    {
+        "id": "B112",
+        "name": "Spider",
+        "family": "insect",
+        "typeTags": [
+            "Insect",
+            "Shadow"
+        ],
+        "grade": "common",
+        "basePrice": 150,
+        "unlockMethod": "Beetle × Snake (5% mutation)",
+        "requiredParentAId": "B34",
+        "requiredParentBId": "B21",
+        "requiredItemId": null,
+        "mutationProbability": 0.05
+    },
+    {
+        "id": "B113",
+        "name": "Cricket",
+        "family": "insect",
+        "typeTags": [
+            "Insect",
+            "Nature"
+        ],
+        "grade": "common",
+        "basePrice": 100,
+        "unlockMethod": "Butterfly × Frog (8% mutation)",
+        "requiredParentAId": "B31",
+        "requiredParentBId": "B46",
+        "requiredItemId": null,
+        "mutationProbability": 0.08
+    },
+    {
+        "id": "B114",
+        "name": "Stag Beetle",
+        "family": "insect",
+        "typeTags": [
+            "Insect",
+            "Earth"
+        ],
+        "grade": "uncommon",
+        "basePrice": 600,
+        "unlockMethod": "Beetle × Deer + Earth Core",
+        "requiredParentAId": "B34",
+        "requiredParentBId": "B14",
+        "requiredItemId": "ES07",
+        "mutationProbability": null
+    },
+    {
+        "id": "B115",
+        "name": "Moth",
+        "family": "insect",
+        "typeTags": [
+            "Insect",
+            "Shadow"
+        ],
+        "grade": "uncommon",
+        "basePrice": 500,
+        "unlockMethod": "Butterfly × Crow + Shadow Gem",
+        "requiredParentAId": "B31",
+        "requiredParentBId": "B08",
+        "requiredItemId": "ES05",
+        "mutationProbability": null
+    },
+    {
+        "id": "B116",
+        "name": "Scorpion",
+        "family": "insect",
+        "typeTags": [
+            "Insect",
+            "Shadow"
+        ],
+        "grade": "rare",
+        "basePrice": 2500,
+        "unlockMethod": "Spider × Snake + Shadow Gem",
+        "requiredParentAId": "B112",
+        "requiredParentBId": "B21",
+        "requiredItemId": "ES05",
+        "mutationProbability": null
+    },
+    {
+        "id": "B117",
+        "name": "Atlas Moth",
+        "family": "insect",
+        "typeTags": [
+            "Insect",
+            "Sky"
+        ],
+        "grade": "rare",
+        "basePrice": 4500,
+        "unlockMethod": "Moth × Eagle + Sky Feather",
+        "requiredParentAId": "B115",
+        "requiredParentBId": "B04",
+        "requiredItemId": "ES08",
+        "mutationProbability": null
+    },
+    {
+        "id": "B118",
+        "name": "Golden Scarab",
+        "family": "insect",
+        "typeTags": [
+            "Insect",
+            "Fire"
+        ],
+        "grade": "rare",
+        "basePrice": 5000,
+        "unlockMethod": "Stag Beetle × Bee + Flame Stone",
+        "requiredParentAId": "B114",
+        "requiredParentBId": "B32",
+        "requiredItemId": "ES01",
+        "mutationProbability": null
+    },
+    {
+        "id": "B119",
+        "name": "Emperor Scorpion",
+        "family": "insect",
+        "typeTags": [
+            "Insect",
+            "Earth"
+        ],
+        "grade": "epic",
+        "basePrice": 15000,
+        "unlockMethod": "Scorpion × Bear + Earth Core",
+        "requiredParentAId": "B116",
+        "requiredParentBId": "B15",
+        "requiredItemId": "ES07",
+        "mutationProbability": null
+    }
+]

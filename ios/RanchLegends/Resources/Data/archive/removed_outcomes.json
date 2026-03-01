@@ -1,0 +1,175 @@
+{
+    "_note": "combinations.json에서 제거된 모든 outcome/entry 아카이브. 원본 복구 가능하도록 보존.",
+    "legendary_parent_combos": [
+        {
+            "_note": "15개 — archive/combinations_legendary.json 참조"
+        }
+    ],
+    "legendary_outcomes_from_real_combos": {
+        "_note": "31개 outcomes 제거됨. 일부 경로만 재구성 가능. 전체 복구는 combinations_legendary.json과 animal-species.md 참조.",
+        "known_samples": [
+            {
+                "parentAId": "B19",
+                "parentBId": "B04",
+                "itemId": null,
+                "removedOutcome": {
+                    "speciesId": "B36",
+                    "name": "Dragon Whelp",
+                    "reason": "legendary"
+                }
+            },
+            {
+                "parentAId": "B07",
+                "parentBId": "B33",
+                "itemId": null,
+                "removedOutcome": {
+                    "speciesId": "B37",
+                    "name": "Phoenix Chick",
+                    "reason": "legendary"
+                }
+            },
+            {
+                "parentAId": "B12",
+                "parentBId": "B17",
+                "itemId": null,
+                "removedOutcome": {
+                    "speciesId": "B38",
+                    "name": "Unicorn Foal",
+                    "reason": "legendary"
+                }
+            }
+        ],
+        "total_removed": 31
+    },
+    "hybrid_outcomes": {
+        "_note": "정체불명 하이브리드 ID. animals.json에 정의 없음. 80개 outcomes 제거, 1개 조합 전체 삭제.",
+        "hybrid_id_list": [
+            "BA01",
+            "BA04",
+            "BA15",
+            "BA17",
+            "BA22",
+            "BA34",
+            "BA35",
+            "BA45",
+            "BAR01",
+            "BAR02",
+            "BAR03",
+            "BB01",
+            "BB03",
+            "BB08",
+            "BB10",
+            "BB18",
+            "BB20",
+            "BB21",
+            "BB22",
+            "BB27",
+            "BBR01",
+            "BBR02",
+            "BBR03",
+            "BBR04",
+            "BBR05",
+            "BBR08",
+            "BI11",
+            "BI14",
+            "BI16",
+            "BI21",
+            "BI31",
+            "BM01",
+            "BM02",
+            "BM03",
+            "BM21",
+            "BM27",
+            "BM34",
+            "BM37",
+            "BM38",
+            "BM57",
+            "BM65",
+            "BM78",
+            "BME01",
+            "BME02",
+            "BME03",
+            "BMR01",
+            "BMR02",
+            "BMR03",
+            "BMR04",
+            "BMR05",
+            "BMR06",
+            "BR01",
+            "BR03",
+            "BR19",
+            "BR21",
+            "BR25",
+            "BR37",
+            "BR45",
+            "BRE01",
+            "BRR01",
+            "BRR02",
+            "BRR03",
+            "BRR04",
+            "MM01",
+            "MM04",
+            "MM11",
+            "MM12",
+            "MM18"
+        ],
+        "total_removed_outcomes": 80,
+        "total_dropped_entries": 1
+    },
+    "same_species_cross_outcomes": [
+        {
+            "parentAId": "B02",
+            "parentBId": "B02",
+            "itemId": null,
+            "removedOutcome": {
+                "speciesId": "B06",
+                "_note": "확률값 소실 (정규화 전 저장 누락). speciesId만 보존."
+            }
+        },
+        {
+            "parentAId": "B03",
+            "parentBId": "B03",
+            "itemId": null,
+            "removedOutcome": {
+                "speciesId": "B08",
+                "_note": "확률값 소실 (정규화 전 저장 누락). speciesId만 보존."
+            }
+        },
+        {
+            "parentAId": "B10",
+            "parentBId": "B10",
+            "itemId": null,
+            "removedOutcome": {
+                "speciesId": "B12",
+                "_note": "확률값 소실 (정규화 전 저장 누락). speciesId만 보존."
+            }
+        },
+        {
+            "parentAId": "B11",
+            "parentBId": "B11",
+            "itemId": null,
+            "removedOutcome": {
+                "speciesId": "B17",
+                "_note": "확률값 소실 (정규화 전 저장 누락). speciesId만 보존."
+            }
+        },
+        {
+            "parentAId": "B19",
+            "parentBId": "B19",
+            "itemId": null,
+            "removedOutcome": {
+                "speciesId": "B23",
+                "_note": "확률값 소실 (정규화 전 저장 누락). speciesId만 보존."
+            }
+        },
+        {
+            "parentAId": "B25",
+            "parentBId": "B25",
+            "itemId": null,
+            "removedOutcome": {
+                "speciesId": "B27",
+                "_note": "확률값 소실 (정규화 전 저장 누락). speciesId만 보존."
+            }
+        }
+    ]
+}

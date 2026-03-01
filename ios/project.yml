@@ -1,0 +1,70 @@
+name: RanchLegends
+options:
+  bundleIdPrefix: com.ranchlegends
+  deploymentTarget:
+    iOS: "16.0"
+  xcodeVersion: "16.0"
+  createIntermediateGroups: true
+  generateEmptyDirectories: true
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    IPHONEOS_DEPLOYMENT_TARGET: "16.0"
+    INFOPLIST_FILE: RanchLegends/Resources/Info.plist
+    PRODUCT_BUNDLE_IDENTIFIER: com.ranchlegends.app
+    DEVELOPMENT_TEAM: ""
+    CODE_SIGN_STYLE: Automatic
+
+targets:
+  RanchLegends:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources:
+      - path: RanchLegends/App
+      - path: RanchLegends/Core
+      - path: RanchLegends/Features
+      - path: RanchLegends/Resources/Data
+        type: folder
+      - path: RanchLegends/Resources/Localizable
+    resources:
+      - path: RanchLegends/Resources/Data
+      - path: RanchLegends/Resources/Localizable
+    settings:
+      base:
+        INFOPLIST_FILE: ""
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: "얼렁뚱땅 목장"
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        CURRENT_PROJECT_VERSION: "1"
+        MARKETING_VERSION: "1.0.0"
+        PRODUCT_BUNDLE_IDENTIFIER: com.ranchlegends.app
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS: DEBUG
+        SWIFT_EMIT_LOC_STRINGS: YES
+    dependencies:
+      - framework: CoreData.framework
+        embed: false
+      - framework: AVFoundation.framework
+        embed: false
+      - framework: UserNotifications.framework
+        embed: false
+      - framework: SpriteKit.framework
+        embed: false
+
+  RanchLegendsTests:
+    type: bundle.unit-test
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources:
+      - path: RanchLegends/Tests
+    dependencies:
+      - target: RanchLegends
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.ranchlegends.tests
+        INFOPLIST_FILE: ""
+        GENERATE_INFOPLIST_FILE: YES

@@ -1,0 +1,393 @@
+/* App Identity */
+"app_tagline" = "育てて。見つけて。すべてを集めよう。";
+"app_subtitle" = "ピクセルペット育成＆コレクション";
+
+/* Main Farm Screen */
+"farm_gold" = "%dG";
+"farm_gem" = "%d";
+"farm_empty" = "牧場が静かだね…ブリーディングで賑やかにしよう！";
+"farm_slot_empty" = "空きスロット";
+"farm_slot_expand" = "＋拡張";
+"farm_expand_title" = "牧場を拡張";
+"farm_expand_body" = "%dGで動物スロットを1つ追加しますか？";
+"farm_breeding_banner" = "ブリーディング中… あと%@";
+"farm_hatching_banner" = "ふ化中… あと%@";
+
+/* Animal Detail & Interaction */
+"action_detail" = "詳細";
+
+"stat_level" = "Lv.%d";
+
+"stage_egg" = "タマゴ";
+"stage_baby" = "ベビー";
+"stage_young" = "ヤング";
+"stage_adult" = "アダルト";
+
+"detail_title" = "動物の詳細";
+"detail_species" = "種類";
+"detail_grade" = "グレード";
+"detail_obtained" = "獲得日";
+"detail_parents" = "親";
+"detail_parents_val" = "%@ × %@";
+"detail_btn_breed" = "ブリーディング";
+"detail_btn_auction" = "オークション出品";
+"detail_btn_sell" = "即売り";
+"detail_immature" = "成体になるとこの機能が使えます。";
+"detail_cooldown" = "ブリーディングクールダウン: あと%@";
+"detail_in_auction" = "オークション出品中";
+
+"levelup" = "レベルアップ！Lv.%d";
+
+/* Animal Grades & Color Variants */
+"grade_common" = "Common";
+"grade_uncommon" = "Uncommon";
+"grade_rare" = "Rare";
+"grade_epic" = "Epic";
+"grade_legendary" = "Legendary";
+
+"result_common" = "Common";
+"result_uncommon" = "Uncommon！";
+"result_rare" = "Rare！";
+"result_epic" = "Epic！！";
+"result_legendary" = "LEGENDARY！！！";
+"result_new_animal" = "%@を発見！";
+"result_bestiary_add" = "図鑑に登録されました！";
+"result_duplicate" = "%@ — もう知ってるね！";
+"result_confirm" = "OK";
+"result_view_bestiary" = "図鑑を見る";
+
+"variant_normal" = "Normal";
+"variant_spotted" = "Spotted";
+"variant_melanistic" = "Melanistic";
+"variant_albino" = "Albino";
+"variant_golden" = "Golden";
+"variant_shiny" = "Shiny";
+"variant_discovered" = "%@ %@を発見！レアカラー変異！";
+
+/* Error & Empty States */
+"err_no_gold" = "ゴールドが足りません。";
+"err_no_gems" = "ジェムが足りません。";
+"err_go_shop" = "ショップへ";
+"err_breed_in_progress" = "すでにブリーディング中です。完了をお待ちください！";
+"err_breed_cooldown" = "%@はまだ前回のブリーディングから休息中。あと%@。";
+"err_breed_same" = "同じ動物同士はブリーディングできません！";
+"err_farm_full" = "牧場がいっぱいです！動物を売るか牧場を拡張しよう。";
+"err_no_animals" = "選択できる動物がいません。";
+"err_no_adults" = "ブリーディング可能な成体がいません。";
+"err_network" = "接続が切れました。ネットワークを確認してください。";
+"err_retry" = "リトライ";
+"err_generic" = "エラーが発生しました。もう一度お試しください。";
+"err_close" = "閉じる";
+
+/* Tab Bar & Navigation */
+"tab_farm" = "牧場";
+"tab_breed" = "育成";
+"tab_bestiary" = "図鑑";
+"tab_auction" = "競売";
+"tab_shop" = "ショップ";
+
+/* General Buttons */
+"btn_ok" = "OK";
+"btn_cancel" = "キャンセル";
+"btn_confirm" = "確認";
+"btn_close" = "閉じる";
+"btn_back" = "戻る";
+"btn_yes" = "はい";
+"btn_no" = "いいえ";
+
+/* Terminology */
+"term_gold" = "ゴールド (G)";
+"term_gem" = "ジェム";
+"term_breeding" = "ブリーディング";
+"term_hatching" = "ふ化";
+"term_bestiary" = "図鑑";
+"term_auction" = "オークション";
+"term_farm" = "牧場";
+
+/* Breeding Lab (M3) */
+"breed_title" = "ブリーディングラボ";
+"breed_select" = "選択";
+"breed_select_parent" = "親を選ぶ";
+"breed_select_item" = "アイテムなし";
+"breed_fee" = "ブリーディング費用: %dG";
+"breed_btn" = "ブリーディング開始";
+"breed_in_progress" = "ブリーディング中… あと%@";
+"breed_hatching" = "ふ化中… あと%@";
+"breed_result_title" = "ふ化結果！";
+"breed_new_discovery" = "新発見！";
+"breed_probability" = "結果の確率";
+"breed_adult_only" = "成体のみ選択可能";
+"breed_on_cooldown" = "クールダウン: %@";
+
+/* Bestiary (M4) */
+"bestiary_title" = "図鑑";
+"bestiary_discovered" = "%d / %d 発見済み";
+"bestiary_filter_all" = "すべて";
+"bestiary_locked" = "???";
+"bestiary_first_discovered" = "初発見日";
+"bestiary_recipes" = "ブリーディングヒント";
+"bestiary_variants" = "カラーバリエーション";
+"bestiary_no_results" = "種が見つかりません";
+"bestiary_progress_title" = "コレクション進捗";
+"bestiary_milestone_25" = "25% 探検家";
+"bestiary_milestone_50" = "50% コレクター";
+"bestiary_milestone_75" = "75% 研究者";
+"bestiary_milestone_100" = "マスターブリーダー";
+
+/* Genetic Profile (M4) */
+"genetic_profile" = "遺伝プロフィール";
+"genetic_purity" = "純粋度スコア";
+"genetic_value" = "遺伝的価値";
+"genetic_tree" = "家系図";
+"genetic_inheritance" = "カラー遺伝";
+"genetic_traits" = "遺伝特性";
+"genetic_trait_none" = "表示できる遺伝特性はまだありません。";
+"genetic_trait_color" = "カラー変異";
+"genetic_trait_inherited_a" = "親Aからの継承";
+"genetic_trait_inherited_a_desc" = "親Aからカラー変異を継承しました。";
+"genetic_trait_inherited_b" = "親Bからの継承";
+"genetic_trait_inherited_b_desc" = "親Bからカラー変異を継承しました。";
+"genetic_trait_generation" = "世代特性";
+"genetic_trait_generation_value" = "第%d世代の血統";
+"genetic_trait_generation_value_tagged" = "第%d世代の血統（%@）";
+"genetic_trait_purebred" = "純血系統";
+"genetic_trait_purebred_desc" = "遺伝の安定性が高い純血ラインです。";
+"genetic_trait_deep_hybrid" = "ディープハイブリッド遺伝子";
+"genetic_trait_deep_hybrid_desc" = "複雑な交配履歴を持つ高変異ポテンシャル系統です。";
+
+/* Auction House (M5) */
+"auction_title" = "オークションハウス";
+"auction_my_listings" = "出品リスト";
+"auction_list_btn" = "動物を出品";
+"auction_list_title" = "オークション出品";
+"auction_select_animal" = "売る動物を選択:";
+"auction_starting_price" = "開始価格";
+"auction_recommended" = "推奨: {price}G";
+"auction_duration" = "オークション期間";
+"auction_unavailable_warning" = "オークション中はこの動物は使えません。";
+"auction_current_price" = "現在価格: {price}G";
+"auction_detail_title" = "オークション詳細";
+"auction_start_btn" = "オークション開始";
+"auction_collect" = "受け取る";
+"auction_live" = "ライブオークション";
+"auction_seconds_left" = "秒残り";
+"auction_commission" = "手数料";
+"auction_start_failed_title" = "オークションを開始できません";
+"auction_start_failed_no_bids" = "この開始価格では入札がありませんでした。開始価格を少し下げて再度お試しください。";
+"auction_start_failed_generic" = "オークションを開始できませんでした。しばらくしてからもう一度お試しください。";
+
+/* Shop (M5) */
+"shop_title" = "ショップ";
+"shop_tab_items" = "アイテム";
+"shop_tab_animals" = "動物";
+"shop_buy" = "購入";
+"shop_empty" = "まだ何もありません。またあとで！";
+"purchase_success" = "購入完了！";
+"shop_watch_ad" = "広告を見て無料アイテムゲット";
+"shop_watch_ad_desc" = "ランダムアイテムを無料でもらおう！";
+"shop_watch_btn" = "視聴";
+"shop_ad_reward_result" = "%@を無料でゲット！";
+
+/* Breeding Ad Boost (M6) */
+"breed_ad_boost" = "レアブースト";
+"breed_ad_boost_desc" = "今回のブリーディングでレア確率+5%";
+"breed_watch_ad" = "広告を見る";
+
+/* Settings (M6) */
+"settings_title" = "設定";
+"settings_language" = "言語";
+"settings_sound" = "効果音";
+"settings_notifications" = "通知";
+"settings_game" = "ゲーム";
+"settings_info" = "情報";
+"settings_version" = "バージョン";
+"settings_credits" = "クレジット";
+"settings_credits_text" = "どたばた牧場\nピクセルペット好きのために愛を込めて開発。";
+
+/* Notifications (M6) */
+"notif_breeding_title" = "ブリーディング完了！";
+"notif_breeding_body" = "%@のふ化準備ができました！";
+"notif_auction_title" = "オークション終了！";
+"notif_auction_body" = "オークションが終了しました。結果を確認しよう！";
+"notif_daily_title" = "デイリー報酬が届いてるよ！";
+"notif_daily_body" = "牧場でデイリー報酬を受け取ろう！";
+
+/* Tutorial / Onboarding (M7) */
+"tutorial_welcome_title" = "どたばた牧場へようこそ！";
+"tutorial_welcome_body" = "あなたのピクセル牧場の冒険が始まります。最初のニワトリに会おう！";
+"tutorial_farm_title" = "あなたの牧場";
+"tutorial_farm_body" = "エサをあげて成長させよう。幸せな動物ほど早く育つよ！";
+"tutorial_breed_title" = "ブリーディングラボ";
+"tutorial_breed_body" = "2匹の動物を合わせて新しい種を発見しよう！";
+"tutorial_hatch_title" = "タマゴふ化";
+"tutorial_hatch_body" = "新しい生命が誕生！運が良ければレアやレジェンダリーが…";
+"tutorial_bestiary_title" = "図鑑";
+"tutorial_bestiary_body" = "図鑑を埋めて牧場を完成させよう！";
+"tutorial_auction_title" = "オークションハウス";
+"tutorial_auction_body" = "動物をNPCに売ってゴールドを稼ごう！";
+"tutorial_items_title" = "アイテム＆ショップ";
+"tutorial_items_body" = "アイテムでブリーディングをブーストして特別な動物を手に入れよう！";
+"tutorial_next" = "次へ";
+"tutorial_start" = "はじめる！";
+"tutorial_skip" = "スキップ";
+
+/* M-02: ハードコード文字列キー追加 */
+"farm_get_chicken" = "ニワトリをもらおう！";
+"detail_stats" = "ステータス";
+"detail_level" = "レベル";
+"detail_genetic_info" = "遺伝情報";
+"detail_rarity_score" = "希少度スコア";
+"detail_view_genetic_profile" = "遺伝プロフィールを見る";
+"bestiary_milestones" = "マイルストーン";
+"bestiary_by_family" = "系統別";
+"lineage_title" = "血統";
+"lineage_empty" = "まだ血統データがありません";
+"auction_browse" = "見て回る";
+"auction_no_listings" = "まだ出品された動物がいません。\n最初の出品者になろう！";
+"shop_animals_tab" = "動物";
+"shop_no_animals" = "今は動物の在庫がありません。\nまた来てね！";
+"list_no_adults" = "まだオークションできる成体がいません。\n動物を育て続けよう！";
+
+/* M-04: 非活性ボタン状態メッセージ */
+
+/* M-05: 空状態メッセージ */
+"auction_empty_state" = "オークションハウスが静かだね…\n最初の動物を出品して入札を始めよう！";
+"shop_empty_state" = "棚が空っぽだよ！\n新しい商品がもうすぐ届くよ。";
+"picker_no_adults" = "まだ準備できた動物がいないよ。\nエサをあげて幸せにしてあげよう！";
+
+/* m-15: チュートリアルスキップ確認 */
+"tut_skip_confirm" = "チュートリアルをスキップしますか？後からやり直しはできません。";
+
+/* Genetic Profile - Extended */
+"genetic_points" = "遺伝ポイント";
+"genetic_g1_note" = "親データなし — G1スターターアニマル。バリアントは選んだ繁殖パートナーによります。";
+"genetic_value_desc" = "遺伝的価値が高いほど、繁殖ポテンシャルとコレクション価値が高まります。";
+"formula_grade" = "グレード";
+"formula_purity" = "純度";
+"formula_generation" = "世代";
+"formula_total" = "合計";
+"formula_total_pts" = "%d pts";
+
+/* Purity Tiers */
+"purity_deep_hybrid" = "ディープハイブリッド";
+"purity_hybrid" = "ハイブリッド";
+"purity_standard" = "スタンダード";
+"purity_purebred" = "純血";
+"purity_range_deep_hybrid" = "< 30%";
+"purity_range_hybrid" = "30–49%";
+"purity_range_standard" = "50–79%";
+"purity_range_purebred" = "≥ 80%";
+"purity_desc_purebred" = "エリート血統。繁殖確率+10%。";
+"purity_desc_standard" = "健康な混合遺伝子。バランスの取れた特性。";
+"purity_desc_hybrid" = "多様な祖先。+5%市場ボーナス。";
+"purity_desc_deep_hybrid" = "複雑な遺伝子プール。+10%市場ボーナス。";
+
+/* Lineage Tree */
+"lineage_g1" = "血統データなし（G1アニマル）";
+"lineage_parent_a" = "親A";
+"lineage_parent_b" = "親B";
+"lineage_gpa" = "GPA";
+"lineage_gma" = "GMA";
+"lineage_gpb" = "GPB";
+"lineage_gmb" = "GMB";
+"lineage_unknown" = "不明";
+
+/* Shop - Extended */
+"shop_section_mystery_boxes" = "ミステリーボックス";
+"shop_section_todays_animals" = "本日の動物";
+"shop_refresh_countdown" = "%@後に更新";
+"shop_slots_count" = "%dスロット";
+"shop_sold" = "売り切れ";
+"shop_animal_joined" = "%@がファームに加わりました！";
+"item_type_element_stone" = "エレメントストーン";
+"item_type_fantasy_catalyst" = "ファンタジー触媒";
+"item_type_prehistoric_catalyst" = "先史触媒";
+"item_type_color_variant" = "カラーバリアントアイテム";
+"item_type_size" = "サイズアイテム";
+"item_type_utility" = "ユーティリティアイテム";
+"item_type_premium" = "プレミアムアイテム";
+
+/* Auction - Extended */
+"auction_bid_history" = "入札履歴";
+"auction_waiting_bids" = "入札を待っています...";
+"auction_starting_bid" = "開始価格: %dG";
+"auction_winner_announced" = "がオークションに落札しました！";
+"auction_collect_gold" = "ゴールドを受け取る (+%dG)";
+"auction_fee_label" = "手数料: %dG";
+"auction_collected" = "受け取りました！";
+"auction_instant_sell_title" = "即時売却";
+"auction_sell_for_price" = "%dGで売る";
+"auction_sell_confirm_msg" = "%@を%dGで即時売却しますか？";
+"auction_collect_btn" = "受け取る";
+"auction_simulate_btn" = "シミュレート";
+"auction_instant_sell_label" = "即時売却: %dG";
+"auction_sell_btn" = "売る";
+"auction_status_active" = "進行中";
+"auction_status_sold" = "落札";
+"auction_status_cancelled" = "キャンセル済み";
+"auction_status_expired" = "期限切れ";
+"auction_no_animals" = "売れる動物がまだいません。\n動物を成体に育ててください！";
+
+/* Bestiary Detail - Extended */
+"bestiary_starter" = "これはスターター種です。";
+"bestiary_no_recipe" = "特定のレシピが見つかりません — さまざまな組み合わせから生まれる可能性があります。";
+"bestiary_required_parents" = "必須: %@ × %@";
+"bestiary_item_required" = "必要アイテム: %@";
+
+/* Sell Confirmation */
+"sell_confirm_title" = "即売り";
+"sell_confirm_body" = "この動物を市場価格で売りますか？この操作は元に戻せません。";
+"sell_confirm_keep" = "保管";
+
+/* Farm - Extended */
+"farm_my_ranch" = "マイ牧場";
+"farm_reward_received" = "受け取り！";
+
+/* Auction - VIP */
+"auction_vip_rate" = "VIPレート: %d%%";
+
+/* Mystery Box Results */
+"shop_box_opened" = "ボックスを開けました！";
+"shop_box_got_animal_common" = "🎉 %@をゲット！(Common)";
+"shop_box_got_animal_grade" = "🎉 %@をゲット！(%@)";
+"shop_box_got_item_sparkle" = "✨ %@をゲット！";
+"shop_box_got_rare_animal" = "🌟 RARE！%@をゲット！";
+"shop_box_got_item_type" = "✨ %@をゲット！(%@)";
+"shop_box_got_multiple_items" = "%@をゲット！";
+
+/* Item Picker */
+"item_picker_title" = "アイテム選択";
+"item_picker_empty_title" = "アイテムがありません";
+"item_picker_empty_body" = "ショップでアイテムを購入してください";
+
+/* Farm - Ad Reward Banner */
+"farm_ad_loading" = "広告を読み込み中…";
+"farm_watch_ad_reward" = "広告を見て1,000Gをもらう";
+"farm_ad_reward_amount" = "+1,000G";
+
+/* Auction - Sort */
+"auction_sort_newest" = "新着順";
+"auction_sort_highest" = "最高額順";
+
+/* Settings - Reset */
+"settings_reset_section" = "リセット";
+"settings_reset" = "データをリセット";
+"settings_reset_footer" = "すべての動物、アイテム、ゴールド、オークション履歴が削除されます。";
+"settings_reset_confirm_title" = "ゲームをリセットしますか？";
+"settings_reset_confirm_message" = "すべてのデータが完全に削除されます。この操作は元に戻せません。";
+"settings_reset_confirm_btn" = "リセット";
+
+/* Auction - History */
+"auction_history" = "記録";
+"auction_history_empty" = "まだ取引履歴がありません。\n最初のオークションを行いましょう！";
+"auction_history_winner" = "落札者: %@";
+
+/* Nickname */
+"detail_nickname_edit" = "ニックネーム設定";
+"detail_nickname_edit_title" = "ニックネーム編集";
+"detail_nickname_placeholder" = "ニックネームを入力";
+"detail_nickname_help" = "この個体にのみ適用されます。";
+"detail_nickname_save" = "保存";
+"detail_nickname_clear" = "ニックネーム削除";
+"breed_ad_finish_now" = "広告で今すぐ完了";
+"breed_ad_finish_desc" = "広告を見るとブリーディングとふ化を即時完了できます。";

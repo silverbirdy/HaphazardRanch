@@ -1,0 +1,1020 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		09B32FCEC4AA52FE134120CF /* BreedingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E04D91CCC19D7DAE340C024 /* BreedingViewModel.swift */; };
+		0DF01AF9CBB9760C03665598 /* AuctionRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 265F8009AD1BB082F63C3B06 /* AuctionRepository.swift */; };
+		0E7DF106AE0F3D5B2A8E6E0D /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80F3547FB1D38166FED90DB4 /* NotificationManager.swift */; };
+		14EDC661DAB6C3FB6243A5C4 /* SoundManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDF9CF909AAD7A7C95B02ADB /* SoundManager.swift */; };
+		1AB7F21849DB3C3A95255F1B /* AuctionRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5AD4409AB00DE880F1A4516 /* AuctionRepositoryTests.swift */; };
+		1D601A8AE48BAC288AC99822 /* AnimalRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2674389A6D480AA8B92F4892 /* AnimalRepository.swift */; };
+		1F4C6EEBD16C2D0837E94783 /* AnimalDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8168F876C8F5C854269BE4F /* AnimalDetailView.swift */; };
+		21FA565C8CAB88B3FB06339D /* SettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C05C50BC1AC467A720251C7 /* SettingsViewModel.swift */; };
+		241C988ACA445AD38BDF0638 /* SpriteRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F77F1FB9EA90D08AF05A60B /* SpriteRenderer.swift */; };
+		25785F8E5DD552E2C2BD3D98 /* ShopView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DCE1BB15F98D3EA81D37095 /* ShopView.swift */; };
+		271AF8F0E60D2A6D1800D631 /* PartInheritanceEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2C3EBEFC1B390C5A836CCE0 /* PartInheritanceEngine.swift */; };
+		2809B865BF0F339C58BBBBF3 /* TutorialView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF02A3231E2EB93BC7A30910 /* TutorialView.swift */; };
+		2DE6ACFA2B6C0C7E5B0AA6D1 /* PixelAnimationController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68AADA112A308752AB4BE34B /* PixelAnimationController.swift */; };
+		305477583F9A0D8B99812306 /* BestiaryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 235FF57B93CF15733D36C897 /* BestiaryViewModel.swift */; };
+		31A0D0D8C2CFECB267FCEF12 /* PixelArtTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = F95EB055C18A06E1F3C430B9 /* PixelArtTypes.swift */; };
+		330A685961E4700DDB902403 /* AnimalSpecies.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA23EFDD6251F093170B2506 /* AnimalSpecies.swift */; };
+		480462862346160FD8F7E0AB /* AnimalEntity+CoreData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D4B1373A69CF8E1CA62CF04 /* AnimalEntity+CoreData.swift */; };
+		4BEB5E1A25EADC79618070AA /* SpriteDataLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = E514F57C277737716541A499 /* SpriteDataLoader.swift */; };
+		4C0569BCEBE333B14A940C70 /* AuctionSimulationEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8CBC7C5816044508EAC4D04 /* AuctionSimulationEngine.swift */; };
+		4FCC5469BE52D2ABF963C353 /* AdMobManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE1A4A24EA651D2033418983 /* AdMobManager.swift */; };
+		51C1DE0DFF1D61A668C3D8AA /* PixelArtRendererTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4AE7F3D5AA877CE4D758DE7 /* PixelArtRendererTests.swift */; };
+		58851B4312C3AAD681778959 /* UserNotifications.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 751AA4C048CE236C08A11250 /* UserNotifications.framework */; };
+		5CC7DE19AF1EA91E6D123D1C /* CoreDataStack.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F7F7398DA906302644F9AE7 /* CoreDataStack.swift */; };
+		63056808D243ECC7749AF89A /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1ED6F5FD552E20B8151E0A45 /* AVFoundation.framework */; };
+		63EE75DEDFC39246A02C1372 /* HybridRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF7AF6C02056B1009526DBB8 /* HybridRenderer.swift */; };
+		64E16C3EC5E249C9E7B186A1 /* RanchLegendsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC1F30E59EA01D713093D9B6 /* RanchLegendsApp.swift */; };
+		66AAF84E544D2283ECAE7905 /* ProbabilityPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00CB92D75BC56A0FD433FDAE /* ProbabilityPreviewView.swift */; };
+		6B7E172E606ACF51191BF951 /* FarmViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FECA2C514E986DB953BC736 /* FarmViewModel.swift */; };
+		6C6950C13F092A5C1D604491 /* Data in Resources */ = {isa = PBXBuildFile; fileRef = CAB5EBB0E3A4BB55BDD7AF82 /* Data */; };
+		6CA05B501112A6A06F7CAA97 /* ItemRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = F09A17BE8EA09BF84D7F61A6 /* ItemRepository.swift */; };
+		6CFAF270445E06A3C5229FDB /* InstantSellEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28AFED54DB5332D737D90CC6 /* InstantSellEngine.swift */; };
+		6E3B3AA455DBCDA8CEA52B83 /* SpriteKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 572EABFF5AF36FDFF6CD5E36 /* SpriteKit.framework */; };
+		7105DF1B080301A960C1A817 /* OtherEntities+CoreData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A7949C075C1843A6EC8521D /* OtherEntities+CoreData.swift */; };
+		753D81809F4CCDB6022F62EF /* SeedDataLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7585D50F929EFD3CC6B64E92 /* SeedDataLoader.swift */; };
+		7614AADAA35676DD51419A70 /* FarmView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3658A157A14CD979FDA33725 /* FarmView.swift */; };
+		7CBB5FA63BCF7B5B0AAAAFE1 /* Item.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14D0C015C907D17C35DF8F7B /* Item.swift */; };
+		7DBB38EE336B00146D7C9F84 /* ConfettiView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFC76988D12A1390785879F5 /* ConfettiView.swift */; };
+		7FCB074A9FFA6D914B97A50A /* BestiaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0673E3B8570926BEE9A36374 /* BestiaryView.swift */; };
+		8203D696313ABCB71B077813 /* PixelSpriteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD7EAD2A61CFEA34751178F0 /* PixelSpriteView.swift */; };
+		82A23E8D1944A75456400172 /* Animal.swift in Sources */ = {isa = PBXBuildFile; fileRef = F08ED857ADDC68ADA6390C1F /* Animal.swift */; };
+		86DE5DC02F6A0B49BC0394FB /* BreedingLabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B2DD591E900AC294B051758 /* BreedingLabView.swift */; };
+		8857F1203E7B44A34457DBAC /* BreedingEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD7FD70F942AF4DD23B1B231 /* BreedingEngineTests.swift */; };
+		88EFF26EB8DD5916E36C7676 /* BestiaryProgressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2328FEB2EDF4B94B1E744D2A /* BestiaryProgressView.swift */; };
+		89F8E9C96BA40D47D6E7BA73 /* HybridSpriteDef.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95EC09581D876F864DEE4F11 /* HybridSpriteDef.swift */; };
+		8C896780B6CA7E77CABC914D /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 0DB2352B0DA0F8D7F6F9D563 /* Localizable.strings */; };
+		9234C9E56FBD01D99573E6DD /* BreedingEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5849DFA3006F0819F2A2B66A /* BreedingEngine.swift */; };
+		925B39F146A5B0F1E81DB3EC /* AuctionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEFCD6BECCF0E75EAB4F207B /* AuctionViewModel.swift */; };
+		944443F08AEB30090E756233 /* LineageTreeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC50C8F0414BE813D249833C /* LineageTreeView.swift */; };
+		99A6347729F5455B30744911 /* HatchResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 042716E76D7A7B4386B3E987 /* HatchResultView.swift */; };
+		9C097EBC08AC52E580E94F0D /* PixelArtRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C5C30721F3CD027DD530224 /* PixelArtRenderer.swift */; };
+		A32654841BE794EAC919E029 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 8F345E65F3FB1424E314CB15 /* InfoPlist.strings */; };
+		A3C29D7B9219F932D9439363 /* GeneticProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42591AC082A67970B8152E1D /* GeneticProfileView.swift */; };
+		A74138ADF27219F6B820FC9B /* ListAnimalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08CDD8726498406DF313F1D5 /* ListAnimalView.swift */; };
+		A90FE451AAF33D594884D91F /* EconomyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F6D02B5FCACEDB393E57CDE /* EconomyManager.swift */; };
+		B035C410B1CB24399CD0F724 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2028CD2C896276769B1628 /* ContentView.swift */; };
+		B253633D51766D7E48365AC1 /* BestiaryRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6C844CEFEE6DDC6CA9B386D /* BestiaryRepository.swift */; };
+		B54EEBCFBE453731BDC2829F /* TutorialViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B7985FEFFACEB6FEAEF9C01 /* TutorialViewModel.swift */; };
+		B693C47EE82A326D68C7E52A /* HapticManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C60D383E6EF7479562400245 /* HapticManager.swift */; };
+		BC5F2F7953F39A3DEF5C4DA1 /* BestiaryDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 313D5B965EACD9DD4ECB64DD /* BestiaryDetailView.swift */; };
+		BD8DBB818EF024A308AFF601 /* ItemPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EA60182E9697D3FCB52853F /* ItemPickerView.swift */; };
+		BD940E558FBDAED80F6E6605 /* AuctionHouseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3FB774A6F61C15B16100E61 /* AuctionHouseView.swift */; };
+		BE91FE8138DD45AF26D406AC /* AuctionResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 050C3A89DD4EB17880A1F675 /* AuctionResultView.swift */; };
+		C8498BC931FAFA5CA2C51673 /* BreedingCooldownManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71902A21F9680697AC759DE4 /* BreedingCooldownManager.swift */; };
+		CB7AC2729D7251FC07FF7E18 /* AnimalCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64038CE322D10182A8FEF2BB /* AnimalCardView.swift */; };
+		D0728B59C0064056C65B5E01 /* AuctionListingEntity+CoreData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DCEC3B5E62F2F5432AA646B /* AuctionListingEntity+CoreData.swift */; };
+		D72C44E6102A9FB820638D17 /* SpeciesNameResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93023000274BFBBA52024180 /* SpeciesNameResolver.swift */; };
+		DB642963058EDFF04B06091C /* LocalizationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49A80A6D5907423E58E9739D /* LocalizationManager.swift */; };
+		DC7B40A434C7F48B1F729454 /* GoldBalanceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B868A019453949C2FBDBA30 /* GoldBalanceView.swift */; };
+		E0E296ACB780EF742CDCC9C4 /* ShopViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0352DACEBC9EA6101C12C71E /* ShopViewModel.swift */; };
+		E53F738FB9C02495036C0D19 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 904D555A04B0A2B674D3481C /* SettingsView.swift */; };
+		EC2C645CC0A86CD0E86D716F /* DesignTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = F22EE434F6EA5BE94CEAF84E /* DesignTokens.swift */; };
+		F23314D458ECA9B6D7E15D79 /* GeneticsEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E3E971283F758F6DDB75CBE /* GeneticsEngine.swift */; };
+		F64BFCE14A97423209FC3ED1 /* LiveAuctionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B0F4A57D76E9D56B0B44F9A /* LiveAuctionView.swift */; };
+		F73EA0593127B3B2AFED5E15 /* AnimalPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0EE2621427F44D2B45DBCE97 /* AnimalPickerView.swift */; };
+		FE33FDC50015D291D081B22D /* CoreData.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F31C6A22F9D835017552D5E4 /* CoreData.framework */; };
+		FF5305A8F24E4689417448B7 /* GeneticRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65ECBE39CD13310CFC348581 /* GeneticRecord.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		7E490EB61D8F5A68014C8A3C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F0AC7ECBA3F534F0534AA83C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4316E0C1FF3B0890321EBE07;
+			remoteInfo = RanchLegends;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		00CB92D75BC56A0FD433FDAE /* ProbabilityPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProbabilityPreviewView.swift; sourceTree = "<group>"; };
+		0352DACEBC9EA6101C12C71E /* ShopViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopViewModel.swift; sourceTree = "<group>"; };
+		042716E76D7A7B4386B3E987 /* HatchResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HatchResultView.swift; sourceTree = "<group>"; };
+		042E8A35A1117F274B1FF379 /* RanchLegends.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = RanchLegends.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		050C3A89DD4EB17880A1F675 /* AuctionResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuctionResultView.swift; sourceTree = "<group>"; };
+		0673E3B8570926BEE9A36374 /* BestiaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BestiaryView.swift; sourceTree = "<group>"; };
+		08CDD8726498406DF313F1D5 /* ListAnimalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListAnimalView.swift; sourceTree = "<group>"; };
+		0A7949C075C1843A6EC8521D /* OtherEntities+CoreData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "OtherEntities+CoreData.swift"; sourceTree = "<group>"; };
+		0E3E971283F758F6DDB75CBE /* GeneticsEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeneticsEngine.swift; sourceTree = "<group>"; };
+		0EE2621427F44D2B45DBCE97 /* AnimalPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimalPickerView.swift; sourceTree = "<group>"; };
+		14D0C015C907D17C35DF8F7B /* Item.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Item.swift; sourceTree = "<group>"; };
+		1A2028CD2C896276769B1628 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		1B2DD591E900AC294B051758 /* BreedingLabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BreedingLabView.swift; sourceTree = "<group>"; };
+		1DBDA01AE82F4E789D13D7C7 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		1ED6F5FD552E20B8151E0A45 /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = AVFoundation.framework; sourceTree = "<group>"; };
+		1FECA2C514E986DB953BC736 /* FarmViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FarmViewModel.swift; sourceTree = "<group>"; };
+		2328FEB2EDF4B94B1E744D2A /* BestiaryProgressView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BestiaryProgressView.swift; sourceTree = "<group>"; };
+		235FF57B93CF15733D36C897 /* BestiaryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BestiaryViewModel.swift; sourceTree = "<group>"; };
+		265F8009AD1BB082F63C3B06 /* AuctionRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuctionRepository.swift; sourceTree = "<group>"; };
+		2674389A6D480AA8B92F4892 /* AnimalRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimalRepository.swift; sourceTree = "<group>"; };
+		28AFED54DB5332D737D90CC6 /* InstantSellEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstantSellEngine.swift; sourceTree = "<group>"; };
+		2DCEC3B5E62F2F5432AA646B /* AuctionListingEntity+CoreData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AuctionListingEntity+CoreData.swift"; sourceTree = "<group>"; };
+		3018284FFD6C5C4921AABE44 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		313D5B965EACD9DD4ECB64DD /* BestiaryDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BestiaryDetailView.swift; sourceTree = "<group>"; };
+		3658A157A14CD979FDA33725 /* FarmView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FarmView.swift; sourceTree = "<group>"; };
+		3C05C50BC1AC467A720251C7 /* SettingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewModel.swift; sourceTree = "<group>"; };
+		3D4B1373A69CF8E1CA62CF04 /* AnimalEntity+CoreData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AnimalEntity+CoreData.swift"; sourceTree = "<group>"; };
+		3F7F7398DA906302644F9AE7 /* CoreDataStack.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreDataStack.swift; sourceTree = "<group>"; };
+		42591AC082A67970B8152E1D /* GeneticProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeneticProfileView.swift; sourceTree = "<group>"; };
+		49A80A6D5907423E58E9739D /* LocalizationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalizationManager.swift; sourceTree = "<group>"; };
+		4B0F4A57D76E9D56B0B44F9A /* LiveAuctionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveAuctionView.swift; sourceTree = "<group>"; };
+		4B7985FEFFACEB6FEAEF9C01 /* TutorialViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TutorialViewModel.swift; sourceTree = "<group>"; };
+		4C5C30721F3CD027DD530224 /* PixelArtRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PixelArtRenderer.swift; sourceTree = "<group>"; };
+		4EA60182E9697D3FCB52853F /* ItemPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemPickerView.swift; sourceTree = "<group>"; };
+		4F6D02B5FCACEDB393E57CDE /* EconomyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EconomyManager.swift; sourceTree = "<group>"; };
+		572EABFF5AF36FDFF6CD5E36 /* SpriteKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = SpriteKit.framework; sourceTree = "<group>"; };
+		5849DFA3006F0819F2A2B66A /* BreedingEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BreedingEngine.swift; sourceTree = "<group>"; };
+		5B868A019453949C2FBDBA30 /* GoldBalanceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoldBalanceView.swift; sourceTree = "<group>"; };
+		6299D2A2583757F9F4C0D1BF /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/Localizable.strings; sourceTree = "<group>"; };
+		64038CE322D10182A8FEF2BB /* AnimalCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimalCardView.swift; sourceTree = "<group>"; };
+		649391F54F59E79E678875B1 /* ko */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ko; path = ko.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		65ECBE39CD13310CFC348581 /* GeneticRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeneticRecord.swift; sourceTree = "<group>"; };
+		68AADA112A308752AB4BE34B /* PixelAnimationController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PixelAnimationController.swift; sourceTree = "<group>"; };
+		69B810D5AED0E1A8D500095A /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		6E04D91CCC19D7DAE340C024 /* BreedingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BreedingViewModel.swift; sourceTree = "<group>"; };
+		6F77F1FB9EA90D08AF05A60B /* SpriteRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpriteRenderer.swift; sourceTree = "<group>"; };
+		716EB0914BD75D0B71DBC9CF /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		71902A21F9680697AC759DE4 /* BreedingCooldownManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BreedingCooldownManager.swift; sourceTree = "<group>"; };
+		751AA4C048CE236C08A11250 /* UserNotifications.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = UserNotifications.framework; sourceTree = "<group>"; };
+		7585D50F929EFD3CC6B64E92 /* SeedDataLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeedDataLoader.swift; sourceTree = "<group>"; };
+		7DCE1BB15F98D3EA81D37095 /* ShopView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopView.swift; sourceTree = "<group>"; };
+		80F3547FB1D38166FED90DB4 /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		85419F2094AD07C73E66118C /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		904D555A04B0A2B674D3481C /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		93023000274BFBBA52024180 /* SpeciesNameResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeciesNameResolver.swift; sourceTree = "<group>"; };
+		95EC09581D876F864DEE4F11 /* HybridSpriteDef.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HybridSpriteDef.swift; sourceTree = "<group>"; };
+		A12120175C5E6FD74520B93E /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
+		A8CBC7C5816044508EAC4D04 /* AuctionSimulationEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuctionSimulationEngine.swift; sourceTree = "<group>"; };
+		AF02A3231E2EB93BC7A30910 /* TutorialView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TutorialView.swift; sourceTree = "<group>"; };
+		B3FB774A6F61C15B16100E61 /* AuctionHouseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuctionHouseView.swift; sourceTree = "<group>"; };
+		BA2DB7387DA41A9A132F3EAB /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/Localizable.strings; sourceTree = "<group>"; };
+		BDF9CF909AAD7A7C95B02ADB /* SoundManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundManager.swift; sourceTree = "<group>"; };
+		C60D383E6EF7479562400245 /* HapticManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticManager.swift; sourceTree = "<group>"; };
+		C8168F876C8F5C854269BE4F /* AnimalDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimalDetailView.swift; sourceTree = "<group>"; };
+		CA23EFDD6251F093170B2506 /* AnimalSpecies.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimalSpecies.swift; sourceTree = "<group>"; };
+		CAB5EBB0E3A4BB55BDD7AF82 /* Data */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Data; path = RanchLegends/Resources/Data; sourceTree = SOURCE_ROOT; };
+		CD7EAD2A61CFEA34751178F0 /* PixelSpriteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PixelSpriteView.swift; sourceTree = "<group>"; };
+		CF7AF6C02056B1009526DBB8 /* HybridRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HybridRenderer.swift; sourceTree = "<group>"; };
+		CFC76988D12A1390785879F5 /* ConfettiView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfettiView.swift; sourceTree = "<group>"; };
+		D2C3EBEFC1B390C5A836CCE0 /* PartInheritanceEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PartInheritanceEngine.swift; sourceTree = "<group>"; };
+		D4AE7F3D5AA877CE4D758DE7 /* PixelArtRendererTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PixelArtRendererTests.swift; sourceTree = "<group>"; };
+		E514F57C277737716541A499 /* SpriteDataLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpriteDataLoader.swift; sourceTree = "<group>"; };
+		E6C844CEFEE6DDC6CA9B386D /* BestiaryRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BestiaryRepository.swift; sourceTree = "<group>"; };
+		F08ED857ADDC68ADA6390C1F /* Animal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Animal.swift; sourceTree = "<group>"; };
+		F09A17BE8EA09BF84D7F61A6 /* ItemRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemRepository.swift; sourceTree = "<group>"; };
+		F22EE434F6EA5BE94CEAF84E /* DesignTokens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignTokens.swift; sourceTree = "<group>"; };
+		F31C6A22F9D835017552D5E4 /* CoreData.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = CoreData.framework; sourceTree = "<group>"; };
+		F5197122C67977CC3AFD0DAB /* ko */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ko; path = ko.lproj/Localizable.strings; sourceTree = "<group>"; };
+		F5AD4409AB00DE880F1A4516 /* AuctionRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuctionRepositoryTests.swift; sourceTree = "<group>"; };
+		F95EB055C18A06E1F3C430B9 /* PixelArtTypes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PixelArtTypes.swift; sourceTree = "<group>"; };
+		FC1F30E59EA01D713093D9B6 /* RanchLegendsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RanchLegendsApp.swift; sourceTree = "<group>"; };
+		FC50C8F0414BE813D249833C /* LineageTreeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LineageTreeView.swift; sourceTree = "<group>"; };
+		FD7FD70F942AF4DD23B1B231 /* BreedingEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BreedingEngineTests.swift; sourceTree = "<group>"; };
+		FE1A4A24EA651D2033418983 /* AdMobManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdMobManager.swift; sourceTree = "<group>"; };
+		FEFCD6BECCF0E75EAB4F207B /* AuctionViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuctionViewModel.swift; sourceTree = "<group>"; };
+		FFA6C57248F0AF096A2B547D /* RanchLegendsTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = RanchLegendsTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		049BB92B30C4C81021E492FC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FE33FDC50015D291D081B22D /* CoreData.framework in Frameworks */,
+				63056808D243ECC7749AF89A /* AVFoundation.framework in Frameworks */,
+				58851B4312C3AAD681778959 /* UserNotifications.framework in Frameworks */,
+				6E3B3AA455DBCDA8CEA52B83 /* SpriteKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		01B7A5D4F26BD79BF1187B4A /* RenderingTests */ = {
+			isa = PBXGroup;
+			children = (
+				D4AE7F3D5AA877CE4D758DE7 /* PixelArtRendererTests.swift */,
+			);
+			path = RenderingTests;
+			sourceTree = "<group>";
+		};
+		03DDA95F2C612A89CCCEDEA1 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		0ABBF29F6B40DB7DE446DE9C /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F08ED857ADDC68ADA6390C1F /* Animal.swift */,
+				CA23EFDD6251F093170B2506 /* AnimalSpecies.swift */,
+				65ECBE39CD13310CFC348581 /* GeneticRecord.swift */,
+				14D0C015C907D17C35DF8F7B /* Item.swift */,
+				93023000274BFBBA52024180 /* SpeciesNameResolver.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		1C5D28664505D4E913BF7873 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				904D555A04B0A2B674D3481C /* SettingsView.swift */,
+				3C05C50BC1AC467A720251C7 /* SettingsViewModel.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		20C25432B972C190B5AAC1D0 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				49A80A6D5907423E58E9739D /* LocalizationManager.swift */,
+				4C852A05511699556A38BA24 /* Ads */,
+				2BE54B8B956202181B867923 /* Audio */,
+				BD614D66F4AE56AB6A34E9F4 /* Design */,
+				298E4FFE178D1DA3677AA8BD /* Engine */,
+				03DDA95F2C612A89CCCEDEA1 /* Extensions */,
+				3CA23DCE776930F4235D919E /* Haptics */,
+				86FC985B49C92C21A68C6E10 /* Managers */,
+				0ABBF29F6B40DB7DE446DE9C /* Models */,
+				82CE2107E108394C23FE656E /* Notifications */,
+				8455293AC47C35311218E2E4 /* Persistence */,
+				ACB505C6621EC96C11967003 /* Rendering */,
+				D6F8CFD4763464728D56C5E7 /* ViewModels */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		2759E6CFF4A78047B2094EF3 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				AF02A3231E2EB93BC7A30910 /* TutorialView.swift */,
+				4B7985FEFFACEB6FEAEF9C01 /* TutorialViewModel.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		298E4FFE178D1DA3677AA8BD /* Engine */ = {
+			isa = PBXGroup;
+			children = (
+				A8CBC7C5816044508EAC4D04 /* AuctionSimulationEngine.swift */,
+				5849DFA3006F0819F2A2B66A /* BreedingEngine.swift */,
+				4F6D02B5FCACEDB393E57CDE /* EconomyManager.swift */,
+				0E3E971283F758F6DDB75CBE /* GeneticsEngine.swift */,
+				28AFED54DB5332D737D90CC6 /* InstantSellEngine.swift */,
+				D2C3EBEFC1B390C5A836CCE0 /* PartInheritanceEngine.swift */,
+			);
+			path = Engine;
+			sourceTree = "<group>";
+		};
+		2BE54B8B956202181B867923 /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				BDF9CF909AAD7A7C95B02ADB /* SoundManager.swift */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		3CA23DCE776930F4235D919E /* Haptics */ = {
+			isa = PBXGroup;
+			children = (
+				C60D383E6EF7479562400245 /* HapticManager.swift */,
+			);
+			path = Haptics;
+			sourceTree = "<group>";
+		};
+		436A48FBC1547EFCC2ADF76B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				042E8A35A1117F274B1FF379 /* RanchLegends.app */,
+				FFA6C57248F0AF096A2B547D /* RanchLegendsTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		47012E721095F7BC531529A3 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				FBE96560D321B41EF7E46EED /* EngineTests */,
+				01B7A5D4F26BD79BF1187B4A /* RenderingTests */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		4A769F1FA343F71789D5C207 /* RanchLegends */ = {
+			isa = PBXGroup;
+			children = (
+				D789A6ED7B4BED569C229620 /* App */,
+				20C25432B972C190B5AAC1D0 /* Core */,
+				66A8060350092A7CCDEAD59F /* Features */,
+				B122C727FCCA7FFF1A9FE200 /* Resources */,
+				47012E721095F7BC531529A3 /* Tests */,
+			);
+			path = RanchLegends;
+			sourceTree = "<group>";
+		};
+		4C852A05511699556A38BA24 /* Ads */ = {
+			isa = PBXGroup;
+			children = (
+				FE1A4A24EA651D2033418983 /* AdMobManager.swift */,
+			);
+			path = Ads;
+			sourceTree = "<group>";
+		};
+		62F7518001F79265007E7066 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				CFC76988D12A1390785879F5 /* ConfettiView.swift */,
+				5B868A019453949C2FBDBA30 /* GoldBalanceView.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		66A8060350092A7CCDEAD59F /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				E9819F8CD1109C5760CB8EEA /* AnimalDetail */,
+				7BA3E8A46A6810CB26B4433A /* Auction */,
+				CBF01C586F25C3C8969DD6D6 /* Bestiary */,
+				9D26CD185199EF1E2E96BB9F /* Breeding */,
+				D87BBFA6179177BE789795D7 /* Farm */,
+				2759E6CFF4A78047B2094EF3 /* Onboarding */,
+				1C5D28664505D4E913BF7873 /* Settings */,
+				62F7518001F79265007E7066 /* Shared */,
+				F8D3382B9CDB79213F4B460B /* Shop */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		7BA3E8A46A6810CB26B4433A /* Auction */ = {
+			isa = PBXGroup;
+			children = (
+				B3FB774A6F61C15B16100E61 /* AuctionHouseView.swift */,
+				050C3A89DD4EB17880A1F675 /* AuctionResultView.swift */,
+				08CDD8726498406DF313F1D5 /* ListAnimalView.swift */,
+				4B0F4A57D76E9D56B0B44F9A /* LiveAuctionView.swift */,
+			);
+			path = Auction;
+			sourceTree = "<group>";
+		};
+		82CE2107E108394C23FE656E /* Notifications */ = {
+			isa = PBXGroup;
+			children = (
+				80F3547FB1D38166FED90DB4 /* NotificationManager.swift */,
+			);
+			path = Notifications;
+			sourceTree = "<group>";
+		};
+		8455293AC47C35311218E2E4 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				3D4B1373A69CF8E1CA62CF04 /* AnimalEntity+CoreData.swift */,
+				2674389A6D480AA8B92F4892 /* AnimalRepository.swift */,
+				2DCEC3B5E62F2F5432AA646B /* AuctionListingEntity+CoreData.swift */,
+				265F8009AD1BB082F63C3B06 /* AuctionRepository.swift */,
+				E6C844CEFEE6DDC6CA9B386D /* BestiaryRepository.swift */,
+				3F7F7398DA906302644F9AE7 /* CoreDataStack.swift */,
+				F09A17BE8EA09BF84D7F61A6 /* ItemRepository.swift */,
+				0A7949C075C1843A6EC8521D /* OtherEntities+CoreData.swift */,
+				7585D50F929EFD3CC6B64E92 /* SeedDataLoader.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		86FC985B49C92C21A68C6E10 /* Managers */ = {
+			isa = PBXGroup;
+			children = (
+				71902A21F9680697AC759DE4 /* BreedingCooldownManager.swift */,
+			);
+			path = Managers;
+			sourceTree = "<group>";
+		};
+		8A57004A912C351AA25AFC05 /* Localizable */ = {
+			isa = PBXGroup;
+			children = (
+				8F345E65F3FB1424E314CB15 /* InfoPlist.strings */,
+				0DB2352B0DA0F8D7F6F9D563 /* Localizable.strings */,
+			);
+			path = Localizable;
+			sourceTree = "<group>";
+		};
+		9D26CD185199EF1E2E96BB9F /* Breeding */ = {
+			isa = PBXGroup;
+			children = (
+				0EE2621427F44D2B45DBCE97 /* AnimalPickerView.swift */,
+				1B2DD591E900AC294B051758 /* BreedingLabView.swift */,
+				042716E76D7A7B4386B3E987 /* HatchResultView.swift */,
+				4EA60182E9697D3FCB52853F /* ItemPickerView.swift */,
+				00CB92D75BC56A0FD433FDAE /* ProbabilityPreviewView.swift */,
+			);
+			path = Breeding;
+			sourceTree = "<group>";
+		};
+		A64CB29EF67504CBC39D96D6 = {
+			isa = PBXGroup;
+			children = (
+				4A769F1FA343F71789D5C207 /* RanchLegends */,
+				AB9E6C59AFB8A5A4C4C06FF5 /* Frameworks */,
+				436A48FBC1547EFCC2ADF76B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AB9E6C59AFB8A5A4C4C06FF5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				1ED6F5FD552E20B8151E0A45 /* AVFoundation.framework */,
+				F31C6A22F9D835017552D5E4 /* CoreData.framework */,
+				572EABFF5AF36FDFF6CD5E36 /* SpriteKit.framework */,
+				751AA4C048CE236C08A11250 /* UserNotifications.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		ACB505C6621EC96C11967003 /* Rendering */ = {
+			isa = PBXGroup;
+			children = (
+				CF7AF6C02056B1009526DBB8 /* HybridRenderer.swift */,
+				95EC09581D876F864DEE4F11 /* HybridSpriteDef.swift */,
+				68AADA112A308752AB4BE34B /* PixelAnimationController.swift */,
+				4C5C30721F3CD027DD530224 /* PixelArtRenderer.swift */,
+				F95EB055C18A06E1F3C430B9 /* PixelArtTypes.swift */,
+				CD7EAD2A61CFEA34751178F0 /* PixelSpriteView.swift */,
+				E514F57C277737716541A499 /* SpriteDataLoader.swift */,
+				6F77F1FB9EA90D08AF05A60B /* SpriteRenderer.swift */,
+			);
+			path = Rendering;
+			sourceTree = "<group>";
+		};
+		B122C727FCCA7FFF1A9FE200 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				CAB5EBB0E3A4BB55BDD7AF82 /* Data */,
+				8A57004A912C351AA25AFC05 /* Localizable */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		BD614D66F4AE56AB6A34E9F4 /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				F22EE434F6EA5BE94CEAF84E /* DesignTokens.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		CBF01C586F25C3C8969DD6D6 /* Bestiary */ = {
+			isa = PBXGroup;
+			children = (
+				313D5B965EACD9DD4ECB64DD /* BestiaryDetailView.swift */,
+				2328FEB2EDF4B94B1E744D2A /* BestiaryProgressView.swift */,
+				0673E3B8570926BEE9A36374 /* BestiaryView.swift */,
+				42591AC082A67970B8152E1D /* GeneticProfileView.swift */,
+			);
+			path = Bestiary;
+			sourceTree = "<group>";
+		};
+		D6F8CFD4763464728D56C5E7 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				FEFCD6BECCF0E75EAB4F207B /* AuctionViewModel.swift */,
+				235FF57B93CF15733D36C897 /* BestiaryViewModel.swift */,
+				6E04D91CCC19D7DAE340C024 /* BreedingViewModel.swift */,
+				1FECA2C514E986DB953BC736 /* FarmViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		D789A6ED7B4BED569C229620 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				1A2028CD2C896276769B1628 /* ContentView.swift */,
+				FC1F30E59EA01D713093D9B6 /* RanchLegendsApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		D87BBFA6179177BE789795D7 /* Farm */ = {
+			isa = PBXGroup;
+			children = (
+				64038CE322D10182A8FEF2BB /* AnimalCardView.swift */,
+				3658A157A14CD979FDA33725 /* FarmView.swift */,
+			);
+			path = Farm;
+			sourceTree = "<group>";
+		};
+		E9819F8CD1109C5760CB8EEA /* AnimalDetail */ = {
+			isa = PBXGroup;
+			children = (
+				C8168F876C8F5C854269BE4F /* AnimalDetailView.swift */,
+				FC50C8F0414BE813D249833C /* LineageTreeView.swift */,
+			);
+			path = AnimalDetail;
+			sourceTree = "<group>";
+		};
+		F8D3382B9CDB79213F4B460B /* Shop */ = {
+			isa = PBXGroup;
+			children = (
+				7DCE1BB15F98D3EA81D37095 /* ShopView.swift */,
+				0352DACEBC9EA6101C12C71E /* ShopViewModel.swift */,
+			);
+			path = Shop;
+			sourceTree = "<group>";
+		};
+		FBE96560D321B41EF7E46EED /* EngineTests */ = {
+			isa = PBXGroup;
+			children = (
+				F5AD4409AB00DE880F1A4516 /* AuctionRepositoryTests.swift */,
+				FD7FD70F942AF4DD23B1B231 /* BreedingEngineTests.swift */,
+			);
+			path = EngineTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4316E0C1FF3B0890321EBE07 /* RanchLegends */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 174A00F58879C69ADB406E56 /* Build configuration list for PBXNativeTarget "RanchLegends" */;
+			buildPhases = (
+				B47372008FA0E811BBA98656 /* Sources */,
+				7C0EBF309C47E8CDC9625188 /* Resources */,
+				049BB92B30C4C81021E492FC /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RanchLegends;
+			packageProductDependencies = (
+			);
+			productName = RanchLegends;
+			productReference = 042E8A35A1117F274B1FF379 /* RanchLegends.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A349F32B572C905D1D466E53 /* RanchLegendsTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6DAFB8B4C7A0F325E5BDE543 /* Build configuration list for PBXNativeTarget "RanchLegendsTests" */;
+			buildPhases = (
+				A4D16F6CF07808CF1282FAF2 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				05488E0AB07279B3159227DD /* PBXTargetDependency */,
+			);
+			name = RanchLegendsTests;
+			packageProductDependencies = (
+			);
+			productName = RanchLegendsTests;
+			productReference = FFA6C57248F0AF096A2B547D /* RanchLegendsTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F0AC7ECBA3F534F0534AA83C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					4316E0C1FF3B0890321EBE07 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					A349F32B572C905D1D466E53 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 0EDB7864F5016D871A2C0258 /* Build configuration list for PBXProject "RanchLegends" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				es,
+				ja,
+				ko,
+				"zh-Hans",
+			);
+			mainGroup = A64CB29EF67504CBC39D96D6;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4316E0C1FF3B0890321EBE07 /* RanchLegends */,
+				A349F32B572C905D1D466E53 /* RanchLegendsTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7C0EBF309C47E8CDC9625188 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6C6950C13F092A5C1D604491 /* Data in Resources */,
+				A32654841BE794EAC919E029 /* InfoPlist.strings in Resources */,
+				8C896780B6CA7E77CABC914D /* Localizable.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A4D16F6CF07808CF1282FAF2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1AB7F21849DB3C3A95255F1B /* AuctionRepositoryTests.swift in Sources */,
+				8857F1203E7B44A34457DBAC /* BreedingEngineTests.swift in Sources */,
+				51C1DE0DFF1D61A668C3D8AA /* PixelArtRendererTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B47372008FA0E811BBA98656 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4FCC5469BE52D2ABF963C353 /* AdMobManager.swift in Sources */,
+				82A23E8D1944A75456400172 /* Animal.swift in Sources */,
+				CB7AC2729D7251FC07FF7E18 /* AnimalCardView.swift in Sources */,
+				1F4C6EEBD16C2D0837E94783 /* AnimalDetailView.swift in Sources */,
+				480462862346160FD8F7E0AB /* AnimalEntity+CoreData.swift in Sources */,
+				F73EA0593127B3B2AFED5E15 /* AnimalPickerView.swift in Sources */,
+				1D601A8AE48BAC288AC99822 /* AnimalRepository.swift in Sources */,
+				330A685961E4700DDB902403 /* AnimalSpecies.swift in Sources */,
+				BD940E558FBDAED80F6E6605 /* AuctionHouseView.swift in Sources */,
+				D0728B59C0064056C65B5E01 /* AuctionListingEntity+CoreData.swift in Sources */,
+				0DF01AF9CBB9760C03665598 /* AuctionRepository.swift in Sources */,
+				BE91FE8138DD45AF26D406AC /* AuctionResultView.swift in Sources */,
+				4C0569BCEBE333B14A940C70 /* AuctionSimulationEngine.swift in Sources */,
+				925B39F146A5B0F1E81DB3EC /* AuctionViewModel.swift in Sources */,
+				BC5F2F7953F39A3DEF5C4DA1 /* BestiaryDetailView.swift in Sources */,
+				88EFF26EB8DD5916E36C7676 /* BestiaryProgressView.swift in Sources */,
+				B253633D51766D7E48365AC1 /* BestiaryRepository.swift in Sources */,
+				7FCB074A9FFA6D914B97A50A /* BestiaryView.swift in Sources */,
+				305477583F9A0D8B99812306 /* BestiaryViewModel.swift in Sources */,
+				C8498BC931FAFA5CA2C51673 /* BreedingCooldownManager.swift in Sources */,
+				9234C9E56FBD01D99573E6DD /* BreedingEngine.swift in Sources */,
+				86DE5DC02F6A0B49BC0394FB /* BreedingLabView.swift in Sources */,
+				09B32FCEC4AA52FE134120CF /* BreedingViewModel.swift in Sources */,
+				7DBB38EE336B00146D7C9F84 /* ConfettiView.swift in Sources */,
+				B035C410B1CB24399CD0F724 /* ContentView.swift in Sources */,
+				5CC7DE19AF1EA91E6D123D1C /* CoreDataStack.swift in Sources */,
+				EC2C645CC0A86CD0E86D716F /* DesignTokens.swift in Sources */,
+				A90FE451AAF33D594884D91F /* EconomyManager.swift in Sources */,
+				7614AADAA35676DD51419A70 /* FarmView.swift in Sources */,
+				6B7E172E606ACF51191BF951 /* FarmViewModel.swift in Sources */,
+				A3C29D7B9219F932D9439363 /* GeneticProfileView.swift in Sources */,
+				FF5305A8F24E4689417448B7 /* GeneticRecord.swift in Sources */,
+				F23314D458ECA9B6D7E15D79 /* GeneticsEngine.swift in Sources */,
+				DC7B40A434C7F48B1F729454 /* GoldBalanceView.swift in Sources */,
+				B693C47EE82A326D68C7E52A /* HapticManager.swift in Sources */,
+				99A6347729F5455B30744911 /* HatchResultView.swift in Sources */,
+				63EE75DEDFC39246A02C1372 /* HybridRenderer.swift in Sources */,
+				89F8E9C96BA40D47D6E7BA73 /* HybridSpriteDef.swift in Sources */,
+				6CFAF270445E06A3C5229FDB /* InstantSellEngine.swift in Sources */,
+				7CBB5FA63BCF7B5B0AAAAFE1 /* Item.swift in Sources */,
+				BD8DBB818EF024A308AFF601 /* ItemPickerView.swift in Sources */,
+				6CA05B501112A6A06F7CAA97 /* ItemRepository.swift in Sources */,
+				944443F08AEB30090E756233 /* LineageTreeView.swift in Sources */,
+				A74138ADF27219F6B820FC9B /* ListAnimalView.swift in Sources */,
+				F64BFCE14A97423209FC3ED1 /* LiveAuctionView.swift in Sources */,
+				DB642963058EDFF04B06091C /* LocalizationManager.swift in Sources */,
+				0E7DF106AE0F3D5B2A8E6E0D /* NotificationManager.swift in Sources */,
+				7105DF1B080301A960C1A817 /* OtherEntities+CoreData.swift in Sources */,
+				271AF8F0E60D2A6D1800D631 /* PartInheritanceEngine.swift in Sources */,
+				2DE6ACFA2B6C0C7E5B0AA6D1 /* PixelAnimationController.swift in Sources */,
+				9C097EBC08AC52E580E94F0D /* PixelArtRenderer.swift in Sources */,
+				31A0D0D8C2CFECB267FCEF12 /* PixelArtTypes.swift in Sources */,
+				8203D696313ABCB71B077813 /* PixelSpriteView.swift in Sources */,
+				66AAF84E544D2283ECAE7905 /* ProbabilityPreviewView.swift in Sources */,
+				64E16C3EC5E249C9E7B186A1 /* RanchLegendsApp.swift in Sources */,
+				753D81809F4CCDB6022F62EF /* SeedDataLoader.swift in Sources */,
+				E53F738FB9C02495036C0D19 /* SettingsView.swift in Sources */,
+				21FA565C8CAB88B3FB06339D /* SettingsViewModel.swift in Sources */,
+				25785F8E5DD552E2C2BD3D98 /* ShopView.swift in Sources */,
+				E0E296ACB780EF742CDCC9C4 /* ShopViewModel.swift in Sources */,
+				14EDC661DAB6C3FB6243A5C4 /* SoundManager.swift in Sources */,
+				D72C44E6102A9FB820638D17 /* SpeciesNameResolver.swift in Sources */,
+				4BEB5E1A25EADC79618070AA /* SpriteDataLoader.swift in Sources */,
+				241C988ACA445AD38BDF0638 /* SpriteRenderer.swift in Sources */,
+				2809B865BF0F339C58BBBBF3 /* TutorialView.swift in Sources */,
+				B54EEBCFBE453731BDC2829F /* TutorialViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		05488E0AB07279B3159227DD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4316E0C1FF3B0890321EBE07 /* RanchLegends */;
+			targetProxy = 7E490EB61D8F5A68014C8A3C /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		0DB2352B0DA0F8D7F6F9D563 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				85419F2094AD07C73E66118C /* en */,
+				6299D2A2583757F9F4C0D1BF /* es */,
+				BA2DB7387DA41A9A132F3EAB /* ja */,
+				F5197122C67977CC3AFD0DAB /* ko */,
+				69B810D5AED0E1A8D500095A /* zh-Hans */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+		8F345E65F3FB1424E314CB15 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				1DBDA01AE82F4E789D13D7C7 /* en */,
+				716EB0914BD75D0B71DBC9CF /* es */,
+				3018284FFD6C5C4921AABE44 /* ja */,
+				649391F54F59E79E678875B1 /* ko */,
+				A12120175C5E6FD74520B93E /* zh-Hans */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		090464E0DEC35E2AF547A8FF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_FILE = RanchLegends/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ranchlegends.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		0F9F87AF923662B99A3654C8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ranchlegends.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RanchLegends.app/RanchLegends";
+			};
+			name = Debug;
+		};
+		1BE07473474AC7E8F306DA0D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\".\"",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "";
+				INFOPLIST_KEY_CFBundleDisplayName = "얼렁뚱땅 목장";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ranchlegends.app;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		941D230B92D931904BE38E9E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ranchlegends.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RanchLegends.app/RanchLegends";
+			};
+			name = Release;
+		};
+		C1F70AA6691E804633ACA733 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_FILE = RanchLegends/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ranchlegends.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		DF2910F4217053DE97B58A67 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\".\"",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "";
+				INFOPLIST_KEY_CFBundleDisplayName = "얼렁뚱땅 목장";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ranchlegends.app;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0EDB7864F5016D871A2C0258 /* Build configuration list for PBXProject "RanchLegends" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				090464E0DEC35E2AF547A8FF /* Debug */,
+				C1F70AA6691E804633ACA733 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		174A00F58879C69ADB406E56 /* Build configuration list for PBXNativeTarget "RanchLegends" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DF2910F4217053DE97B58A67 /* Debug */,
+				1BE07473474AC7E8F306DA0D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6DAFB8B4C7A0F325E5BDE543 /* Build configuration list for PBXNativeTarget "RanchLegendsTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0F9F87AF923662B99A3654C8 /* Debug */,
+				941D230B92D931904BE38E9E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F0AC7ECBA3F534F0534AA83C /* Project object */;
+}

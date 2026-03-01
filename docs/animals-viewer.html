@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ranch Legends — Animal Encyclopedia</title>
+<style>
+  :root {
+    --bg: #0f1117;
+    --surface: #1a1d27;
+    --surface2: #22263a;
+    --border: #2e3350;
+    --text: #e8eaf6;
+    --text2: #8b91b5;
+    --accent: #7c83e0;
+
+    --f:  #78909c; --f-bg:  #1a2530;
+    --e:  #66bb6a; --e-bg:  #1a2e1a;
+    --d:  #ffa726; --d-bg:  #2e2010;
+    --c:  #ef5350; --c-bg:  #2e1212;
+    --b:  #ab47bc; --b-bg:  #280d2e;
+    --a:  #ff7043; --a-bg:  #2e1200;
+    --s:  #ffca28; --s-bg:  #2e2500;
+    --ss: #26c6da; --ss-bg: #002e35;
+    --sss:#ec407a; --sss-bg:#2e0018;
+
+    --avian:  #5c7cfa;
+    --mammal: #f59f00;
+    --reptile:#51cf66;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, 'Segoe UI', sans-serif;
+    min-height: 100vh;
+  }
+
+  /* HEADER */
+  header {
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: 20px 28px;
+    position: sticky; top: 0; z-index: 100;
+    display: flex; align-items: center; gap: 24px; flex-wrap: wrap;
+  }
+  header h1 {
+    font-size: 18px; font-weight: 700; color: var(--accent); white-space: nowrap;
+  }
+  .header-meta { font-size: 12px; color: var(--text2); }
+
+  /* LANG SWITCHER */
+  .lang-switcher {
+    display: flex; gap: 4px; margin-left: auto;
+  }
+  .lang-btn {
+    padding: 5px 12px; border-radius: 20px; border: 1px solid var(--border);
+    background: transparent; color: var(--text2); cursor: pointer;
+    font-size: 12px; font-weight: 600; transition: all .15s;
+  }
+  .lang-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .lang-btn:hover:not(.active) { border-color: var(--accent); color: var(--accent); }
+
+  /* CONTROLS */
+  .controls {
+    padding: 16px 28px;
+    display: flex; gap: 12px; flex-wrap: wrap; align-items: center;
+    border-bottom: 1px solid var(--border);
+    background: var(--surface);
+  }
+  .filter-group { display: flex; gap: 6px; flex-wrap: wrap; }
+  .filter-label { font-size: 11px; color: var(--text2); align-self: center; margin-right: 4px; }
+
+  .chip {
+    padding: 4px 12px; border-radius: 20px; border: 1px solid var(--border);
+    background: transparent; color: var(--text2); cursor: pointer;
+    font-size: 12px; font-weight: 600; transition: all .15s;
+  }
+  .chip.active { color: #fff; }
+  .chip:hover:not(.active) { border-color: var(--text2); }
+
+  .chip-all.active    { background: var(--accent); border-color: var(--accent); }
+  .chip-avian.active  { background: var(--avian);  border-color: var(--avian); }
+  .chip-mammal.active { background: var(--mammal); border-color: var(--mammal); }
+  .chip-reptile.active{ background: var(--reptile);border-color: var(--reptile);}
+
+  .chip-F.active   { background: var(--f);   border-color: var(--f); }
+  .chip-E.active   { background: var(--e);   border-color: var(--e); }
+  .chip-D.active   { background: var(--d);   border-color: var(--d); }
+  .chip-C.active   { background: var(--c);   border-color: var(--c); }
+  .chip-B.active   { background: var(--b);   border-color: var(--b); }
+  .chip-A.active   { background: var(--a);   border-color: var(--a); }
+  .chip-S.active   { background: var(--s);   border-color: var(--s); color: #111; }
+  .chip-SS.active  { background: var(--ss);  border-color: var(--ss); color: #111; }
+  .chip-SSS.active { background: var(--sss); border-color: var(--sss); }
+
+  .search-box {
+    padding: 6px 14px; border-radius: 20px;
+    border: 1px solid var(--border); background: var(--surface2);
+    color: var(--text); font-size: 13px; outline: none; width: 200px;
+    transition: border-color .15s;
+  }
+  .search-box:focus { border-color: var(--accent); }
+
+  .stats {
+    margin-left: auto; font-size: 12px; color: var(--text2);
+  }
+
+  /* GRID */
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 12px;
+    padding: 24px 28px;
+  }
+
+  /* CARD */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px;
+    display: flex; flex-direction: column; gap: 10px;
+    transition: transform .15s, border-color .15s;
+    cursor: default;
+  }
+  .card:hover { transform: translateY(-2px); border-color: var(--accent); }
+
+  .card-top {
+    display: flex; justify-content: space-between; align-items: flex-start;
+  }
+
+  .rarity-badge {
+    font-size: 11px; font-weight: 800;
+    padding: 3px 9px; border-radius: 8px;
+    letter-spacing: .5px;
+  }
+  .rarity-F   { color: var(--f);   background: var(--f-bg);   }
+  .rarity-E   { color: var(--e);   background: var(--e-bg);   }
+  .rarity-D   { color: var(--d);   background: var(--d-bg);   }
+  .rarity-C   { color: var(--c);   background: var(--c-bg);   }
+  .rarity-B   { color: var(--b);   background: var(--b-bg);   }
+  .rarity-A   { color: var(--a);   background: var(--a-bg);   }
+  .rarity-S   { color: var(--s);   background: var(--s-bg);   }
+  .rarity-SS  { color: var(--ss);  background: var(--ss-bg);  }
+  .rarity-SSS { color: var(--sss); background: var(--sss-bg); }
+
+  .id-tag {
+    font-size: 10px; color: var(--text2);
+    background: var(--surface2); padding: 2px 7px; border-radius: 6px;
+  }
+
+  .card-name-primary {
+    font-size: 18px; font-weight: 700; line-height: 1.2;
+  }
+  .card-name-secondary {
+    font-size: 12px; color: var(--text2); line-height: 1.6;
+  }
+  .card-name-secondary span { display: block; }
+
+  .card-footer {
+    display: flex; justify-content: space-between; align-items: center;
+    padding-top: 8px; border-top: 1px solid var(--border);
+  }
+
+  .family-tag {
+    font-size: 10px; font-weight: 700; padding: 2px 8px; border-radius: 6px;
+    text-transform: uppercase; letter-spacing: .5px;
+  }
+  .family-avian   { color: var(--avian);  background: #1a2060; }
+  .family-mammal  { color: var(--mammal); background: #2e2200; }
+  .family-reptile { color: var(--reptile);background: #0d2e14; }
+
+  .rarity-label {
+    font-size: 10px; color: var(--text2);
+  }
+
+  /* EMPTY STATE */
+  .empty {
+    grid-column: 1/-1;
+    text-align: center; padding: 80px 0;
+    color: var(--text2); font-size: 15px;
+  }
+
+  /* LOADING */
+  .loading {
+    display: flex; align-items: center; justify-content: center;
+    min-height: 60vh; color: var(--text2); font-size: 15px;
+    flex-direction: column; gap: 12px;
+  }
+  .spinner {
+    width: 32px; height: 32px;
+    border: 3px solid var(--border);
+    border-top-color: var(--accent);
+    border-radius: 50%;
+    animation: spin .8s linear infinite;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  /* SECTION HEADERS */
+  .section-header {
+    grid-column: 1/-1;
+    font-size: 11px; font-weight: 700; color: var(--text2);
+    text-transform: uppercase; letter-spacing: 1.5px;
+    padding: 8px 0 4px;
+    border-bottom: 1px solid var(--border);
+    margin-top: 8px;
+  }
+
+  /* ERROR */
+  .error {
+    display: flex; align-items: center; justify-content: center;
+    min-height: 60vh; color: #ef5350; flex-direction: column; gap: 12px;
+    font-size: 14px; text-align: center; padding: 24px;
+  }
+  .error code {
+    background: var(--surface2); padding: 8px 16px;
+    border-radius: 8px; font-size: 12px; color: var(--text2);
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>🐾 Ranch Legends — Animal Encyclopedia</h1>
+    <div class="header-meta" id="header-meta">Loading...</div>
+  </div>
+  <div class="lang-switcher">
+    <button class="lang-btn active" data-lang="en">EN</button>
+    <button class="lang-btn" data-lang="ko">한국어</button>
+    <button class="lang-btn" data-lang="zh">中文</button>
+    <button class="lang-btn" data-lang="ja">日本語</button>
+    <button class="lang-btn" data-lang="es">ES</button>
+  </div>
+</header>
+
+<div class="controls">
+  <span class="filter-label" id="lbl-family">Family</span>
+  <div class="filter-group" id="family-filters">
+    <button class="chip chip-all active" data-family="all">All</button>
+    <button class="chip chip-avian"   data-family="avian">Avian</button>
+    <button class="chip chip-mammal"  data-family="mammal">Mammal</button>
+    <button class="chip chip-reptile" data-family="reptile">Reptile</button>
+  </div>
+
+  <span class="filter-label" id="lbl-rarity">Rarity</span>
+  <div class="filter-group" id="rarity-filters">
+    <button class="chip chip-all active" data-rarity="all">All</button>
+    <button class="chip chip-F" data-rarity="F">F</button>
+    <button class="chip chip-E" data-rarity="E">E</button>
+    <button class="chip chip-D" data-rarity="D">D</button>
+    <button class="chip chip-C" data-rarity="C">C</button>
+    <button class="chip chip-B" data-rarity="B">B</button>
+    <button class="chip chip-A" data-rarity="A">A</button>
+    <button class="chip chip-S" data-rarity="S">S</button>
+    <button class="chip chip-SS" data-rarity="SS">SS</button>
+    <button class="chip chip-SSS" data-rarity="SSS">SSS</button>
+  </div>
+
+  <input class="search-box" id="search" placeholder="Search..." autocomplete="off">
+  <div class="stats" id="stats"></div>
+</div>
+
+<div id="app">
+  <div class="loading"><div class="spinner"></div><span>Loading animals.json...</span></div>
+</div>
+
+<script>
+const JSON_PATH = '../ios/RanchLegends/Resources/Data/animals.json';
+
+const FAMILY_LABELS = {
+  en: { avian:'Avian', mammal:'Mammal', reptile:'Reptile & Amphibian' },
+  ko: { avian:'조류', mammal:'포유류', reptile:'파충·양서류' },
+  zh: { avian:'鸟类', mammal:'哺乳类', reptile:'爬行·两栖类' },
+  ja: { avian:'鳥類', mammal:'哺乳類', reptile:'爬虫・両生類' },
+  es: { avian:'Aves', mammal:'Mamíferos', reptile:'Reptiles y Anfibios' },
+};
+const RARITY_LABELS = {
+  en: { F:'Common',    E:'Uncommon',    D:'Near Threatened', C:'Vulnerable',   B:'Endangered', A:'Critically Endangered', S:'Rare',      SS:'Ultra Rare',  SSS:'Mythical' },
+  ko: { F:'일반',      E:'흔함',         D:'준위협',           C:'취약',          B:'위기',       A:'심각한위기',             S:'희귀',       SS:'초희귀',       SSS:'전설' },
+  zh: { F:'普通',      E:'常见',         D:'近危',             C:'易危',          B:'濒危',       A:'极危',                  S:'稀有',       SS:'极稀有',       SSS:'传说' },
+  ja: { F:'一般',      E:'よく見られる',  D:'準絶滅危惧',        C:'危急',          B:'絶滅危惧',   A:'近絶滅',               S:'レア',       SS:'超レア',       SSS:'伝説' },
+  es: { F:'Común',     E:'Poco común',   D:'Casi amenazado',  C:'Vulnerable',   B:'Amenazado',  A:'En Peligro Crítico',   S:'Raro',      SS:'Ultra Raro',  SSS:'Mítico' },
+};
+const UI_LABELS = {
+  en: { family:'Family', rarity:'Rarity', search:'Search...', total:'animals', filtered:'shown' },
+  ko: { family:'계열',   rarity:'등급',   search:'검색...',    total:'종',       filtered:'표시' },
+  zh: { family:'类别',   rarity:'等级',   search:'搜索...',    total:'种',       filtered:'显示' },
+  ja: { family:'分類',   rarity:'レア度', search:'検索...',    total:'種',       filtered:'表示' },
+  es: { family:'Familia',rarity:'Rareza', search:'Buscar...',  total:'animales', filtered:'mostrados' },
+};
+const FAMILY_CHIP = {
+  en: { all:'All', avian:'Avian', mammal:'Mammal', reptile:'Reptile' },
+  ko: { all:'전체', avian:'조류', mammal:'포유류', reptile:'파충·양서류' },
+  zh: { all:'全部', avian:'鸟类', mammal:'哺乳类', reptile:'爬行类' },
+  ja: { all:'全て', avian:'鳥類', mammal:'哺乳類', reptile:'爬虫類' },
+  es: { all:'Todos', avian:'Aves', mammal:'Mamíferos', reptile:'Reptiles' },
+};
+
+let allAnimals = [];
+let lang = 'en';
+let filterFamily = 'all';
+let filterRarity = 'all';
+let searchQuery = '';
+
+async function loadData() {
+  try {
+    const res = await fetch(JSON_PATH + '?t=' + Date.now());
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    allAnimals = await res.json();
+    render();
+    updateMeta();
+  } catch (e) {
+    document.getElementById('app').innerHTML = `
+      <div class="error">
+        <div>⚠ Failed to load animals.json</div>
+        <div style="color:var(--text2);font-size:12px">Run the local server first:</div>
+        <code>cd /Users/bird/Documents/projects/dotpet && python3 -m http.server 8787</code>
+        <div style="color:var(--text2);font-size:12px">Then open: <strong>http://localhost:8787/docs/animals-viewer.html</strong></div>
+      </div>`;
+  }
+}
+
+function getName(a) {
+  if (a.names && a.names[lang]) return a.names[lang];
+  return a.name;
+}
+
+function getSecondaryNames(a) {
+  if (!a.names) return '';
+  const langs = ['en','ko','zh','ja','es'];
+  return langs
+    .filter(l => l !== lang && a.names[l])
+    .map(l => `<span>${a.names[l]}</span>`)
+    .join('');
+}
+
+function getFamilyLabel(f) {
+  return FAMILY_LABELS[lang]?.[f] || f;
+}
+
+function getRarityLabel(r) {
+  return RARITY_LABELS[lang]?.[r] || r;
+}
+
+function filtered() {
+  const q = searchQuery.toLowerCase();
+  return allAnimals.filter(a => {
+    if (filterFamily !== 'all' && a.family !== filterFamily) return false;
+    if (filterRarity !== 'all' && a.rarity !== filterRarity) return false;
+    if (q) {
+      const names = a.names ? Object.values(a.names).join(' ').toLowerCase() : a.name.toLowerCase();
+      if (!names.includes(q) && !a.id.toLowerCase().includes(q) && !a.family.includes(q)) return false;
+    }
+    return true;
+  });
+}
+
+function render() {
+  const list = filtered();
+  const app = document.getElementById('app');
+
+  document.getElementById('stats').textContent =
+    `${list.length} / ${allAnimals.length} ${UI_LABELS[lang].total}`;
+
+  if (list.length === 0) {
+    app.innerHTML = `<div class="grid"><div class="empty">No animals found</div></div>`;
+    return;
+  }
+
+  // 등급별 그룹화
+  const grades = ['F','E','D','C','B','A','S','SS','SSS'];
+  const byGrade = {};
+  grades.forEach(g => byGrade[g] = []);
+  list.forEach(a => { if (byGrade[a.rarity]) byGrade[a.rarity].push(a); });
+
+  let html = '<div class="grid">';
+  grades.forEach(g => {
+    if (!byGrade[g].length) return;
+    const gradeName = RARITY_LABELS[lang][g] || g;
+    html += `<div class="section-header">${g} — ${gradeName} (${byGrade[g].length})</div>`;
+    byGrade[g].forEach(a => {
+      html += `
+        <div class="card">
+          <div class="card-top">
+            <span class="id-tag">${a.id}</span>
+            <span class="rarity-badge rarity-${a.rarity}">${a.rarity}</span>
+          </div>
+          <div class="card-name-primary">${getName(a)}</div>
+          <div class="card-name-secondary">${getSecondaryNames(a)}</div>
+          <div class="card-footer">
+            <span class="family-tag family-${a.family}">${getFamilyLabel(a.family)}</span>
+            <span class="rarity-label">${getRarityLabel(a.rarity)}</span>
+          </div>
+        </div>`;
+    });
+  });
+  html += '</div>';
+  app.innerHTML = html;
+
+  // 필터 칩 레이블 업데이트
+  updateChipLabels();
+}
+
+function updateMeta() {
+  const counts = {};
+  allAnimals.forEach(a => counts[a.rarity] = (counts[a.rarity]||0)+1);
+  const summary = ['F','E','D','C'].map(g => `${g}:${counts[g]||0}`).join('  ');
+  document.getElementById('header-meta').textContent =
+    `${allAnimals.length} species  ·  ${summary}`;
+}
+
+function updateChipLabels() {
+  const chips = document.getElementById('family-filters').querySelectorAll('[data-family]');
+  chips.forEach(c => {
+    const f = c.dataset.family;
+    c.textContent = FAMILY_CHIP[lang]?.[f] || f;
+  });
+  document.getElementById('lbl-family').textContent = UI_LABELS[lang].family;
+  document.getElementById('lbl-rarity').textContent = UI_LABELS[lang].rarity;
+  document.getElementById('search').placeholder = UI_LABELS[lang].search;
+}
+
+// Events
+document.querySelectorAll('.lang-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    lang = btn.dataset.lang;
+    render();
+  });
+});
+
+document.getElementById('family-filters').addEventListener('click', e => {
+  const btn = e.target.closest('[data-family]');
+  if (!btn) return;
+  document.querySelectorAll('[data-family]').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  filterFamily = btn.dataset.family;
+  render();
+});
+
+document.getElementById('rarity-filters').addEventListener('click', e => {
+  const btn = e.target.closest('[data-rarity]');
+  if (!btn) return;
+  document.querySelectorAll('[data-rarity]').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  filterRarity = btn.dataset.rarity;
+  render();
+});
+
+document.getElementById('search').addEventListener('input', e => {
+  searchQuery = e.target.value;
+  render();
+});
+
+loadData();
+</script>
+</body>
+</html>

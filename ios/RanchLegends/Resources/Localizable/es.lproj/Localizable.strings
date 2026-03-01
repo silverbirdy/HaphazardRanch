@@ -1,0 +1,394 @@
+/* App Identity */
+"app_tagline" = "Cría. Descubre. Colecciónalos todos.";
+"app_subtitle" = "Cría y Colección de Mascotas Píxel";
+
+/* Main Farm Screen */
+"farm_gold" = "%dG";
+"farm_gem" = "%d";
+"farm_empty" = "Tu granja está tranquila... ¡Cría algunos animales para animarla!";
+"farm_slot_empty" = "Espacio Vacío";
+"farm_slot_expand" = "+ Expandir";
+"farm_expand_title" = "Expandir Granja";
+"farm_expand_body" = "¿Añadir un nuevo espacio por %dG?";
+"farm_breeding_banner" = "Crianza en progreso... %@ restante";
+"farm_hatching_banner" = "Eclosión del huevo... %@ restante";
+
+/* Animal Detail & Interaction */
+"action_detail" = "Detalles";
+
+"stat_level" = "Nv.%d";
+
+"stage_egg" = "Huevo";
+"stage_baby" = "Bebé";
+"stage_young" = "Joven";
+"stage_adult" = "Adulto";
+
+"detail_title" = "Detalles del Animal";
+"detail_species" = "Especie";
+"detail_grade" = "Grado";
+"detail_obtained" = "Obtenido";
+"detail_parents" = "Padres";
+"detail_parents_val" = "%@ x %@";
+"detail_btn_breed" = "Criar";
+"detail_btn_auction" = "Subastar";
+"detail_btn_sell" = "Venta Rápida";
+"detail_immature" = "Debe ser Adulto para usar esta acción.";
+"detail_cooldown" = "Enfriamiento de crianza: %@ restante";
+"detail_in_auction" = "Actualmente en Subasta";
+
+"levelup" = "¡Subió de Nivel! Nv.%d";
+
+/* Animal Grades & Color Variants */
+"grade_common" = "Common";
+"grade_uncommon" = "Uncommon";
+"grade_rare" = "Rare";
+"grade_epic" = "Epic";
+"grade_legendary" = "Legendary";
+
+"result_common" = "Common";
+"result_uncommon" = "Uncommon!";
+"result_rare" = "Rare!";
+"result_epic" = "Epic!!";
+"result_legendary" = "LEGENDARY!!!";
+"result_new_animal" = "¡Has descubierto: %@!";
+"result_bestiary_add" = "¡Añadido al Bestiario!";
+"result_duplicate" = "%@ — ¡ya conoces este!";
+"result_confirm" = "OK";
+"result_view_bestiary" = "Ver Bestiario";
+"result_fail" = "No hubo huevo esta vez... ¡Mejor suerte en la próxima!";
+
+"variant_normal" = "Normal";
+"variant_spotted" = "Spotted";
+"variant_melanistic" = "Melanistic";
+"variant_albino" = "Albino";
+"variant_golden" = "Golden";
+"variant_shiny" = "Shiny";
+"variant_discovered" = "¡%@ %@ descubierto! ¡Una variante de color rara!";
+
+/* Error & Empty States */
+"err_no_gold" = "No tienes suficiente Oro.";
+"err_no_gems" = "No tienes suficientes Gemas.";
+"err_go_shop" = "Ir a la Tienda";
+"err_breed_in_progress" = "Ya hay una crianza en progreso. ¡Espera a que termine!";
+"err_breed_cooldown" = "%@ aún descansa de la última crianza. Listo en %@.";
+"err_breed_same" = "¡No puedes criar al mismo animal consigo mismo!";
+"err_farm_full" = "¡Tu granja está llena! Vende o subasta un animal, o expande tu granja.";
+"err_no_animals" = "No tienes animales para seleccionar.";
+"err_no_adults" = "No hay animales adultos disponibles para criar.";
+"err_network" = "Se perdió la conexión. Revisa tu red.";
+"err_retry" = "Reintentar";
+"err_generic" = "Algo salió mal. Por favor inténtalo de nuevo.";
+"err_close" = "Cerrar";
+
+/* Tab Bar & Navigation */
+"tab_farm" = "Granja";
+"tab_breed" = "Crianza";
+"tab_bestiary" = "Bestiario";
+"tab_auction" = "Subasta";
+"tab_shop" = "Tienda";
+
+/* General Buttons */
+"btn_ok" = "OK";
+"btn_cancel" = "Cancelar";
+"btn_confirm" = "Confirmar";
+"btn_close" = "Cerrar";
+"btn_back" = "Atrás";
+"btn_yes" = "Sí";
+"btn_no" = "No";
+
+/* Terminology */
+"term_gold" = "Oro (G)";
+"term_gem" = "Gema";
+"term_breeding" = "Crianza";
+"term_hatching" = "Eclosión";
+"term_bestiary" = "Bestiario";
+"term_auction" = "Subasta";
+"term_farm" = "Granja";
+
+/* Breeding Lab (M3) */
+"breed_title" = "Laboratorio de Cría";
+"breed_select" = "Seleccionar";
+"breed_select_parent" = "Elegir Padre";
+"breed_select_item" = "Sin Objeto";
+"breed_fee" = "Coste de Cría: %dG";
+"breed_btn" = "¡Iniciar Cría!";
+"breed_in_progress" = "Criando… %@ restante";
+"breed_hatching" = "Eclosionando… %@ restante";
+"breed_result_title" = "¡Resultado!";
+"breed_new_discovery" = "¡NUEVO DESCUBRIMIENTO!";
+"breed_probability" = "Probabilidades";
+"breed_adult_only" = "Solo adultos";
+"breed_on_cooldown" = "Enfriamiento: %@";
+
+/* Bestiary (M4) */
+"bestiary_title" = "Bestiario";
+"bestiary_discovered" = "%d / %d Descubiertos";
+"bestiary_filter_all" = "Todos";
+"bestiary_locked" = "???";
+"bestiary_first_discovered" = "Primer Hallazgo";
+"bestiary_recipes" = "Pistas de Cría";
+"bestiary_variants" = "Variantes de Color";
+"bestiary_no_results" = "Sin resultados";
+"bestiary_progress_title" = "Progreso";
+"bestiary_milestone_25" = "25% Explorador";
+"bestiary_milestone_50" = "50% Coleccionista";
+"bestiary_milestone_75" = "75% Investigador";
+"bestiary_milestone_100" = "Criador Maestro";
+
+/* Genetic Profile (M4) */
+"genetic_profile" = "Perfil Genético";
+"genetic_purity" = "Pureza";
+"genetic_value" = "Valor Genético";
+"genetic_tree" = "Árbol Familiar";
+"genetic_inheritance" = "Herencia de Color";
+"genetic_traits" = "Rasgos Genéticos";
+"genetic_trait_none" = "Aún no hay rasgos heredados destacados.";
+"genetic_trait_color" = "Variante de Color";
+"genetic_trait_inherited_a" = "Herencia del Padre A";
+"genetic_trait_inherited_a_desc" = "La variante de color se heredó del Padre A.";
+"genetic_trait_inherited_b" = "Herencia del Padre B";
+"genetic_trait_inherited_b_desc" = "La variante de color se heredó del Padre B.";
+"genetic_trait_generation" = "Rasgo de Generación";
+"genetic_trait_generation_value" = "Linaje de generación %d";
+"genetic_trait_generation_value_tagged" = "Linaje de generación %d (%@)";
+"genetic_trait_purebred" = "Linaje de Pura Raza";
+"genetic_trait_purebred_desc" = "Linaje de alta estabilidad genética.";
+"genetic_trait_deep_hybrid" = "Genes Híbridos Profundos";
+"genetic_trait_deep_hybrid_desc" = "Linaje híbrido complejo con alto potencial de mutación.";
+
+/* Auction House (M5) */
+"auction_title" = "Casa de Subastas";
+"auction_my_listings" = "Mis Subastas";
+"auction_list_btn" = "Subastar Animal";
+"auction_list_title" = "Poner en Subasta";
+"auction_select_animal" = "Elige animal a vender:";
+"auction_starting_price" = "Precio Inicial";
+"auction_recommended" = "Recomendado: {price}G";
+"auction_duration" = "Duración";
+"auction_unavailable_warning" = "Este animal no estará disponible durante la subasta.";
+"auction_current_price" = "Actual: {price}G";
+"auction_detail_title" = "Detalles de Subasta";
+"auction_start_btn" = "Iniciar Subasta";
+"auction_collect" = "Cobrar";
+"auction_live" = "Subasta en Vivo";
+"auction_seconds_left" = "segundos restantes";
+"auction_commission" = "Comisión";
+"auction_start_failed_title" = "No se puede iniciar la subasta";
+"auction_start_failed_no_bids" = "No hubo ofertas con este precio inicial. Baja un poco el precio inicial e inténtalo de nuevo.";
+"auction_start_failed_generic" = "No se pudo iniciar la subasta. Inténtalo de nuevo.";
+
+/* Shop (M5) */
+"shop_title" = "Tienda";
+"shop_tab_items" = "Objetos";
+"shop_tab_animals" = "Animales";
+"shop_buy" = "Comprar";
+"shop_empty" = "¡Nada por aquí. Vuelve pronto!";
+"purchase_success" = "¡Comprado!";
+"shop_watch_ad" = "Ver Anuncio y Objeto Gratis";
+"shop_watch_ad_desc" = "¡Obtén un objeto aleatorio gratis!";
+"shop_watch_btn" = "Ver";
+"shop_ad_reward_result" = "¡Obtuviste %@ gratis!";
+
+/* Breeding Ad Boost (M6) */
+"breed_ad_boost" = "Impulso Raro";
+"breed_ad_boost_desc" = "+5% prob. rara en esta cría";
+"breed_watch_ad" = "Ver Anuncio";
+
+/* Settings (M6) */
+"settings_title" = "Ajustes";
+"settings_language" = "Idioma";
+"settings_sound" = "Efectos de Sonido";
+"settings_notifications" = "Notificaciones";
+"settings_game" = "Juego";
+"settings_info" = "Info";
+"settings_version" = "Versión";
+"settings_credits" = "Créditos";
+"settings_credits_text" = "Granja Improvisada\nHecho con amor para los fans de mascotas píxel.";
+
+/* Notifications (M6) */
+"notif_breeding_title" = "¡Cría Completa!";
+"notif_breeding_body" = "¡%@ está listo para eclosionar!";
+"notif_auction_title" = "¡Subasta Terminada!";
+"notif_auction_body" = "Tu subasta ha terminado. ¡Revisa los resultados!";
+"notif_daily_title" = "¡Recompensa Diaria!";
+"notif_daily_body" = "¡Ven a recoger tu recompensa diaria en la granja!";
+
+/* Tutorial / Onboarding (M7) */
+"tutorial_welcome_title" = "¡Bienvenido a Granja Improvisada!";
+"tutorial_welcome_body" = "Tu aventura de granja píxel comienza ahora. ¡Conoce a tu primer Pollo!";
+"tutorial_farm_title" = "Tu Granja";
+"tutorial_farm_body" = "Alimenta a tus animales y míralos crecer. ¡Los animales felices crecen más rápido!";
+"tutorial_breed_title" = "Laboratorio de Crianza";
+"tutorial_breed_body" = "¡Combina dos animales para descubrir nuevas especies!";
+"tutorial_hatch_title" = "Eclosión del Huevo";
+"tutorial_hatch_body" = "¡Una nueva criatura nace! Grados raros y legendarios esperan a los afortunados...";
+"tutorial_bestiary_title" = "Bestiario";
+"tutorial_bestiary_body" = "¡Llena tu libro de colección y completa el rancho!";
+"tutorial_auction_title" = "Casa de Subastas";
+"tutorial_auction_body" = "¡Vende animales a NPC y gana Oro!";
+"tutorial_items_title" = "Objetos y Tienda";
+"tutorial_items_body" = "¡Usa objetos para mejorar la crianza y descubrir animales especiales!";
+"tutorial_next" = "Siguiente";
+"tutorial_start" = "¡Comenzar!";
+"tutorial_skip" = "Saltar";
+
+/* M-02: Missing Hardcoded String Keys */
+"farm_get_chicken" = "¡Consigue un Pollito!";
+"detail_stats" = "Estadísticas";
+"detail_level" = "Nivel";
+"detail_genetic_info" = "Info Genética";
+"detail_rarity_score" = "Puntuación de Rareza";
+"detail_view_genetic_profile" = "Ver Perfil Genético";
+"bestiary_milestones" = "Hitos";
+"bestiary_by_family" = "Por Familia";
+"lineage_title" = "Linaje";
+"lineage_empty" = "Aún sin linaje";
+"auction_browse" = "Explorar";
+"auction_no_listings" = "Aún no hay animales en subasta.\n¡Sé el primero en publicar uno!";
+"shop_animals_tab" = "Animales";
+"shop_no_animals" = "No hay animales en stock ahora.\n¡Vuelve pronto!";
+"list_no_adults" = "Aún no hay adultos listos para subastar.\n¡Sigue criando a tus animales!";
+
+/* M-04: Disabled Button State Messages */
+
+/* M-05: Empty State Messages */
+"auction_empty_state" = "La casa de subastas está tranquila...\n¡Publica tu primer animal para iniciar las pujas!";
+"shop_empty_state" = "¡Los estantes están vacíos!\nNuevo stock llegará pronto.";
+"picker_no_adults" = "Ninguno de tus animales está listo aún.\n¡Mantenlos alimentados y felices!";
+
+/* m-15: Tutorial Skip Confirmation */
+"tut_skip_confirm" = "¿Saltar el tutorial? No podrás repetirlo después.";
+
+/* Genetic Profile - Extended */
+"genetic_points" = "Puntos Genéticos";
+"genetic_g1_note" = "Sin datos de padres — animal inicial G1. Las variantes dependen de los compañeros de cría elegidos.";
+"genetic_value_desc" = "Un mayor valor genético indica mayor potencial de cría y valor coleccionable.";
+"formula_grade" = "Grado";
+"formula_purity" = "Pureza";
+"formula_generation" = "Generación";
+"formula_total" = "Total";
+"formula_total_pts" = "%d pts";
+
+/* Purity Tiers */
+"purity_deep_hybrid" = "Híbrido Profundo";
+"purity_hybrid" = "Híbrido";
+"purity_standard" = "Estándar";
+"purity_purebred" = "Pura Sangre";
+"purity_range_deep_hybrid" = "< 30%";
+"purity_range_hybrid" = "30–49%";
+"purity_range_standard" = "50–79%";
+"purity_range_purebred" = "≥ 80%";
+"purity_desc_purebred" = "Sangre de élite. Probabilidad de cría +10%.";
+"purity_desc_standard" = "Genes mixtos saludables. Rasgos equilibrados.";
+"purity_desc_hybrid" = "Ascendencia diversa. +5% bono de mercado.";
+"purity_desc_deep_hybrid" = "Acervo genético complejo. +10% bono de mercado.";
+
+/* Lineage Tree */
+"lineage_g1" = "Sin datos de linaje (animal G1)";
+"lineage_parent_a" = "Padre A";
+"lineage_parent_b" = "Padre B";
+"lineage_gpa" = "GPA";
+"lineage_gma" = "GMA";
+"lineage_gpb" = "GPB";
+"lineage_gmb" = "GMB";
+"lineage_unknown" = "Desconocido";
+
+/* Shop - Extended */
+"shop_section_mystery_boxes" = "Cajas Misterio";
+"shop_section_todays_animals" = "Animales de Hoy";
+"shop_refresh_countdown" = "Actualiza en %@";
+"shop_slots_count" = "%d espacios";
+"shop_sold" = "Vendido";
+"shop_animal_joined" = "¡%@ se ha unido a tu granja!";
+"item_type_element_stone" = "Piedras Elementales";
+"item_type_fantasy_catalyst" = "Catalizadores Fantasía";
+"item_type_prehistoric_catalyst" = "Catalizadores Prehistóricos";
+"item_type_color_variant" = "Objetos de Variante de Color";
+"item_type_size" = "Objetos de Tamaño";
+"item_type_utility" = "Objetos de Utilidad";
+"item_type_premium" = "Objetos Premium";
+
+/* Auction - Extended */
+"auction_bid_history" = "Historial de Pujas";
+"auction_waiting_bids" = "Esperando pujas...";
+"auction_starting_bid" = "Inicio: %dG";
+"auction_winner_announced" = "¡gana la subasta!";
+"auction_collect_gold" = "Recoger Oro (+%dG)";
+"auction_fee_label" = "Tarifa: %dG";
+"auction_collected" = "¡Recogido!";
+"auction_instant_sell_title" = "Venta Inmediata";
+"auction_sell_for_price" = "Vender por %dG";
+"auction_sell_confirm_msg" = "¿Vender %@ al instante por %dG?";
+"auction_collect_btn" = "Recoger";
+"auction_simulate_btn" = "Simular";
+"auction_instant_sell_label" = "Venta Inmediata: %dG";
+"auction_sell_btn" = "Vender";
+"auction_status_active" = "Activa";
+"auction_status_sold" = "Vendida";
+"auction_status_cancelled" = "Cancelada";
+"auction_status_expired" = "Expirada";
+"auction_no_animals" = "No hay animales disponibles para vender aún.\n¡Cría a tus animales hasta la etapa adulta primero!";
+
+/* Bestiary Detail - Extended */
+"bestiary_starter" = "Esta es una especie inicial.";
+"bestiary_no_recipe" = "No se encontró receta específica — puede resultar de varias combinaciones.";
+"bestiary_required_parents" = "Requerido: %@ × %@";
+"bestiary_item_required" = "Objeto requerido: %@";
+
+/* Sell Confirmation */
+"sell_confirm_title" = "Venta Rápida";
+"sell_confirm_body" = "¿Vender este animal por su precio de mercado? Esto no se puede deshacer.";
+"sell_confirm_keep" = "Conservar";
+
+/* Farm - Extended */
+"farm_my_ranch" = "Mi Granja";
+"farm_reward_received" = "¡recibido!";
+
+/* Auction - VIP */
+"auction_vip_rate" = "Tasa VIP: %d%%";
+
+/* Mystery Box Results */
+"shop_box_opened" = "¡Caja abierta!";
+"shop_box_got_animal_common" = "🎉 ¡Conseguiste %@! (Common)";
+"shop_box_got_animal_grade" = "🎉 ¡Conseguiste %@! (%@)";
+"shop_box_got_item_sparkle" = "✨ ¡Conseguiste %@!";
+"shop_box_got_rare_animal" = "🌟 ¡RARE! ¡Conseguiste %@!";
+"shop_box_got_item_type" = "✨ ¡Conseguiste %@! (%@)";
+"shop_box_got_multiple_items" = "¡Conseguiste %@!";
+
+/* Item Picker */
+"item_picker_title" = "Seleccionar Objeto";
+"item_picker_empty_title" = "No tienes objetos";
+"item_picker_empty_body" = "Compra objetos en la Tienda para usarlos aquí.";
+
+/* Farm - Ad Reward Banner */
+"farm_ad_loading" = "Cargando anuncio…";
+"farm_watch_ad_reward" = "Ver anuncio por 1,000G";
+"farm_ad_reward_amount" = "+1,000G";
+
+/* Auction - Sort */
+"auction_sort_newest" = "Más reciente";
+"auction_sort_highest" = "Mayor precio";
+
+/* Settings - Reset */
+"settings_reset_section" = "Reinicio";
+"settings_reset" = "Reiniciar datos";
+"settings_reset_footer" = "Se eliminarán todos los animales, objetos, oro e historial de subastas.";
+"settings_reset_confirm_title" = "¿Reiniciar el juego?";
+"settings_reset_confirm_message" = "Todos los datos serán eliminados permanentemente. Esta acción no se puede deshacer.";
+"settings_reset_confirm_btn" = "Reiniciar";
+
+/* Auction - History */
+"auction_history" = "Historial";
+"auction_history_empty" = "Aún no hay historial de ventas.\n¡Vende tu primer animal en la subasta!";
+"auction_history_winner" = "Ganador: %@";
+
+/* Nickname */
+"detail_nickname_edit" = "Apodo";
+"detail_nickname_edit_title" = "Editar apodo";
+"detail_nickname_placeholder" = "Introduce un apodo";
+"detail_nickname_help" = "Solo se aplica a este individuo.";
+"detail_nickname_save" = "Guardar";
+"detail_nickname_clear" = "Quitar apodo";
+"breed_ad_finish_now" = "Ver anuncio y terminar ya";
+"breed_ad_finish_desc" = "Mira un anuncio para completar al instante la crianza y la eclosión.";

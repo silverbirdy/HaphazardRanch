@@ -1,0 +1,393 @@
+/* App Identity */
+"app_tagline" = "繁殖。发现。收集所有！";
+"app_subtitle" = "像素宠物繁殖与收藏";
+
+/* Main Farm Screen */
+"farm_gold" = "%dG";
+"farm_gem" = "%d";
+"farm_empty" = "农场很安静...繁殖一些动物来热闹一下吧！";
+"farm_slot_empty" = "空位";
+"farm_slot_expand" = "+ 扩展";
+"farm_expand_title" = "扩展农场";
+"farm_expand_body" = "花费%dG添加一个新的动物位？";
+"farm_breeding_banner" = "繁殖进行中... 剩余%@";
+"farm_hatching_banner" = "孵化中... 剩余%@";
+
+/* Animal Detail & Interaction */
+"action_detail" = "详情";
+
+"stat_level" = "Lv.%d";
+
+"stage_egg" = "蛋";
+"stage_baby" = "幼崽";
+"stage_young" = "幼年";
+"stage_adult" = "成年";
+
+"detail_title" = "动物详情";
+"detail_species" = "种类";
+"detail_grade" = "等级";
+"detail_obtained" = "获得日期";
+"detail_parents" = "父母";
+"detail_parents_val" = "%@ × %@";
+"detail_btn_breed" = "繁殖";
+"detail_btn_auction" = "上架拍卖";
+"detail_btn_sell" = "快速出售";
+"detail_immature" = "需要成年才能使用此功能。";
+"detail_cooldown" = "繁殖冷却中：剩余%@";
+"detail_in_auction" = "拍卖进行中";
+
+"levelup" = "升级了！Lv.%d";
+
+/* Animal Grades & Color Variants */
+"grade_common" = "Common";
+"grade_uncommon" = "Uncommon";
+"grade_rare" = "Rare";
+"grade_epic" = "Epic";
+"grade_legendary" = "Legendary";
+
+"result_common" = "Common";
+"result_uncommon" = "Uncommon！";
+"result_rare" = "Rare！";
+"result_epic" = "Epic！！";
+"result_legendary" = "LEGENDARY！！！";
+"result_new_animal" = "发现了：%@！";
+"result_bestiary_add" = "已添加到图鉴！";
+"result_duplicate" = "%@——你已经发现过了！";
+"result_confirm" = "确认";
+"result_view_bestiary" = "查看图鉴";
+
+"variant_normal" = "Normal";
+"variant_spotted" = "Spotted";
+"variant_melanistic" = "Melanistic";
+"variant_albino" = "Albino";
+"variant_golden" = "Golden";
+"variant_shiny" = "Shiny";
+"variant_discovered" = "发现%@ %@！稀有色彩变异！";
+
+/* Error & Empty States */
+"err_no_gold" = "金币不足。";
+"err_no_gems" = "宝石不足。";
+"err_go_shop" = "前往商店";
+"err_breed_in_progress" = "已有繁殖正在进行中。请等待完成！";
+"err_breed_cooldown" = "%@仍在上次繁殖后休息中。%@后准备好。";
+"err_breed_same" = "不能让同一只动物与自身繁殖！";
+"err_farm_full" = "农场已满！出售或拍卖一只动物，或扩展你的农场。";
+"err_no_animals" = "没有可选择的动物。";
+"err_no_adults" = "没有可用于繁殖的成年动物。";
+"err_network" = "连接断开。请检查你的网络。";
+"err_retry" = "重试";
+"err_generic" = "出了点问题。请重试。";
+"err_close" = "关闭";
+
+/* Tab Bar & Navigation */
+"tab_farm" = "农场";
+"tab_breed" = "繁殖";
+"tab_bestiary" = "图鉴";
+"tab_auction" = "拍卖";
+"tab_shop" = "商店";
+
+/* General Buttons */
+"btn_ok" = "确认";
+"btn_cancel" = "取消";
+"btn_confirm" = "确认";
+"btn_close" = "关闭";
+"btn_back" = "返回";
+"btn_yes" = "是";
+"btn_no" = "否";
+
+/* Terminology */
+"term_gold" = "金币 (G)";
+"term_gem" = "宝石";
+"term_breeding" = "繁殖";
+"term_hatching" = "孵化";
+"term_bestiary" = "图鉴";
+"term_auction" = "拍卖";
+"term_farm" = "农场";
+
+/* Breeding Lab (M3) */
+"breed_title" = "繁殖实验室";
+"breed_select" = "选择";
+"breed_select_parent" = "选择亲本";
+"breed_select_item" = "无道具";
+"breed_fee" = "繁殖费用: %dG";
+"breed_btn" = "开始繁殖";
+"breed_in_progress" = "繁殖中… 剩余%@";
+"breed_hatching" = "孵化中… 剩余%@";
+"breed_result_title" = "孵化结果！";
+"breed_new_discovery" = "新发现！";
+"breed_probability" = "结果概率";
+"breed_adult_only" = "仅限成年动物";
+"breed_on_cooldown" = "冷却中: %@";
+
+/* Bestiary (M4) */
+"bestiary_title" = "图鉴";
+"bestiary_discovered" = "%d / %d 已发现";
+"bestiary_filter_all" = "全部";
+"bestiary_locked" = "???";
+"bestiary_first_discovered" = "首次发现";
+"bestiary_recipes" = "繁殖提示";
+"bestiary_variants" = "颜色变异";
+"bestiary_no_results" = "未找到物种";
+"bestiary_progress_title" = "收集进度";
+"bestiary_milestone_25" = "25% 探索者";
+"bestiary_milestone_50" = "50% 收藏家";
+"bestiary_milestone_75" = "75% 研究员";
+"bestiary_milestone_100" = "繁殖大师";
+
+/* Genetic Profile (M4) */
+"genetic_profile" = "遗传档案";
+"genetic_purity" = "纯度评分";
+"genetic_value" = "遗传价值";
+"genetic_tree" = "家谱";
+"genetic_inheritance" = "颜色遗传";
+"genetic_traits" = "遗传特征";
+"genetic_trait_none" = "暂时没有可显示的遗传特征。";
+"genetic_trait_color" = "颜色变异";
+"genetic_trait_inherited_a" = "亲本A遗传";
+"genetic_trait_inherited_a_desc" = "颜色变异来自亲本A。";
+"genetic_trait_inherited_b" = "亲本B遗传";
+"genetic_trait_inherited_b_desc" = "颜色变异来自亲本B。";
+"genetic_trait_generation" = "世代特征";
+"genetic_trait_generation_value" = "第%d代血统";
+"genetic_trait_generation_value_tagged" = "第%d代血统（%@）";
+"genetic_trait_purebred" = "纯种血统";
+"genetic_trait_purebred_desc" = "遗传稳定性较高的纯种系谱。";
+"genetic_trait_deep_hybrid" = "深度杂交基因";
+"genetic_trait_deep_hybrid_desc" = "复杂杂交形成的高变异潜力系谱。";
+
+/* Auction House (M5) */
+"auction_title" = "拍卖行";
+"auction_my_listings" = "我的拍卖";
+"auction_list_btn" = "上架动物";
+"auction_list_title" = "上架拍卖";
+"auction_select_animal" = "选择要出售的动物:";
+"auction_starting_price" = "起拍价";
+"auction_recommended" = "推荐: {price}G";
+"auction_duration" = "拍卖时长";
+"auction_unavailable_warning" = "拍卖期间该动物将无法使用。";
+"auction_current_price" = "当前价: {price}G";
+"auction_detail_title" = "拍卖详情";
+"auction_start_btn" = "开始拍卖";
+"auction_collect" = "领取";
+"auction_live" = "实时拍卖";
+"auction_seconds_left" = "秒剩余";
+"auction_commission" = "手续费";
+"auction_start_failed_title" = "无法开始拍卖";
+"auction_start_failed_no_bids" = "当前起拍价没有产生出价。请适当降低起拍价后再试。";
+"auction_start_failed_generic" = "拍卖启动失败，请稍后重试。";
+
+/* Shop (M5) */
+"shop_title" = "商店";
+"shop_tab_items" = "道具";
+"shop_tab_animals" = "动物";
+"shop_buy" = "购买";
+"shop_empty" = "暂时还没有商品。稍后再来看看！";
+"purchase_success" = "购买成功！";
+"shop_watch_ad" = "看广告领免费道具";
+"shop_watch_ad_desc" = "免费获得一个随机道具！";
+"shop_watch_btn" = "观看";
+"shop_ad_reward_result" = "免费获得了%@！";
+
+/* Breeding Ad Boost (M6) */
+"breed_ad_boost" = "稀有加成";
+"breed_ad_boost_desc" = "本次繁殖稀有概率+5%";
+"breed_watch_ad" = "看广告";
+
+/* Settings (M6) */
+"settings_title" = "设置";
+"settings_language" = "语言";
+"settings_sound" = "音效";
+"settings_notifications" = "通知";
+"settings_game" = "游戏";
+"settings_info" = "信息";
+"settings_version" = "版本";
+"settings_credits" = "制作团队";
+"settings_credits_text" = "手忙脚乱牧场\n为像素宠物爱好者倾心打造。";
+
+/* Notifications (M6) */
+"notif_breeding_title" = "繁殖完成！";
+"notif_breeding_body" = "%@准备好孵化了！";
+"notif_auction_title" = "拍卖结束！";
+"notif_auction_body" = "你的拍卖已结束，快去查看结果吧！";
+"notif_daily_title" = "每日奖励等你领！";
+"notif_daily_body" = "来农场领取每日奖励吧！";
+
+/* Tutorial / Onboarding (M7) */
+"tutorial_welcome_title" = "欢迎来到手忙脚乱牧场！";
+"tutorial_welcome_body" = "你的像素农场冒险现在开始。来认识你的第一只小鸡吧！";
+"tutorial_farm_title" = "你的农场";
+"tutorial_farm_body" = "喂食动物并看着它们成长。快乐的动物长得更快！";
+"tutorial_breed_title" = "繁殖实验室";
+"tutorial_breed_body" = "将两只动物组合，发现全新物种！";
+"tutorial_hatch_title" = "蛋孵化";
+"tutorial_hatch_body" = "新生命诞生了！幸运的话可能出现稀有或传奇等级...";
+"tutorial_bestiary_title" = "图鉴";
+"tutorial_bestiary_body" = "填满图鉴，完成你的牧场收藏！";
+"tutorial_auction_title" = "拍卖行";
+"tutorial_auction_body" = "把动物卖给NPC竞拍者，赚取金币！";
+"tutorial_items_title" = "道具与商店";
+"tutorial_items_body" = "使用道具提升繁殖效果，发现特殊动物！";
+"tutorial_next" = "下一步";
+"tutorial_start" = "开始！";
+"tutorial_skip" = "跳过";
+
+/* M-02: 缺失的硬编码字符串键 */
+"farm_get_chicken" = "快去领取小鸡！";
+"detail_stats" = "属性";
+"detail_level" = "等级";
+"detail_genetic_info" = "遗传信息";
+"detail_rarity_score" = "稀有度分数";
+"detail_view_genetic_profile" = "查看遗传档案";
+"bestiary_milestones" = "里程碑";
+"bestiary_by_family" = "按系列";
+"lineage_title" = "血统";
+"lineage_empty" = "暂无血统信息";
+"auction_browse" = "浏览";
+"auction_no_listings" = "还没有动物上架拍卖。\n成为第一个上架的人吧！";
+"shop_animals_tab" = "动物";
+"shop_no_animals" = "目前没有动物在售。\n稍后再来看看！";
+"list_no_adults" = "还没有可拍卖的成年动物。\n继续培养你的动物吧！";
+
+/* M-04: 禁用按钮状态消息 */
+
+/* M-05: 空状态消息 */
+"auction_empty_state" = "拍卖行很安静...\n上架你的第一只动物，开始竞拍吧！";
+"shop_empty_state" = "货架空空如也！\n新货即将到来。";
+"picker_no_adults" = "你的动物还没准备好。\n继续喂养它们，让它们开心吧！";
+
+/* m-15: 教程跳过确认 */
+"tut_skip_confirm" = "跳过教程？之后无法重新播放。";
+
+/* Genetic Profile - Extended */
+"genetic_points" = "遗传点数";
+"genetic_g1_note" = "无父母数据——G1初始动物。变体取决于所选的繁殖伙伴。";
+"genetic_value_desc" = "更高的遗传价值表示更强的繁殖潜力和收藏价值。";
+"formula_grade" = "等级";
+"formula_purity" = "纯度";
+"formula_generation" = "世代";
+"formula_total" = "总计";
+"formula_total_pts" = "%d pts";
+
+/* Purity Tiers */
+"purity_deep_hybrid" = "深度混血";
+"purity_hybrid" = "混血";
+"purity_standard" = "标准";
+"purity_purebred" = "纯血";
+"purity_range_deep_hybrid" = "< 30%";
+"purity_range_hybrid" = "30–49%";
+"purity_range_standard" = "50–79%";
+"purity_range_purebred" = "≥ 80%";
+"purity_desc_purebred" = "精英血统。繁殖概率+10%。";
+"purity_desc_standard" = "健康的混合基因。均衡的特征。";
+"purity_desc_hybrid" = "多样的血统。+5%市场奖励。";
+"purity_desc_deep_hybrid" = "复杂的基因池。+10%市场奖励。";
+
+/* Lineage Tree */
+"lineage_g1" = "无血统数据（G1动物）";
+"lineage_parent_a" = "父母A";
+"lineage_parent_b" = "父母B";
+"lineage_gpa" = "GPA";
+"lineage_gma" = "GMA";
+"lineage_gpb" = "GPB";
+"lineage_gmb" = "GMB";
+"lineage_unknown" = "未知";
+
+/* Shop - Extended */
+"shop_section_mystery_boxes" = "神秘盒子";
+"shop_section_todays_animals" = "今日动物";
+"shop_refresh_countdown" = "%@后刷新";
+"shop_slots_count" = "%d格";
+"shop_sold" = "已售出";
+"shop_animal_joined" = "%@已加入您的农场！";
+"item_type_element_stone" = "元素石";
+"item_type_fantasy_catalyst" = "奇幻催化剂";
+"item_type_prehistoric_catalyst" = "史前催化剂";
+"item_type_color_variant" = "颜色变体道具";
+"item_type_size" = "体型道具";
+"item_type_utility" = "实用道具";
+"item_type_premium" = "高级道具";
+
+/* Auction - Extended */
+"auction_bid_history" = "竞价记录";
+"auction_waiting_bids" = "等待出价...";
+"auction_starting_bid" = "起拍价: %dG";
+"auction_winner_announced" = "赢得了拍卖！";
+"auction_collect_gold" = "领取金币 (+%dG)";
+"auction_fee_label" = "手续费: %dG";
+"auction_collected" = "已领取！";
+"auction_instant_sell_title" = "立即出售";
+"auction_sell_for_price" = "以%dG出售";
+"auction_sell_confirm_msg" = "立即以%dG出售%@？";
+"auction_collect_btn" = "领取";
+"auction_simulate_btn" = "模拟竞价";
+"auction_instant_sell_label" = "立即出售: %dG";
+"auction_sell_btn" = "出售";
+"auction_status_active" = "进行中";
+"auction_status_sold" = "已售出";
+"auction_status_cancelled" = "已取消";
+"auction_status_expired" = "已过期";
+"auction_no_animals" = "暂无可出售的动物。\n先将动物培育为成体吧！";
+
+/* Bestiary Detail - Extended */
+"bestiary_starter" = "这是初始物种。";
+"bestiary_no_recipe" = "未找到特定配方——可能来自各种组合。";
+"bestiary_required_parents" = "必须: %@ × %@";
+"bestiary_item_required" = "需要道具: %@";
+
+/* Sell Confirmation */
+"sell_confirm_title" = "快速出售";
+"sell_confirm_body" = "以市场价出售这只动物？此操作无法撤销。";
+"sell_confirm_keep" = "保留";
+
+/* Farm - Extended */
+"farm_my_ranch" = "我的农场";
+"farm_reward_received" = "已领取！";
+
+/* Auction - VIP */
+"auction_vip_rate" = "VIP费率: %d%%";
+
+/* Mystery Box Results */
+"shop_box_opened" = "盒子已开启！";
+"shop_box_got_animal_common" = "🎉 获得%@！(Common)";
+"shop_box_got_animal_grade" = "🎉 获得%@！(%@)";
+"shop_box_got_item_sparkle" = "✨ 获得%@！";
+"shop_box_got_rare_animal" = "🌟 RARE！获得%@！";
+"shop_box_got_item_type" = "✨ 获得%@！(%@)";
+"shop_box_got_multiple_items" = "获得%@！";
+
+/* Item Picker */
+"item_picker_title" = "选择道具";
+"item_picker_empty_title" = "背包中没有道具";
+"item_picker_empty_body" = "请前往商店购买道具";
+
+/* Farm - Ad Reward Banner */
+"farm_ad_loading" = "广告加载中…";
+"farm_watch_ad_reward" = "看广告获得1,000G";
+"farm_ad_reward_amount" = "+1,000G";
+
+/* Auction - Sort */
+"auction_sort_newest" = "最新";
+"auction_sort_highest" = "最高价";
+
+/* Settings - Reset */
+"settings_reset_section" = "重置";
+"settings_reset" = "重置所有数据";
+"settings_reset_footer" = "将删除所有动物、道具、金币和拍卖记录。";
+"settings_reset_confirm_title" = "重置游戏？";
+"settings_reset_confirm_message" = "所有动物、道具、金币和拍卖记录将被永久删除，无法恢复。";
+"settings_reset_confirm_btn" = "重置";
+
+/* Auction - History */
+"auction_history" = "记录";
+"auction_history_empty" = "暂无交易记录。\n快去进行第一次拍卖吧！";
+"auction_history_winner" = "成交者: %@";
+
+/* Nickname */
+"detail_nickname_edit" = "设置昵称";
+"detail_nickname_edit_title" = "编辑昵称";
+"detail_nickname_placeholder" = "输入昵称";
+"detail_nickname_help" = "仅作用于该个体。";
+"detail_nickname_save" = "保存";
+"detail_nickname_clear" = "清除昵称";
+"breed_ad_finish_now" = "看广告立即完成";
+"breed_ad_finish_desc" = "观看广告可立即完成繁殖与孵化。";

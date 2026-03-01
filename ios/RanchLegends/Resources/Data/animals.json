@@ -1,0 +1,1586 @@
+[
+    {
+        "id": "B01",
+        "name": "Chicken",
+        "family": "avian",
+        "typeTags": [
+            "Poultry",
+            "Farm"
+        ],
+        "grade": "common",
+        "basePrice": 100,
+        "unlockMethod": "STARTER",
+        "requiredParentAId": null,
+        "requiredParentBId": null,
+        "requiredItemId": null,
+        "mutationProbability": null,
+        "rarity": "F",
+        "names": {
+            "en": "Chicken",
+            "ko": "닭",
+            "zh": "鸡",
+            "ja": "ニワトリ",
+            "es": "Pollo"
+        }
+    },
+    {
+        "id": "B02",
+        "name": "Duck",
+        "family": "avian",
+        "typeTags": [
+            "Poultry",
+            "Dark"
+        ],
+        "grade": "common",
+        "basePrice": 100,
+        "unlockMethod": "Chicken × Chicken (15% mutation)",
+        "requiredParentAId": "B01",
+        "requiredParentBId": "B01",
+        "requiredItemId": null,
+        "mutationProbability": 0.15,
+        "rarity": "F",
+        "names": {
+            "en": "Duck",
+            "ko": "오리",
+            "zh": "鸭子",
+            "ja": "アヒル",
+            "es": "Pato"
+        }
+    },
+    {
+        "id": "B03",
+        "name": "Owl",
+        "family": "avian",
+        "typeTags": [
+            "Poultry",
+            "Water"
+        ],
+        "grade": "common",
+        "basePrice": 100,
+        "unlockMethod": "Chicken × Duck (12% mutation)",
+        "requiredParentAId": "B01",
+        "requiredParentBId": "B02",
+        "requiredItemId": null,
+        "mutationProbability": 0.12,
+        "rarity": "E",
+        "names": {
+            "en": "Owl",
+            "ko": "올빼미",
+            "zh": "猫头鹰",
+            "ja": "フクロウ",
+            "es": "Búho"
+        }
+    },
+    {
+        "id": "B04",
+        "name": "Eagle",
+        "family": "avian",
+        "typeTags": [
+            "Poultry",
+            "Sky"
+        ],
+        "grade": "common",
+        "basePrice": 100,
+        "unlockMethod": "Owl × Duck (10% mutation)",
+        "requiredParentAId": "B03",
+        "requiredParentBId": "B02",
+        "requiredItemId": null,
+        "mutationProbability": 0.1,
+        "rarity": "D",
+        "names": {
+            "en": "Eagle",
+            "ko": "독수리",
+            "zh": "鹰",
+            "ja": "ワシ",
+            "es": "Águila"
+        }
+    },
+    {
+        "id": "B05",
+        "name": "Parrot",
+        "family": "avian",
+        "typeTags": [
+            "Poultry",
+            "Nature"
+        ],
+        "grade": "common",
+        "basePrice": 100,
+        "unlockMethod": "Chicken × Eagle (10% mutation)",
+        "requiredParentAId": "B01",
+        "requiredParentBId": "B04",
+        "requiredItemId": null,
+        "mutationProbability": 0.1,
+        "rarity": "E",
+        "names": {
+            "en": "Parrot",
+            "ko": "앵무새",
+            "zh": "鹦鹉",
+            "ja": "オウム",
+            "es": "Loro"
+        }
+    },
+    {
+        "id": "B06",
+        "name": "Penguin",
+        "family": "avian",
+        "typeTags": [
+            "Poultry",
+            "Ice"
+        ],
+        "grade": "common",
+        "basePrice": 100,
+        "unlockMethod": "Duck × Duck (8% mutation)",
+        "requiredParentAId": "B02",
+        "requiredParentBId": "B02",
+        "requiredItemId": null,
+        "mutationProbability": 0.08,
+        "rarity": "D",
+        "names": {
+            "en": "Penguin",
+            "ko": "펭귄",
+            "zh": "企鹅",
+            "ja": "ペンギン",
+            "es": "Pingüino"
+        }
+    },
+    {
+        "id": "B07",
+        "name": "Flamingo",
+        "family": "avian",
+        "typeTags": [
+            "Poultry",
+            "Fire"
+        ],
+        "grade": "common",
+        "basePrice": 100,
+        "unlockMethod": "Duck × Parrot (8% mutation)",
+        "requiredParentAId": "B02",
+        "requiredParentBId": "B05",
+        "requiredItemId": null,
+        "mutationProbability": 0.08,
+        "rarity": "D",
+        "names": {
+            "en": "Flamingo",
+            "ko": "홍학",
+            "zh": "火烈鸟",
+            "ja": "フラミンゴ",
+            "es": "Flamenco"
+        }
+    },
+    {
+        "id": "B08",
+        "name": "Crow",
+        "family": "avian",
+        "typeTags": [
+            "Poultry",
+            "Shadow"
+        ],
+        "grade": "common",
+        "basePrice": 100,
+        "unlockMethod": "Owl × Owl (10% mutation)",
+        "requiredParentAId": "B03",
+        "requiredParentBId": "B03",
+        "requiredItemId": null,
+        "mutationProbability": 0.1,
+        "rarity": "F",
+        "names": {
+            "en": "Crow",
+            "ko": "까마귀",
+            "zh": "乌鸦",
+            "ja": "カラス",
+            "es": "Cuervo"
+        }
+    },
+    {
+        "id": "B54",
+        "name": "Peacock",
+        "family": "avian",
+        "typeTags": [
+            "Avian",
+            "Light"
+        ],
+        "grade": "uncommon",
+        "basePrice": 800,
+        "unlockMethod": "Parrot × Flamingo (5% mutation)",
+        "requiredParentAId": "B05",
+        "requiredParentBId": "B07",
+        "requiredItemId": null,
+        "mutationProbability": 0.05,
+        "rarity": "F",
+        "names": {
+            "en": "Peacock",
+            "ko": "공작",
+            "zh": "孔雀",
+            "ja": "クジャク",
+            "es": "Pavo Real"
+        }
+    },
+    {
+        "id": "B55",
+        "name": "Swan",
+        "family": "avian",
+        "typeTags": [
+            "Avian",
+            "Light"
+        ],
+        "grade": "common",
+        "basePrice": 200,
+        "unlockMethod": "Duck × Horse (5% mutation)",
+        "requiredParentAId": "B02",
+        "requiredParentBId": "B12",
+        "requiredItemId": null,
+        "mutationProbability": 0.05,
+        "rarity": "E",
+        "names": {
+            "en": "Swan",
+            "ko": "백조",
+            "zh": "天鹅",
+            "ja": "ハクチョウ",
+            "es": "Cisne"
+        }
+    },
+    {
+        "id": "B56",
+        "name": "Pelican",
+        "family": "avian",
+        "typeTags": [
+            "Avian",
+            "Water"
+        ],
+        "grade": "common",
+        "basePrice": 200,
+        "unlockMethod": "Duck × Whale (5% mutation)",
+        "requiredParentAId": "B02",
+        "requiredParentBId": "B29",
+        "requiredItemId": null,
+        "mutationProbability": 0.05,
+        "rarity": "E",
+        "names": {
+            "en": "Pelican",
+            "ko": "펠리컨",
+            "zh": "鹈鹕",
+            "ja": "ペリカン",
+            "es": "Pelícano"
+        }
+    },
+    {
+        "id": "B57",
+        "name": "Toucan",
+        "family": "avian",
+        "typeTags": [
+            "Avian",
+            "Nature"
+        ],
+        "grade": "common",
+        "basePrice": 200,
+        "unlockMethod": "Parrot × Goldfish (5% mutation)",
+        "requiredParentAId": "B05",
+        "requiredParentBId": "B25",
+        "requiredItemId": null,
+        "mutationProbability": 0.05,
+        "rarity": "E",
+        "names": {
+            "en": "Toucan",
+            "ko": "투칸",
+            "zh": "巨嘴鸟",
+            "ja": "オオハシ",
+            "es": "Tucán"
+        }
+    },
+    {
+        "id": "B58",
+        "name": "Crane",
+        "family": "avian",
+        "typeTags": [
+            "Avian",
+            "Light"
+        ],
+        "grade": "uncommon",
+        "basePrice": 800,
+        "unlockMethod": "Flamingo × Deer + Light Prism",
+        "requiredParentAId": "B07",
+        "requiredParentBId": "B14",
+        "requiredItemId": "ES06",
+        "mutationProbability": null,
+        "rarity": "D",
+        "names": {
+            "en": "Crane",
+            "ko": "두루미",
+            "zh": "鹤",
+            "ja": "ツル",
+            "es": "Grulla"
+        }
+    },
+    {
+        "id": "B59",
+        "name": "Hummingbird",
+        "family": "avian",
+        "typeTags": [
+            "Avian",
+            "Nature"
+        ],
+        "grade": "uncommon",
+        "basePrice": 600,
+        "unlockMethod": "Parrot × Butterfly + Nature Seed",
+        "requiredParentAId": "B05",
+        "requiredParentBId": "B31",
+        "requiredItemId": "ES04",
+        "mutationProbability": null,
+        "rarity": "E",
+        "names": {
+            "en": "Hummingbird",
+            "ko": "벌새",
+            "zh": "蜂鸟",
+            "ja": "ハチドリ",
+            "es": "Colibrí"
+        }
+    },
+    {
+        "id": "B60",
+        "name": "Albatross",
+        "family": "avian",
+        "typeTags": [
+            "Avian",
+            "Sky"
+        ],
+        "grade": "rare",
+        "basePrice": 3000,
+        "unlockMethod": "Eagle × Whale + Sky Feather",
+        "requiredParentAId": "B04",
+        "requiredParentBId": "B29",
+        "requiredItemId": "ES08",
+        "mutationProbability": null,
+        "rarity": "C",
+        "names": {
+            "en": "Albatross",
+            "ko": "알바트로스",
+            "zh": "信天翁",
+            "ja": "アホウドリ",
+            "es": "Albatros"
+        }
+    },
+    {
+        "id": "B61",
+        "name": "Secretary Bird",
+        "family": "avian",
+        "typeTags": [
+            "Avian",
+            "Sky"
+        ],
+        "grade": "epic",
+        "basePrice": 8500,
+        "unlockMethod": "Eagle × Snake + Sky Feather",
+        "requiredParentAId": "B04",
+        "requiredParentBId": "B21",
+        "requiredItemId": "ES08",
+        "mutationProbability": null,
+        "rarity": "C",
+        "names": {
+            "en": "Secretary Bird",
+            "ko": "서기새",
+            "zh": "蛇鹫",
+            "ja": "ヘビクイワシ",
+            "es": "Ave Secretaria"
+        }
+    },
+    {
+        "id": "B62",
+        "name": "Kingfisher",
+        "family": "avian",
+        "typeTags": [
+            "Avian",
+            "Water"
+        ],
+        "grade": "rare",
+        "basePrice": 3500,
+        "unlockMethod": "Crane × Goldfish + Frost Crystal",
+        "requiredParentAId": "B58",
+        "requiredParentBId": "B25",
+        "requiredItemId": "ES02",
+        "mutationProbability": null,
+        "rarity": "E",
+        "names": {
+            "en": "Kingfisher",
+            "ko": "물총새",
+            "zh": "翠鸟",
+            "ja": "カワセミ",
+            "es": "Martín Pescador"
+        }
+    },
+    {
+        "id": "B63",
+        "name": "Cassowary",
+        "family": "avian",
+        "typeTags": [
+            "Avian",
+            "Earth"
+        ],
+        "grade": "epic",
+        "basePrice": 12000,
+        "unlockMethod": "Secretary Bird × Bear + Earth Core",
+        "requiredParentAId": "B61",
+        "requiredParentBId": "B15",
+        "requiredItemId": "ES07",
+        "mutationProbability": null,
+        "rarity": "C",
+        "names": {
+            "en": "Cassowary",
+            "ko": "화식조",
+            "zh": "食火鸡",
+            "ja": "ヒクイドリ",
+            "es": "Casuario"
+        }
+    },
+    {
+        "id": "B09",
+        "name": "Cat",
+        "family": "mammal",
+        "typeTags": [
+            "Mammal",
+            "Shadow"
+        ],
+        "grade": "common",
+        "basePrice": 100,
+        "unlockMethod": "Chicken × Chicken (5% mutation)",
+        "requiredParentAId": "B01",
+        "requiredParentBId": "B01",
+        "requiredItemId": null,
+        "mutationProbability": 0.05,
+        "rarity": "F",
+        "names": {
+            "en": "Cat",
+            "ko": "고양이",
+            "zh": "猫",
+            "ja": "ネコ",
+            "es": "Gato"
+        }
+    },
+    {
+        "id": "B10",
+        "name": "Dog",
+        "family": "mammal",
+        "typeTags": [
+            "Mammal",
+            "Light"
+        ],
+        "grade": "common",
+        "basePrice": 100,
+        "unlockMethod": "Cat × Chicken (10% mutation)",
+        "requiredParentAId": "B09",
+        "requiredParentBId": "B01",
+        "requiredItemId": null,
+        "mutationProbability": 0.1,
+        "rarity": "F",
+        "names": {
+            "en": "Dog",
+            "ko": "개",
+            "zh": "狗",
+            "ja": "イヌ",
+            "es": "Perro"
+        }
+    },
+    {
+        "id": "B11",
+        "name": "Rabbit",
+        "family": "mammal",
+        "typeTags": [
+            "Mammal",
+            "Nature"
+        ],
+        "grade": "common",
+        "basePrice": 100,
+        "unlockMethod": "Chicken × Cat (10% mutation)",
+        "requiredParentAId": "B01",
+        "requiredParentBId": "B09",
+        "requiredItemId": null,
+        "mutationProbability": 0.1,
+        "rarity": "F",
+        "names": {
+            "en": "Rabbit",
+            "ko": "토끼",
+            "zh": "兔子",
+            "ja": "ウサギ",
+            "es": "Conejo"
+        }
+    },
+    {
+        "id": "B12",
+        "name": "Horse",
+        "family": "mammal",
+        "typeTags": [
+            "Mammal",
+            "Sky"
+        ],
+        "grade": "common",
+        "basePrice": 100,
+        "unlockMethod": "Dog × Dog (8% mutation)",
+        "requiredParentAId": "B10",
+        "requiredParentBId": "B10",
+        "requiredItemId": null,
+        "mutationProbability": 0.08,
+        "rarity": "F",
+        "names": {
+            "en": "Horse",
+            "ko": "말",
+            "zh": "马",
+            "ja": "ウマ",
+            "es": "Caballo"
+        }
+    },
+    {
+        "id": "B13",
+        "name": "Fox",
+        "family": "mammal",
+        "typeTags": [
+            "Mammal",
+            "Fire"
+        ],
+        "grade": "common",
+        "basePrice": 100,
+        "unlockMethod": "Cat × Dog (10% mutation)",
+        "requiredParentAId": "B09",
+        "requiredParentBId": "B10",
+        "requiredItemId": null,
+        "mutationProbability": 0.1,
+        "rarity": "E",
+        "names": {
+            "en": "Fox",
+            "ko": "여우",
+            "zh": "狐狸",
+            "ja": "キツネ",
+            "es": "Zorro"
+        }
+    },
+    {
+        "id": "B14",
+        "name": "Deer",
+        "family": "mammal",
+        "typeTags": [
+            "Mammal",
+            "Nature"
+        ],
+        "grade": "common",
+        "basePrice": 100,
+        "unlockMethod": "Rabbit × Horse (8% mutation)",
+        "requiredParentAId": "B11",
+        "requiredParentBId": "B12",
+        "requiredItemId": null,
+        "mutationProbability": 0.08,
+        "rarity": "E",
+        "names": {
+            "en": "Deer",
+            "ko": "사슴",
+            "zh": "鹿",
+            "ja": "シカ",
+            "es": "Ciervo"
+        }
+    },
+    {
+        "id": "B15",
+        "name": "Bear",
+        "family": "mammal",
+        "typeTags": [
+            "Mammal",
+            "Earth"
+        ],
+        "grade": "common",
+        "basePrice": 100,
+        "unlockMethod": "Dog × Horse (8% mutation)",
+        "requiredParentAId": "B10",
+        "requiredParentBId": "B12",
+        "requiredItemId": null,
+        "mutationProbability": 0.08,
+        "rarity": "D",
+        "names": {
+            "en": "Bear",
+            "ko": "곰",
+            "zh": "熊",
+            "ja": "クマ",
+            "es": "Oso"
+        }
+    },
+    {
+        "id": "B16",
+        "name": "Wolf",
+        "family": "mammal",
+        "typeTags": [
+            "Mammal",
+            "Shadow"
+        ],
+        "grade": "common",
+        "basePrice": 100,
+        "unlockMethod": "Dog × Fox (10% mutation)",
+        "requiredParentAId": "B10",
+        "requiredParentBId": "B13",
+        "requiredItemId": null,
+        "mutationProbability": 0.1,
+        "rarity": "D",
+        "names": {
+            "en": "Wolf",
+            "ko": "늑대",
+            "zh": "狼",
+            "ja": "オオカミ",
+            "es": "Lobo"
+        }
+    },
+    {
+        "id": "B17",
+        "name": "Sheep",
+        "family": "mammal",
+        "typeTags": [
+            "Mammal",
+            "Light"
+        ],
+        "grade": "common",
+        "basePrice": 100,
+        "unlockMethod": "Rabbit × Rabbit (8% mutation)",
+        "requiredParentAId": "B11",
+        "requiredParentBId": "B11",
+        "requiredItemId": null,
+        "mutationProbability": 0.08,
+        "rarity": "F",
+        "names": {
+            "en": "Sheep",
+            "ko": "양",
+            "zh": "羊",
+            "ja": "ヒツジ",
+            "es": "Oveja"
+        }
+    },
+    {
+        "id": "B18",
+        "name": "Pig",
+        "family": "mammal",
+        "typeTags": [
+            "Mammal",
+            "Earth"
+        ],
+        "grade": "common",
+        "basePrice": 100,
+        "unlockMethod": "Chicken × Dog (5% mutation)",
+        "requiredParentAId": "B01",
+        "requiredParentBId": "B10",
+        "requiredItemId": null,
+        "mutationProbability": 0.05,
+        "rarity": "F",
+        "names": {
+            "en": "Pig",
+            "ko": "돼지",
+            "zh": "猪",
+            "ja": "ブタ",
+            "es": "Cerdo"
+        }
+    },
+    {
+        "id": "B64",
+        "name": "Lion Cub",
+        "family": "mammal",
+        "typeTags": [
+            "Feline",
+            "Fire"
+        ],
+        "grade": "uncommon",
+        "basePrice": 1000,
+        "unlockMethod": "Cat × Horse (3% mutation)",
+        "requiredParentAId": "B09",
+        "requiredParentBId": "B12",
+        "requiredItemId": null,
+        "mutationProbability": 0.03,
+        "rarity": "C",
+        "names": {
+            "en": "Lion Cub",
+            "ko": "사자 새끼",
+            "zh": "幼狮",
+            "ja": "子ライオン",
+            "es": "Cachorro de León"
+        }
+    },
+    {
+        "id": "B65",
+        "name": "Tiger Cub",
+        "family": "mammal",
+        "typeTags": [
+            "Feline",
+            "Fire"
+        ],
+        "grade": "uncommon",
+        "basePrice": 1000,
+        "unlockMethod": "Cat × Bear (3% mutation)",
+        "requiredParentAId": "B09",
+        "requiredParentBId": "B15",
+        "requiredItemId": null,
+        "mutationProbability": 0.03,
+        "rarity": "C",
+        "names": {
+            "en": "Tiger Cub",
+            "ko": "호랑이 새끼",
+            "zh": "幼虎",
+            "ja": "子トラ",
+            "es": "Cachorro de Tigre"
+        }
+    },
+    {
+        "id": "B66",
+        "name": "Leopard Cub",
+        "family": "mammal",
+        "typeTags": [
+            "Feline",
+            "Nature"
+        ],
+        "grade": "common",
+        "basePrice": 300,
+        "unlockMethod": "Cat × Deer (3% mutation)",
+        "requiredParentAId": "B09",
+        "requiredParentBId": "B14",
+        "requiredItemId": null,
+        "mutationProbability": 0.03,
+        "rarity": "C",
+        "names": {
+            "en": "Leopard Cub",
+            "ko": "표범 새끼",
+            "zh": "幼豹",
+            "ja": "子ヒョウ",
+            "es": "Cachorro de Leopardo"
+        }
+    },
+    {
+        "id": "B67",
+        "name": "Cheetah",
+        "family": "mammal",
+        "typeTags": [
+            "Feline",
+            "Sky"
+        ],
+        "grade": "uncommon",
+        "basePrice": 1200,
+        "unlockMethod": "Cat × Horse + Sky Feather",
+        "requiredParentAId": "B09",
+        "requiredParentBId": "B12",
+        "requiredItemId": "ES08",
+        "mutationProbability": null,
+        "rarity": "C",
+        "names": {
+            "en": "Cheetah",
+            "ko": "치타",
+            "zh": "猎豹",
+            "ja": "チーター",
+            "es": "Guepardo"
+        }
+    },
+    {
+        "id": "B68",
+        "name": "Lynx",
+        "family": "mammal",
+        "typeTags": [
+            "Feline",
+            "Nature"
+        ],
+        "grade": "uncommon",
+        "basePrice": 800,
+        "unlockMethod": "Cat × Wolf + Nature Seed",
+        "requiredParentAId": "B09",
+        "requiredParentBId": "B16",
+        "requiredItemId": "ES04",
+        "mutationProbability": null,
+        "rarity": "D",
+        "names": {
+            "en": "Lynx",
+            "ko": "스라소니",
+            "zh": "猞猁",
+            "ja": "オオヤマネコ",
+            "es": "Lince"
+        }
+    },
+    {
+        "id": "B69",
+        "name": "Jaguar",
+        "family": "mammal",
+        "typeTags": [
+            "Feline",
+            "Water"
+        ],
+        "grade": "rare",
+        "basePrice": 3500,
+        "unlockMethod": "Leopard Cub × Crocodile + Nature Seed",
+        "requiredParentAId": "B66",
+        "requiredParentBId": "B24",
+        "requiredItemId": "ES04",
+        "mutationProbability": null,
+        "rarity": "D",
+        "names": {
+            "en": "Jaguar",
+            "ko": "재규어",
+            "zh": "美洲豹",
+            "ja": "ジャガー",
+            "es": "Jaguar"
+        }
+    },
+    {
+        "id": "B70",
+        "name": "Snow Leopard",
+        "family": "mammal",
+        "typeTags": [
+            "Feline",
+            "Ice"
+        ],
+        "grade": "epic",
+        "basePrice": 12000,
+        "unlockMethod": "Leopard Cub × Penguin + Frost Crystal",
+        "requiredParentAId": "B66",
+        "requiredParentBId": "B06",
+        "requiredItemId": "ES02",
+        "mutationProbability": null,
+        "rarity": "C",
+        "names": {
+            "en": "Snow Leopard",
+            "ko": "눈표범",
+            "zh": "雪豹",
+            "ja": "ユキヒョウ",
+            "es": "Leopardo de Nieve"
+        }
+    },
+    {
+        "id": "B71",
+        "name": "Black Panther",
+        "family": "mammal",
+        "typeTags": [
+            "Feline",
+            "Shadow"
+        ],
+        "grade": "epic",
+        "basePrice": 15000,
+        "unlockMethod": "Jaguar × Crow + Shadow Gem",
+        "requiredParentAId": "B69",
+        "requiredParentBId": "B08",
+        "requiredItemId": "ES05",
+        "mutationProbability": null,
+        "rarity": "C",
+        "names": {
+            "en": "Black Panther",
+            "ko": "흑표범",
+            "zh": "黑豹",
+            "ja": "クロヒョウ",
+            "es": "Pantera Negra"
+        }
+    },
+    {
+        "id": "B73",
+        "name": "White Tiger",
+        "family": "mammal",
+        "typeTags": [
+            "Feline",
+            "Light"
+        ],
+        "grade": "epic",
+        "basePrice": 25000,
+        "unlockMethod": "Tiger Cub × Unicorn Foal + Light Prism",
+        "requiredParentAId": "B65",
+        "requiredParentBId": "B38",
+        "requiredItemId": "ES06",
+        "mutationProbability": null,
+        "rarity": "C",
+        "names": {
+            "en": "White Tiger",
+            "ko": "백호",
+            "zh": "白虎",
+            "ja": "ホワイトタイガー",
+            "es": "Tigre Blanco"
+        }
+    },
+    {
+        "id": "B74",
+        "name": "Coyote",
+        "family": "mammal",
+        "typeTags": [
+            "Canine",
+            "Earth"
+        ],
+        "grade": "common",
+        "basePrice": 200,
+        "unlockMethod": "Fox × Rabbit (5% mutation)",
+        "requiredParentAId": "B13",
+        "requiredParentBId": "B11",
+        "requiredItemId": null,
+        "mutationProbability": 0.05,
+        "rarity": "F",
+        "names": {
+            "en": "Coyote",
+            "ko": "코요테",
+            "zh": "土狼",
+            "ja": "コヨーテ",
+            "es": "Coyote"
+        }
+    },
+    {
+        "id": "B75",
+        "name": "Jackal",
+        "family": "mammal",
+        "typeTags": [
+            "Canine",
+            "Shadow"
+        ],
+        "grade": "common",
+        "basePrice": 200,
+        "unlockMethod": "Fox × Crow (5% mutation)",
+        "requiredParentAId": "B13",
+        "requiredParentBId": "B08",
+        "requiredItemId": null,
+        "mutationProbability": 0.05,
+        "rarity": "E",
+        "names": {
+            "en": "Jackal",
+            "ko": "자칼",
+            "zh": "豺",
+            "ja": "ジャッカル",
+            "es": "Chacal"
+        }
+    },
+    {
+        "id": "B76",
+        "name": "Arctic Fox",
+        "family": "mammal",
+        "typeTags": [
+            "Canine",
+            "Ice"
+        ],
+        "grade": "common",
+        "basePrice": 250,
+        "unlockMethod": "Fox × Penguin (5% mutation)",
+        "requiredParentAId": "B13",
+        "requiredParentBId": "B06",
+        "requiredItemId": null,
+        "mutationProbability": 0.05,
+        "rarity": "E",
+        "names": {
+            "en": "Arctic Fox",
+            "ko": "북극여우",
+            "zh": "北极狐",
+            "ja": "ホッキョクギツネ",
+            "es": "Zorro Ártico"
+        }
+    },
+    {
+        "id": "B77",
+        "name": "Raccoon Dog",
+        "family": "mammal",
+        "typeTags": [
+            "Canine",
+            "Nature"
+        ],
+        "grade": "uncommon",
+        "basePrice": 600,
+        "unlockMethod": "Fox × Deer + Nature Seed",
+        "requiredParentAId": "B13",
+        "requiredParentBId": "B14",
+        "requiredItemId": "ES04",
+        "mutationProbability": null,
+        "rarity": "E",
+        "names": {
+            "en": "Raccoon Dog",
+            "ko": "너구리",
+            "zh": "貉",
+            "ja": "タヌキ",
+            "es": "Perro Mapache"
+        }
+    },
+    {
+        "id": "B78",
+        "name": "Dhole",
+        "family": "mammal",
+        "typeTags": [
+            "Canine",
+            "Fire"
+        ],
+        "grade": "uncommon",
+        "basePrice": 800,
+        "unlockMethod": "Wolf × Fox + Flame Stone",
+        "requiredParentAId": "B16",
+        "requiredParentBId": "B13",
+        "requiredItemId": "ES01",
+        "mutationProbability": null,
+        "rarity": "C",
+        "names": {
+            "en": "Dhole",
+            "ko": "승냥이",
+            "zh": "豺犬",
+            "ja": "ドール",
+            "es": "Dole"
+        }
+    },
+    {
+        "id": "B82",
+        "name": "Elephant Calf",
+        "family": "mammal",
+        "typeTags": [
+            "Exotic",
+            "Earth"
+        ],
+        "grade": "common",
+        "basePrice": 400,
+        "unlockMethod": "Bear × Horse (3% mutation)",
+        "requiredParentAId": "B15",
+        "requiredParentBId": "B12",
+        "requiredItemId": null,
+        "mutationProbability": 0.03,
+        "rarity": "C",
+        "names": {
+            "en": "Elephant Calf",
+            "ko": "코끼리 새끼",
+            "zh": "幼象",
+            "ja": "子ゾウ",
+            "es": "Cría de Elefante"
+        }
+    },
+    {
+        "id": "B83",
+        "name": "Giraffe Calf",
+        "family": "mammal",
+        "typeTags": [
+            "Exotic",
+            "Sky"
+        ],
+        "grade": "common",
+        "basePrice": 350,
+        "unlockMethod": "Deer × Eagle (3% mutation)",
+        "requiredParentAId": "B14",
+        "requiredParentBId": "B04",
+        "requiredItemId": null,
+        "mutationProbability": 0.03,
+        "rarity": "C",
+        "names": {
+            "en": "Giraffe Calf",
+            "ko": "기린 새끼",
+            "zh": "幼长颈鹿",
+            "ja": "子キリン",
+            "es": "Cría de Jirafa"
+        }
+    },
+    {
+        "id": "B84",
+        "name": "Hippo Calf",
+        "family": "mammal",
+        "typeTags": [
+            "Exotic",
+            "Water"
+        ],
+        "grade": "common",
+        "basePrice": 350,
+        "unlockMethod": "Bear × Turtle (3% mutation)",
+        "requiredParentAId": "B15",
+        "requiredParentBId": "B20",
+        "requiredItemId": null,
+        "mutationProbability": 0.03,
+        "rarity": "C",
+        "names": {
+            "en": "Hippo Calf",
+            "ko": "하마 새끼",
+            "zh": "幼河马",
+            "ja": "子カバ",
+            "es": "Cría de Hipopótamo"
+        }
+    },
+    {
+        "id": "B85",
+        "name": "Kangaroo Joey",
+        "family": "mammal",
+        "typeTags": [
+            "Exotic",
+            "Nature"
+        ],
+        "grade": "common",
+        "basePrice": 300,
+        "unlockMethod": "Rabbit × Deer (3% mutation)",
+        "requiredParentAId": "B11",
+        "requiredParentBId": "B14",
+        "requiredItemId": null,
+        "mutationProbability": 0.03,
+        "rarity": "E",
+        "names": {
+            "en": "Kangaroo Joey",
+            "ko": "캥거루 새끼",
+            "zh": "幼袋鼠",
+            "ja": "子カンガルー",
+            "es": "Cría de Canguro"
+        }
+    },
+    {
+        "id": "B86",
+        "name": "Panda Cub",
+        "family": "mammal",
+        "typeTags": [
+            "Exotic",
+            "Nature"
+        ],
+        "grade": "common",
+        "basePrice": 400,
+        "unlockMethod": "Bear × Sheep (3% mutation)",
+        "requiredParentAId": "B15",
+        "requiredParentBId": "B17",
+        "requiredItemId": null,
+        "mutationProbability": 0.03,
+        "rarity": "C",
+        "names": {
+            "en": "Panda Cub",
+            "ko": "판다 새끼",
+            "zh": "幼熊猫",
+            "ja": "子パンダ",
+            "es": "Cría de Panda"
+        }
+    },
+    {
+        "id": "B87",
+        "name": "Red Panda",
+        "family": "mammal",
+        "typeTags": [
+            "Exotic",
+            "Nature"
+        ],
+        "grade": "uncommon",
+        "basePrice": 1000,
+        "unlockMethod": "Panda Cub × Fox + Nature Seed",
+        "requiredParentAId": "B86",
+        "requiredParentBId": "B13",
+        "requiredItemId": "ES04",
+        "mutationProbability": null,
+        "rarity": "C",
+        "names": {
+            "en": "Red Panda",
+            "ko": "레서판다",
+            "zh": "小熊猫",
+            "ja": "レッサーパンダ",
+            "es": "Panda Rojo"
+        }
+    },
+    {
+        "id": "B88",
+        "name": "Koala",
+        "family": "mammal",
+        "typeTags": [
+            "Exotic",
+            "Nature"
+        ],
+        "grade": "uncommon",
+        "basePrice": 700,
+        "unlockMethod": "Bear × Owl + Nature Seed",
+        "requiredParentAId": "B15",
+        "requiredParentBId": "B03",
+        "requiredItemId": "ES04",
+        "mutationProbability": null,
+        "rarity": "C",
+        "names": {
+            "en": "Koala",
+            "ko": "코알라",
+            "zh": "考拉",
+            "ja": "コアラ",
+            "es": "Koala"
+        }
+    },
+    {
+        "id": "B89",
+        "name": "Sloth",
+        "family": "mammal",
+        "typeTags": [
+            "Exotic",
+            "Earth"
+        ],
+        "grade": "uncommon",
+        "basePrice": 600,
+        "unlockMethod": "Koala × Turtle + Earth Core",
+        "requiredParentAId": "B88",
+        "requiredParentBId": "B20",
+        "requiredItemId": "ES07",
+        "mutationProbability": null,
+        "rarity": "D",
+        "names": {
+            "en": "Sloth",
+            "ko": "나무늘보",
+            "zh": "树懒",
+            "ja": "ナマケモノ",
+            "es": "Perezoso"
+        }
+    },
+    {
+        "id": "B90",
+        "name": "Rhino Calf",
+        "family": "mammal",
+        "typeTags": [
+            "Exotic",
+            "Earth"
+        ],
+        "grade": "rare",
+        "basePrice": 4500,
+        "unlockMethod": "Elephant Calf × Turtle + Earth Core",
+        "requiredParentAId": "B82",
+        "requiredParentBId": "B20",
+        "requiredItemId": "ES07",
+        "mutationProbability": null,
+        "rarity": "C",
+        "names": {
+            "en": "Rhino Calf",
+            "ko": "코뿔소 새끼",
+            "zh": "幼犀牛",
+            "ja": "子サイ",
+            "es": "Cría de Rinoceronte"
+        }
+    },
+    {
+        "id": "B91",
+        "name": "Platypus",
+        "family": "mammal",
+        "typeTags": [
+            "Exotic",
+            "Water"
+        ],
+        "grade": "rare",
+        "basePrice": 5500,
+        "unlockMethod": "Duck × Axolotl + Spirit Essence",
+        "requiredParentAId": "B02",
+        "requiredParentBId": "B50",
+        "requiredItemId": "ES09",
+        "mutationProbability": null,
+        "rarity": "D",
+        "names": {
+            "en": "Platypus",
+            "ko": "오리너구리",
+            "zh": "鸭嘴兽",
+            "ja": "カモノハシ",
+            "es": "Ornitorrinco"
+        }
+    },
+    {
+        "id": "B19",
+        "name": "Lizard",
+        "family": "reptile",
+        "typeTags": [
+            "Reptile",
+            "Fire"
+        ],
+        "grade": "common",
+        "basePrice": 100,
+        "unlockMethod": "Chicken × Chicken (3% mutation)",
+        "requiredParentAId": "B01",
+        "requiredParentBId": "B01",
+        "requiredItemId": null,
+        "mutationProbability": 0.03,
+        "rarity": "F",
+        "names": {
+            "en": "Lizard",
+            "ko": "도마뱀",
+            "zh": "蜥蜴",
+            "ja": "トカゲ",
+            "es": "Lagarto"
+        }
+    },
+    {
+        "id": "B20",
+        "name": "Turtle",
+        "family": "reptile",
+        "typeTags": [
+            "Reptile",
+            "Earth"
+        ],
+        "grade": "common",
+        "basePrice": 100,
+        "unlockMethod": "Lizard × Rabbit (10% mutation)",
+        "requiredParentAId": "B19",
+        "requiredParentBId": "B11",
+        "requiredItemId": null,
+        "mutationProbability": 0.1,
+        "rarity": "D",
+        "names": {
+            "en": "Turtle",
+            "ko": "거북이",
+            "zh": "乌龟",
+            "ja": "カメ",
+            "es": "Tortuga"
+        }
+    },
+    {
+        "id": "B21",
+        "name": "Snake",
+        "family": "reptile",
+        "typeTags": [
+            "Reptile",
+            "Shadow"
+        ],
+        "grade": "common",
+        "basePrice": 100,
+        "unlockMethod": "Lizard × Cat (10% mutation)",
+        "requiredParentAId": "B19",
+        "requiredParentBId": "B09",
+        "requiredItemId": null,
+        "mutationProbability": 0.1,
+        "rarity": "E",
+        "names": {
+            "en": "Snake",
+            "ko": "뱀",
+            "zh": "蛇",
+            "ja": "ヘビ",
+            "es": "Serpiente"
+        }
+    },
+    {
+        "id": "B22",
+        "name": "Chameleon",
+        "family": "reptile",
+        "typeTags": [
+            "Reptile",
+            "Nature"
+        ],
+        "grade": "common",
+        "basePrice": 100,
+        "unlockMethod": "Lizard × Parrot (8% mutation)",
+        "requiredParentAId": "B19",
+        "requiredParentBId": "B05",
+        "requiredItemId": null,
+        "mutationProbability": 0.08,
+        "rarity": "D",
+        "names": {
+            "en": "Chameleon",
+            "ko": "카멜레온",
+            "zh": "变色龙",
+            "ja": "カメレオン",
+            "es": "Camaleón"
+        }
+    },
+    {
+        "id": "B23",
+        "name": "Gecko",
+        "family": "reptile",
+        "typeTags": [
+            "Reptile",
+            "Sky"
+        ],
+        "grade": "common",
+        "basePrice": 100,
+        "unlockMethod": "Lizard × Lizard (10% mutation)",
+        "requiredParentAId": "B19",
+        "requiredParentBId": "B19",
+        "requiredItemId": null,
+        "mutationProbability": 0.1,
+        "rarity": "F",
+        "names": {
+            "en": "Gecko",
+            "ko": "게코",
+            "zh": "壁虎",
+            "ja": "ヤモリ",
+            "es": "Gecko"
+        }
+    },
+    {
+        "id": "B24",
+        "name": "Crocodile",
+        "family": "reptile",
+        "typeTags": [
+            "Reptile",
+            "Water"
+        ],
+        "grade": "common",
+        "basePrice": 100,
+        "unlockMethod": "Turtle × Snake (8% mutation)",
+        "requiredParentAId": "B20",
+        "requiredParentBId": "B21",
+        "requiredItemId": null,
+        "mutationProbability": 0.08,
+        "rarity": "D",
+        "names": {
+            "en": "Crocodile",
+            "ko": "악어",
+            "zh": "鳄鱼",
+            "ja": "ワニ",
+            "es": "Cocodrilo"
+        }
+    },
+    {
+        "id": "B46",
+        "name": "Frog",
+        "family": "reptile",
+        "typeTags": [
+            "Amphibian",
+            "Water"
+        ],
+        "grade": "common",
+        "basePrice": 100,
+        "unlockMethod": "Goldfish × Lizard (8% mutation)",
+        "requiredParentAId": "B25",
+        "requiredParentBId": "B19",
+        "requiredItemId": null,
+        "mutationProbability": 0.08,
+        "rarity": "F",
+        "names": {
+            "en": "Frog",
+            "ko": "개구리",
+            "zh": "青蛙",
+            "ja": "カエル",
+            "es": "Rana"
+        }
+    },
+    {
+        "id": "B47",
+        "name": "Toad",
+        "family": "reptile",
+        "typeTags": [
+            "Amphibian",
+            "Earth"
+        ],
+        "grade": "common",
+        "basePrice": 150,
+        "unlockMethod": "Frog × Turtle (10% mutation)",
+        "requiredParentAId": "B46",
+        "requiredParentBId": "B20",
+        "requiredItemId": null,
+        "mutationProbability": 0.1,
+        "rarity": "E",
+        "names": {
+            "en": "Toad",
+            "ko": "두꺼비",
+            "zh": "蟾蜍",
+            "ja": "ヒキガエル",
+            "es": "Sapo"
+        }
+    },
+    {
+        "id": "B48",
+        "name": "Salamander",
+        "family": "reptile",
+        "typeTags": [
+            "Amphibian",
+            "Fire"
+        ],
+        "grade": "common",
+        "basePrice": 100,
+        "unlockMethod": "Frog × Lizard (8% mutation)",
+        "requiredParentAId": "B46",
+        "requiredParentBId": "B19",
+        "requiredItemId": null,
+        "mutationProbability": 0.08,
+        "rarity": "D",
+        "names": {
+            "en": "Salamander",
+            "ko": "도롱뇽",
+            "zh": "蝾螈",
+            "ja": "サンショウウオ",
+            "es": "Salamandra"
+        }
+    },
+    {
+        "id": "B49",
+        "name": "Newt",
+        "family": "reptile",
+        "typeTags": [
+            "Amphibian",
+            "Nature"
+        ],
+        "grade": "uncommon",
+        "basePrice": 500,
+        "unlockMethod": "Salamander × Frog (10% mutation)",
+        "requiredParentAId": "B48",
+        "requiredParentBId": "B46",
+        "requiredItemId": null,
+        "mutationProbability": 0.1,
+        "rarity": "E",
+        "names": {
+            "en": "Newt",
+            "ko": "영원",
+            "zh": "蝾螈",
+            "ja": "イモリ",
+            "es": "Tritón"
+        }
+    },
+    {
+        "id": "B50",
+        "name": "Axolotl",
+        "family": "reptile",
+        "typeTags": [
+            "Amphibian",
+            "Water"
+        ],
+        "grade": "uncommon",
+        "basePrice": 800,
+        "unlockMethod": "Frog × Goldfish + Nature Seed",
+        "requiredParentAId": "B46",
+        "requiredParentBId": "B25",
+        "requiredItemId": "ES04",
+        "mutationProbability": null,
+        "rarity": "C",
+        "names": {
+            "en": "Axolotl",
+            "ko": "아홀로틀",
+            "zh": "墨西哥钝口螈",
+            "ja": "アホロートル",
+            "es": "Ajolote"
+        }
+    },
+    {
+        "id": "B51",
+        "name": "Tree Frog",
+        "family": "reptile",
+        "typeTags": [
+            "Amphibian",
+            "Nature"
+        ],
+        "grade": "uncommon",
+        "basePrice": 600,
+        "unlockMethod": "Frog × Chameleon + Nature Seed",
+        "requiredParentAId": "B46",
+        "requiredParentBId": "B22",
+        "requiredItemId": "ES04",
+        "mutationProbability": null,
+        "rarity": "E",
+        "names": {
+            "en": "Tree Frog",
+            "ko": "청개구리",
+            "zh": "树蛙",
+            "ja": "アマガエル",
+            "es": "Rana Arborícola"
+        }
+    },
+    {
+        "id": "B52",
+        "name": "Poison Dart Frog",
+        "family": "reptile",
+        "typeTags": [
+            "Amphibian",
+            "Shadow"
+        ],
+        "grade": "rare",
+        "basePrice": 2500,
+        "unlockMethod": "Tree Frog × Snake + Shadow Gem",
+        "requiredParentAId": "B51",
+        "requiredParentBId": "B21",
+        "requiredItemId": "ES05",
+        "mutationProbability": null,
+        "rarity": "D",
+        "names": {
+            "en": "Poison Dart Frog",
+            "ko": "독화살개구리",
+            "zh": "毒箭蛙",
+            "ja": "ヤドクガエル",
+            "es": "Rana Dardo Venenosa"
+        }
+    },
+    {
+        "id": "B53",
+        "name": "Giant Salamander",
+        "family": "reptile",
+        "typeTags": [
+            "Amphibian",
+            "Earth"
+        ],
+        "grade": "rare",
+        "basePrice": 3500,
+        "unlockMethod": "Salamander × Crocodile + Earth Core",
+        "requiredParentAId": "B48",
+        "requiredParentBId": "B24",
+        "requiredItemId": "ES07",
+        "mutationProbability": null,
+        "rarity": "C",
+        "names": {
+            "en": "Giant Salamander",
+            "ko": "대왕도롱뇽",
+            "zh": "大鲵",
+            "ja": "オオサンショウウオ",
+            "es": "Salamandra Gigante"
+        }
+    }
+]
